@@ -1,0 +1,577 @@
+LeetCode Discuss - Latest 24 Articles
+Fetched on: 2026-11-29 16:23:13 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0BoXAxuH
+Title: Rubrik Interview: System Coding
+Slug: rubrik-interview-system-coding-by-khushi-r11h
+Article Type: DISCUSSION
+Posted: 2026-11-29 14:56:07 IST
+Updated: 2026-11-29 14:56:07 IST
+URL: https://leetcode.com/discuss/post/8628506/rubrik-interview-system-coding-by-khushi-r11h/
+Author: khushibalyan2201
+
+--- Summary ---
+Hi all,Sharing interview experiences:Round 1: Multithreading / Distributed SystemsDesign and implement a thread-safe Lease Manager in Java.A lease manager manages access to shared resources. At any point in time, only one client can hold a lease on a
+
+--- Tags ---
+  - Rubrik (rubrik) [COMPANY]
+  - Multithreading (multithreading) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SK9smi7m
+Title: Confused About ATS Resume Scores and Job Rejections Even After Employee Referrals
+Slug: confused-about-ats-resume-scores-and-job-28ap
+Article Type: DISCUSSION
+Posted: 2026-11-29 12:40:02 IST
+Updated: 2026-11-29 12:40:02 IST
+URL: https://leetcode.com/discuss/post/8628414/confused-about-ats-resume-scores-and-job-28ap/
+Author: vinay_sandeep
+
+--- Summary ---
+Hi everyone,I'm a 2027 B.Tech graduate currently applying for Software Developer and SDE Intern roles.I have a few questions about ATS and referrals.
+
+I checked my resume against the same job description using different ATS websites. One gives 82%, a
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: e7SgkGtc
+Title: Looking for a  Guidance on My Resume and Career Growth
+Slug: looking-for-a-senior-developers-guidance-imqe
+Article Type: DISCUSSION
+Posted: 2026-11-29 12:22:30 IST
+Updated: 2026-11-29 12:26:05 IST
+URL: https://leetcode.com/discuss/post/8628401/looking-for-a-senior-developers-guidance-imqe/
+Author: dipakd63676
+
+--- Summary ---
+Hello everyone!I am a final-year Computer Engineering student specializing in AI and Data Science, and I am currently preparing for Software Development Engineer (SDE) and Software Developer opportunities.I have been working on improving my technical
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CUmpSm5a
+Title: Quest AI | Slice | FDE 3 |  5+ YOE | 70 LPA
+Slug: quest-ai-slice-fde-3-5-yoe-70-lpa-by-ano-i5mj
+Article Type: DISCUSSION
+Posted: 2026-11-29 11:30:46 IST
+Updated: 2026-11-29 11:30:46 IST
+URL: https://leetcode.com/discuss/post/8628336/quest-ai-slice-fde-3-5-yoe-70-lpa-by-ano-i5mj/
+Author: 
+
+--- Summary ---
+Education: Tier 2
+Years of Experience: ~5 YOE
+Previous Company: Slice Bank
+Current Comp: 38L + ESOPsCompany: Quest AI
+Role: Forward Deployed Engineer 3
+Location: Bangalore
+Base: 43L
+Bonus: 2L
+ESOPs: 25L(4 years)
+CTC: 70LVerdict: Rejected Offer. Felt
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 3
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JZXRiHd0
+Title: Peer Mock Interviews (Resume + CS Fundamentals + DSA) | 2027 Batch
+Slug: peer-mock-interviews-resume-cs-fundament-ij4z
+Article Type: DISCUSSION
+Posted: 2026-11-29 11:25:18 IST
+Updated: 2026-11-29 11:25:18 IST
+URL: https://leetcode.com/discuss/post/8628332/peer-mock-interviews-resume-cs-fundament-ij4z/
+Author: 2309120
+
+--- Summary ---
+I am a final-year CSE undergrad (2027 batch) preparing for SDE / Backend / AI-ML internship and full-time roles. Looking for peers to do 1-on-1 resume-based mock interviewsResume Deep-Dive: Explaining project architecture, design decisions, and trade
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: PTV8NKtZ
+Title: Count Non-Decreasing Subarrays After K Operations.
+Slug: count-non-decreasing-subarrays-after-k-o-qf47
+Article Type: DISCUSSION
+Posted: 2026-11-29 10:37:14 IST
+Updated: 2026-11-29 10:37:14 IST
+URL: https://leetcode.com/discuss/post/8628286/count-non-decreasing-subarrays-after-k-o-qf47/
+Author: 8660437036
+
+--- Summary ---
+You are given an integer array nums and an integer k.You can perform an operation on an element of the array by increasing its value by 1. You can perform at most k such operations in total.A subarray is called non-decreasing if every element is grea
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qhpBG76I
+Title: My First Top 200 Finish – LeetCode Weekly Contest 530
+Slug: my-first-top-200-finish-leetcode-weekly-3e5t4
+Article Type: DISCUSSION
+Posted: 2026-11-29 10:21:49 IST
+Updated: 2026-11-29 10:34:24 IST
+URL: https://leetcode.com/discuss/post/8628261/my-first-top-200-finish-leetcode-weekly-3e5t4/
+Author: aroravansh-cyber
+
+--- Summary ---
+Participated in LeetCode Weekly Contest 530 today. Secured Global Rank 190 with 19 points. A good learning experience and another step forward in improving my problem-solving skills. Looking forward to performing better in upcoming contests. #LeetCod
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Contest (contest) [COMPANY]
+  - DSA (dsa) []
+  - CompetitiveProgramming (competitiveprogramming-3) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MMQ57lUA
+Title: 🏆 Weekly Contest 530
+Slug: weekly-contest-530-by-leetcode-0734
+Article Type: DISCUSSION
+Posted: 2026-11-29 09:30:08 IST
+Updated: 2026-11-29 09:30:08 IST
+URL: https://leetcode.com/discuss/post/8628157/weekly-contest-530-by-leetcode-0734/
+Author: LeetCode
+
+--- Summary ---
+Welcome to Weekly Contest 530! Feel free to share and post your contest experience here! You can also view the rankings for the contest. Links to the individual
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Vr3WMInZ
+Title: confluent 
+Slug: confluent-by-anonymous_user-73ci
+Article Type: DISCUSSION
+Posted: 2026-11-29 07:50:27 IST
+Updated: 2026-11-29 07:50:27 IST
+URL: https://leetcode.com/discuss/post/8628114/confluent-by-anonymous_user-73ci/
+Author: 
+
+--- Summary ---
+The hard disk of a computer has n sectors, where the size stored in the i-th sector is denoted by sectorCost[i], for all 1 ≤ i ≤ n. The hard disk needs to be divided into exactly clusterCount clusters. A cluster division of a hard disk into clusterCo
+
+--- Tags ---
+  - Confluent (confluent) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fsj1Kk1m
+Title: Exercises where you can find a nice formula
+Slug: exercises-where-you-can-find-a-nice-form-i7fv
+Article Type: DISCUSSION
+Posted: 2026-11-29 02:57:42 IST
+Updated: 2026-11-29 03:00:08 IST
+URL: https://leetcode.com/discuss/post/8628035/exercises-where-you-can-find-a-nice-form-i7fv/
+Author: mpractice
+
+--- Summary ---
+Hello,I hope everybody had a great week. I already came a few times across some exercises where when you remind some mathematics related to arithemtic and geometric arrays, you can avoid a long implementation. Here is the beginning of the list, I wil
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KaeHBdaF
+Title: 250 LeetCode Problems Solved!
+Slug: 250-leetcode-problems-solved-by-dhanushc-e2zt
+Article Type: DISCUSSION
+Posted: 2026-11-29 00:53:23 IST
+Updated: 2026-11-29 00:53:23 IST
+URL: https://leetcode.com/discuss/post/8627980/250-leetcode-problems-solved-by-dhanushc-e2zt/
+Author: dhanushck
+
+--- Summary ---
+250 LeetCode Problems Solved!A small milestone, but a meaningful one in my DSA journey.My 250 problems:DifficultyCount🟢Easy198🟡Medium47🔴Hard5Reaching 250 problems wasn’t just about increasing the number. It involved a lot of wrong approaches, TLEs, d
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - DSA (dsa) []
+  -  Milestone (milestone-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: jvDmzItl
+Title: Microsoft Security & Identity Intern Final Round Interview
+Slug: microsoft-security-identity-intern-final-xpsg
+Article Type: DISCUSSION
+Posted: 2026-11-29 00:45:04 IST
+Updated: 2026-11-29 00:45:04 IST
+URL: https://leetcode.com/discuss/post/8627973/microsoft-security-identity-intern-final-xpsg/
+Author: maang_hunters
+
+--- Summary ---
+Hey everyone , I have a 2 round (45 min) interview next week. If some one had a interview with microsoft for intern role. Could you pls share your suggestions and details from the interview. Even if someone is preparing for microsoft interview, we ca
+
+--- Tags ---
+  - Microsoft (microsoft) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: d7u5JkJm
+Title: Puzzle
+Slug: puzzle-by-nooh_72-v3ha
+Article Type: DISCUSSION
+Posted: 2026-11-28 23:32:20 IST
+Updated: 2026-11-28 23:32:20 IST
+URL: https://leetcode.com/discuss/post/8627918/puzzle-by-nooh_72-v3ha/
+Author: NOOH_72
+
+--- Summary ---
+LeetCode Problems Without Their Problem StatementsCan you guess the algorithm from its toxic personality?
+Person A: I keep revisiting my past until I find someone who complements me.
+Person B: I explore every possible relationship and leave whenever
+
+--- Tags ---
+  - coding (coding) [COMPANY]
+  - C++ (cpp) []
+  - DSA (dsa) []
+  - Data Structure (data-structure) []
+  - Algorithm (algorithm) []
+  - Data Structure and Algorithms (ds-and-algorithm) []
+  - coding-interview-strategy (coding-interview-strategy) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Fvj6Iyg4
+Title: Simple advice to give based on my experience.
+Slug: simple-advice-to-give-based-on-my-experi-g7lw
+Article Type: DISCUSSION
+Posted: 2026-11-28 23:10:41 IST
+Updated: 2026-11-29 01:28:22 IST
+URL: https://leetcode.com/discuss/post/8627900/simple-advice-to-give-based-on-my-experi-g7lw/
+Author: 
+
+--- Summary ---
+If you are struggling to find why your resume is not getting shortlisted and why you are lacking and getting no jobs. Its simply because you think your resume is good but due to high demands of market they are not.
+Solution : Find latest people who a
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: od2iamb5
+Title: 2179. Count Good Triplets in an Array
+Slug: 2179-count-good-triplets-in-an-array-by-qpgah
+Article Type: DISCUSSION
+Posted: 2026-11-28 22:18:39 IST
+Updated: 2026-11-28 22:18:39 IST
+URL: https://leetcode.com/discuss/post/8627850/2179-count-good-triplets-in-an-array-by-qpgah/
+Author: BSVhHvb5Zi
+
+--- Summary ---
+please tell me about this simple python solution which takes less computation complexity
+
+--- Tags ---
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: j5ZgCyKk
+Title: Day 114 of My DSA Journey | Maximum Number of Items From Sale II
+Slug: day-114-of-my-dsa-journey-maximum-number-6f9w
+Article Type: DISCUSSION
+Posted: 2026-11-28 22:10:52 IST
+Updated: 2026-11-28 22:10:52 IST
+URL: https://leetcode.com/discuss/post/8627841/day-114-of-my-dsa-journey-maximum-number-6f9w/
+Author: JayeshAmundkar
+
+--- Summary ---
+Today marks Day 114 of my DSA journey, and I solved Maximum Number of Items From Sale II (LeetCode 3947).This problem focuses on maximizing the total number of items obtained within a given budget. Each purchased item can unlock a free item whose fac
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6suGe4y5
+Title: c++ practice?
+Slug: c-practice-by-sheikhm10-6tkj
+Article Type: DISCUSSION
+Posted: 2026-11-28 21:30:24 IST
+Updated: 2026-11-28 21:30:24 IST
+URL: https://leetcode.com/discuss/post/8627803/c-practice-by-sheikhm10-6tkj/
+Author: sheikhm10
+
+--- Summary ---
+im new to this site, just wanted to know where i can find the c++ coding problems as thats all i know.
+
+--- Tags ---
+  - C++ (cpp) []
+  - The LeetCode Beginner's Guide (the-leetcode-beginners-guide) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: aXyh9sNr
+Title: Bloomberg | Senior Software Engineer | Pune | HackerRank OA Experience (November 2026)
+Slug: bloomberg-senior-software-engineer-pune-w8f5h
+Article Type: DISCUSSION
+Posted: 2026-11-28 20:41:20 IST
+Updated: 2026-11-28 20:41:20 IST
+URL: https://leetcode.com/discuss/post/8627763/bloomberg-senior-software-engineer-pune-w8f5h/
+Author: shazam0236
+
+--- Summary ---
+Recently appeared for the Bloomberg Senior Software Engineer online assessment for the Pune location. Sharing my experience here to help others preparing for similar opportunities.
+Minimum Beauty
+Given an array arr of n integers, divide it into exact
+
+--- Tags ---
+  - Bloomberg (bloomberg) [COMPANY]
+  - Pune (pune) []
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IHPbonEO
+Title: Cleared Google Hiring Assessment – What’s Next?
+Slug: cleared-google-hiring-assessment-whats-n-1aon
+Article Type: DISCUSSION
+Posted: 2026-11-28 19:48:46 IST
+Updated: 2026-11-28 19:48:46 IST
+URL: https://leetcode.com/discuss/post/8627705/cleared-google-hiring-assessment-whats-n-1aon/
+Author: 
+
+--- Summary ---
+Hi everyone!I recently passed Google's Hiring Assessment for a Software Engineer role. My Candidate Portal doesn't show any additional assessments.For those who have gone through this process recently:
+How long does it usually take to hear back from
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: x2Q9BDPy
+Title: Question.
+Slug: question-by-8660437036-ri0z
+Article Type: DISCUSSION
+Posted: 2026-11-28 19:21:34 IST
+Updated: 2026-11-28 19:21:34 IST
+URL: https://leetcode.com/discuss/post/8627688/question-by-8660437036-ri0z/
+Author: 8660437036
+
+--- Summary ---
+Title:I have tried multiple approaches using sliding window and monotonic stack, but I'm getting Wrong Answer and Runtime Error.Example:
+Input: nums = [6,3,1,2,4,4]
+k = 7
+Expected Output: 17
+Could anyone help me with:
+The correct optimized approach.
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - Monotonic Stack (monotonic-stack) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Y240crRZ
+Title: 6+ YOE | Oracle | 25 LPA | Struggling to Switch – Need Genuine Advice
+Slug: 6-yoe-oracle-25-lpa-struggling-to-switch-dw5t
+Article Type: DISCUSSION
+Posted: 2026-11-28 17:40:18 IST
+Updated: 2026-11-28 19:26:02 IST
+URL: https://leetcode.com/discuss/post/8627604/6-yoe-oracle-25-lpa-struggling-to-switch-dw5t/
+Author: 
+
+--- Summary ---
+Hi everyone,I'm currently working at Oracle with 6+ years of experience, primarily in Java.My current situation:
+YOE: 6+ years
+Organization: Oracle
+Tech Stack: Java
+Current CTC: 24 LPA
+Hikes/Stocks: No significant hikes and no stocks.
+I'm trying to s
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NWEvMLWb
+Title: Seeking Advice on Amazon SDE-1 Applications and Interview Shortlisting
+Slug: seeking-advice-on-amazon-sde-1-applicati-27pk
+Article Type: DISCUSSION
+Posted: 2026-11-28 17:18:15 IST
+Updated: 2026-11-28 17:18:15 IST
+URL: https://leetcode.com/discuss/post/8627587/seeking-advice-on-amazon-sde-1-applicati-27pk/
+Author: 
+
+--- Summary ---
+I have successfully cleared Amazon's Online Assessment (OA) multiple times over the past two years, but unfortunately, I have never received an interview opportunity.On one occasion, I even received an email asking me to fill out an additional form,
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Career (career) []
+  - Job Search (job-search-2) []
+  - amazon sde1 (amazon-sde1-2) []
+  - looking for a job (looking-for-a-job) []
+  - Jobsearch (jobsearch-2) []
+  - Job Switch (job-switch-2) []
+  - - India Tech Jobs (india-tech-jobs) []
+  - India Tech Jobs (india-tech-jobs-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fxnKmL16
+Title: SDE 3 | WorkIndia | 4+ YOE | 48 LPA
+Slug: sde-3-workindia-4-yoe-48-lpa-by-y_missio-zql2
+Article Type: DISCUSSION
+Posted: 2026-11-28 16:52:17 IST
+Updated: 2026-11-28 16:53:32 IST
+URL: https://leetcode.com/discuss/post/8627557/sde-3-workindia-4-yoe-48-lpa-by-y_missio-zql2/
+Author: y_mission_2
+
+--- Summary ---
+Education: Tier 2
+Years of Experience: ~5 YOE
+Previous Company: B2C Startup
+Current Comp: 52L(32L Fixed + 20L ESOPs)Company: WorkIndia
+Role: SDE 3
+Location: Bangalore
+Base: 46L
+Bonus: 2L
+CTC: 48LVerdict: Rejected OfferFelt lowballed. 3 better offers
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  THUMBS_DOWN: 1
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mTbm7ZAb
+Title: Stop Memorizing DSA Solutions. Start Understanding the Logic.
+Slug: stop-memorizing-dsa-solutions-start-unde-qxf1
+Article Type: DISCUSSION
+Posted: 2026-11-28 14:23:55 IST
+Updated: 2026-11-28 14:23:55 IST
+URL: https://leetcode.com/discuss/post/8627432/stop-memorizing-dsa-solutions-start-unde-qxf1/
+Author: Siddharthatiwari007
+
+--- Summary ---
+When I started learning DSA, I thought solving more problems meant getting better at programming.But I gradually realized something important:Understanding the logic is more important than memorizing code.Brute force is not always bad; it's often the
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
