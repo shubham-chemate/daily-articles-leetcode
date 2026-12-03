@@ -1,0 +1,649 @@
+LeetCode Discuss - Latest 28 Articles
+Fetched on: 2026-12-03 06:27:27 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tMzkTjiK
+Title: Is LMTS in Salesforce posible with 6.5+ yoe?
+Slug: is-lmts-in-salesforce-posible-with-65-yo-wxcm
+Article Type: DISCUSSION
+Posted: 2026-12-03 03:47:22 IST
+Updated: 2026-12-03 03:47:59 IST
+URL: https://leetcode.com/discuss/post/8632506/is-lmts-in-salesforce-posible-with-65-yo-wxcm/
+Author: 
+
+--- Summary ---
+Hey Leetcoders,Needed your help.
+I am currently working in tier 1 product mnc Google/Microsoft and had recent interview loop with Salesforce.
+Very strong interview feedback with LMTS indications.Salesforce folks will really appreciate your suggestion
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 5K48Ju8M
+Title: 100 Days of DSA Challenge – Day 1/100 -Done 
+Slug: 100-days-of-dsa-challenge-day-1100-done-hbeie
+Article Type: DISCUSSION
+Posted: 2026-12-03 00:47:08 IST
+Updated: 2026-12-03 00:47:08 IST
+URL: https://leetcode.com/discuss/post/8632432/100-days-of-dsa-challenge-day-1100-done-hbeie/
+Author: isM2cbHNjO
+
+--- Summary ---
+Starting December 2, I'm taking on a 100-day challenge to strengthen my Data Structures and Algorithms skills.The goal isn't just to solve problems, but to improve my problem-solving ability, understand concepts deeply, and become more confident with
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tKyBpdDS
+Title: Oscar Health 2026 Nov - Backend Initial Interview
+Slug: oscar-health-2026-nov-backend-initial-in-5m8d
+Article Type: DISCUSSION
+Posted: 2026-12-02 21:36:36 IST
+Updated: 2026-12-02 21:37:27 IST
+URL: https://leetcode.com/discuss/post/8632239/oscar-health-2026-nov-backend-initial-in-5m8d/
+Author: user9046
+
+--- Summary ---
+First problem was converting from English to Morse code,
+Next was tougher (not too tough) - but to convert from Morse code to possible english values.
+Solved using DFS and o(n square)https://leetcode.com/problems/unique-morse-code-words/description/
+
+--- Tags ---
+  - Oscar Health (oscar-health) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Am3GQa9z
+Title: LeetCode 2076 – Process Restricted Friend Requests | DSU Approach
+Slug: leetcode-2076-process-restricted-friend-e448e
+Article Type: DISCUSSION
+Posted: 2026-12-02 21:05:50 IST
+Updated: 2026-12-02 21:05:50 IST
+URL: https://leetcode.com/discuss/post/8632206/leetcode-2076-process-restricted-friend-e448e/
+Author: code_with_ujjwal26
+
+--- Summary ---
+LeetCode 2076 – Process Restricted Friend Requests | DSU ApproachHey everyone! 👋Today I solved LeetCode 2076 – Process Restricted Friend Requests (Hard) using Disjoint Set Union (DSU).💡 ApproachThe main idea is to use Union Find to maintain connected
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1qxdIbuM
+Title: Atlassian : Recruiter indicating Downlevel to p40, appeared for P50 backend interviews
+Slug: atlassian-recruiter-indicating-downlevel-4fuw
+Article Type: DISCUSSION
+Posted: 2026-12-02 21:03:10 IST
+Updated: 2026-12-02 21:08:16 IST
+URL: https://leetcode.com/discuss/post/8632203/atlassian-recruiter-indicating-downlevel-4fuw/
+Author: anonymmm
+
+--- Summary ---
+My interviews went pretty well, recruiter is indicating a downlevel, basis of managerial and system design (but I feels they went really good). Is it still possible that HC can consider me for P50 ?
+Is it worth considering the p40, and what would be
+
+--- Tags ---
+  - Atlassian (atlassian) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FX232Tqv
+Title: UiPath Software engineer 2 offer 
+Slug: uipath-software-engineer-2-offer-by-anon-5j8s
+Article Type: DISCUSSION
+Posted: 2026-12-02 20:56:55 IST
+Updated: 2026-12-02 20:56:55 IST
+URL: https://leetcode.com/discuss/post/8632197/uipath-software-engineer-2-offer-by-anon-5j8s/
+Author: 
+
+--- Summary ---
+Role: Software Engineer II
+Experience: 5 years
+Location: Hyderabad
+Base salary: ₹44 LPA
+Variable pay: ₹4.4 LPA (10% of base)
+Stock grant: 85,000vestingover4years;assumingequalannualvesting,first−yearstockis21,250, approximately ₹19.75 LPA at the RBI
+
+--- Tags ---
+  - UiPath (uipath) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0ZCmeFBA
+Title: Day 118 of My DSA Journey | Smallest String With Swaps
+Slug: day-118-of-my-dsa-journey-smallest-strin-qztv
+Article Type: DISCUSSION
+Posted: 2026-12-02 20:52:01 IST
+Updated: 2026-12-02 20:52:01 IST
+URL: https://leetcode.com/discuss/post/8632188/day-118-of-my-dsa-journey-smallest-strin-qztv/
+Author: JayeshAmundkar
+
+--- Summary ---
+Today marks Day 118 of my DSA journey, and I solved Smallest String With Swaps (LeetCode 1202).This problem focuses on finding the lexicographically smallest string that can be obtained by swapping characters at pairs of indices any number of times.T
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yEzMvLHp
+Title: Shnoor International LLC – On-Campus Internship Interview Experience | Tier-3 College 
+Slug: shnoor-international-llc-on-campus-inter-nd2w
+Article Type: DISCUSSION
+Posted: 2026-12-02 20:00:29 IST
+Updated: 2026-12-02 20:00:29 IST
+URL: https://leetcode.com/discuss/post/8632117/shnoor-international-llc-on-campus-inter-nd2w/
+Author: Gugant
+
+--- Summary ---
+Hey everyone!One of my friends from our college recently went through the on-campus recruitment process at Shnoor International LLC and successfully secured an internship offer!We're from a Tier-3 college, and I thought I'd share his interview experi
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wSIzuyUr
+Title: Cashfree SDE-2 Interview Experience | Backend Engineer | 3.5 YOE
+Slug: cashfree-sde-2-interview-experience-back-2e09
+Article Type: DISCUSSION
+Posted: 2026-12-02 19:15:31 IST
+Updated: 2026-12-02 19:15:31 IST
+URL: https://leetcode.com/discuss/post/8632069/cashfree-sde-2-interview-experience-back-2e09/
+Author: 
+
+--- Summary ---
+Cashfree SDE-2 Interview Experience | Backend Engineer | 3.5 YOECompany: Cashfree Payments
+Role: SDE-2
+Experience: 3.5 YOE
+Difficulty: Medium–Hard
+Interview Process: 3 Technical Rounds + 1 HR RoundInterview ProcessA recruiter from Cashfree contacted
+
+--- Tags ---
+  - Cashfree (cashfree) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kUvLre9Z
+Title: Interview Cracking in 2026: What you NEED ✅ VS What you DON'T need ❌
+Slug: interview-cracking-in-2026-what-you-need-hjdm
+Article Type: DISCUSSION
+Posted: 2026-12-02 18:39:56 IST
+Updated: 2026-12-02 18:39:56 IST
+URL: https://leetcode.com/discuss/post/8632015/interview-cracking-in-2026-what-you-need-hjdm/
+Author: KFdDr3BcF2
+
+--- Summary ---
+What you NEED ✅
+Solid basics in your field. Interviewers still test fundamentals first, so know your core skills cold.
+AI-tool fluency. Show how you use AI (ChatGPT, Claude, Copilot, etc.) to work faster, and be ready to explain where you double-chec
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: u91mJVDS
+Title: Amazon | New Grad - Optimal approach verbally with hints, no code written. Any chance of passing?
+Slug: amazon-new-grad-optimal-approach-verball-p84t
+Article Type: DISCUSSION
+Posted: 2026-12-02 18:02:23 IST
+Updated: 2026-12-02 18:02:23 IST
+URL: https://leetcode.com/discuss/post/8631970/amazon-new-grad-optimal-approach-verball-p84t/
+Author: 
+
+--- Summary ---
+Hi everyone,I just finished a 30-minute technical phone screen for an Amazon New Grad SDE role and wanted to hear from others who had a similar experience.The interviewer went straight into a Medium-Hard greedy + heap style problem (won't share the e
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Phone Screening (phone-screening) []
+  - Interview (interview) []
+  - 2026 graduate (2026-graduate) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BtCp13h8
+Title: How to Read a Coding Problem Statement So You Solve the Right Problem
+Slug: how-to-read-a-coding-problem-statement-s-i7s2
+Article Type: DISCUSSION
+Posted: 2026-12-02 16:57:47 IST
+Updated: 2026-12-02 16:57:47 IST
+URL: https://leetcode.com/discuss/post/8631895/how-to-read-a-coding-problem-statement-s-i7s2/
+Author: BDiyWTNaQW
+
+--- Summary ---
+A lot of wrong answers come from solving a slightly different problem than the one asked. Here is the routine I use before writing any code.
+
+Read the whole statement twice. The first read gives you the shape of the problem. The second read catches t
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DVdQc7J9
+Title: What Interview Questions Did Your Company Ask ⁉️
+Slug: what-interview-questions-did-your-compan-72ss
+Article Type: DISCUSSION
+Posted: 2026-12-02 15:46:26 IST
+Updated: 2026-12-02 15:46:26 IST
+URL: https://leetcode.com/discuss/post/8631825/what-interview-questions-did-your-compan-72ss/
+Author: ShiYoBo
+
+--- Summary ---
+For those who've recently joined companies like Google, Microsoft, Amazon, Meta, Atlassian, or other tech companies, could you share the actual questions you were asked during your interviews?It would be helpful for students and developers preparing
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hrruvlAS
+Title:  Can You Move Abroad Through an Internal Company Transfer ⁉️
+Slug: can-you-move-abroad-through-an-internal-yona8
+Article Type: DISCUSSION
+Posted: 2026-12-02 15:44:42 IST
+Updated: 2026-12-02 15:44:42 IST
+URL: https://leetcode.com/discuss/post/8631821/can-you-move-abroad-through-an-internal-yona8/
+Author: ShiYoBo
+
+--- Summary ---
+Suppose you're working as a Software Engineer at a multinational company like Google, Microsoft, Amazon, or another company with offices in multiple countries.Instead of applying for jobs abroad from scratch, can you request an internal transfer from
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  THUMBS_DOWN: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ChAALqat
+Title: Is Amazon Really That Difficult to Work At ⁉️
+Slug: is-amazon-really-that-difficult-to-work-7qmei
+Article Type: DISCUSSION
+Posted: 2026-12-02 15:41:05 IST
+Updated: 2026-12-02 15:41:05 IST
+URL: https://leetcode.com/discuss/post/8631814/is-amazon-really-that-difficult-to-work-7qmei/
+Author: ShiYoBo
+
+--- Summary ---
+Amazon is one of the most discussed companies among software engineers, especially when it comes to its work culture, on-call responsibilities, performance expectations, and career growth.I've seen completely different experiences shared by employees
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Career (career) []
+
+--- Reactions ---
+  THUMBS_DOWN: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FpLF3U5x
+Title: What Really Happens After You Clear All Interview Rounds ⁉️
+Slug: what-really-happens-after-you-clear-all-sdkc4
+Article Type: DISCUSSION
+Posted: 2026-12-02 15:40:35 IST
+Updated: 2026-12-02 15:40:35 IST
+URL: https://leetcode.com/discuss/post/8631812/what-really-happens-after-you-clear-all-sdkc4/
+Author: ShiYoBo
+
+--- Summary ---
+I've seen candidates clear multiple technical rounds at companies like Google, Microsoft, Amazon, and Meta, only to face weeks of uncertainty before receiving a final decision.What's confusing is that passing the coding and system design rounds doesn
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: sxak4wZc
+Title: What Actually Gets Your Resume Shortlisted at Google ⁉️
+Slug: what-actually-gets-your-resume-shortlist-ah7q
+Article Type: DISCUSSION
+Posted: 2026-12-02 15:40:10 IST
+Updated: 2026-12-02 15:40:10 IST
+URL: https://leetcode.com/discuss/post/8631811/what-actually-gets-your-resume-shortlist-ah7q/
+Author: ShiYoBo
+
+--- Summary ---
+I've seen developers with strong DSA skills, good projects, and solid technical knowledge struggle to get interview calls from Google, while others manage to get shortlisted without having an exceptional competitive programming profile.I'm curious wh
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iIvPEOTM
+Title: Google India AE: Cleared all tech rounds, stuck in Active Pool + G&L redo - realistic chances ?
+Slug: google-india-ae-cleared-all-tech-rounds-81m1x
+Article Type: DISCUSSION
+Posted: 2026-12-02 14:15:53 IST
+Updated: 2026-12-02 14:26:10 IST
+URL: https://leetcode.com/discuss/post/8631704/google-india-ae-cleared-all-tech-rounds-81m1x/
+Author: 
+
+--- Summary ---
+Company : Google
+Role : Application Engineer (L4)
+YOE: ~4 (Java / Spring Boot backend) | Location: IndiaLooking for an honest reality check from Googlers or anyone who has been in a similar boat.My situation:
+
+Completed the interview loop for General
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Technical Interview (technical-interview) [COMPANY]
+  - Career (career) []
+  - interview experience (interview-experience) []
+  - Interview (interview) []
+  -  ApplicationEngineer (applicationengineer-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pUngwKEi
+Title: Did anybody come to know how to use beta Project feature??
+Slug: did-anybody-come-to-know-how-to-use-beta-4260
+Article Type: DISCUSSION
+Posted: 2026-12-02 13:56:10 IST
+Updated: 2026-12-02 13:56:10 IST
+URL: https://leetcode.com/discuss/post/8631691/did-anybody-come-to-know-how-to-use-beta-4260/
+Author: Solve_with_Vaibhav
+
+--- Summary ---
+I am really struggling to understand,like how to submit and how to approch and problem statemnt ??
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZTV65j3n
+Title: AI Voice Agents for B2B Sales Follow-up & Lead Qualification — any tool picks or tips?
+Slug: ai-voice-agents-for-b2b-sales-follow-up-rau7j
+Article Type: DISCUSSION
+Posted: 2026-12-02 13:20:42 IST
+Updated: 2026-12-02 13:20:42 IST
+URL: https://leetcode.com/discuss/post/8631661/ai-voice-agents-for-b2b-sales-follow-up-rau7j/
+Author: Msk9vqdNQr
+
+--- Summary ---
+Our SDRs are spending way too much time on manual dialing queues, basic lead screening, and logging CRM notes, so high-intent inbound leads are cooling off before anyone actually calls them back.For anyone using AI voice agents in a B2B sales workflo
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: j2OzQKdo
+Title: (ur thought)for interviews in tcs,wipro,infosis,accenture can i need graphs,backtracking and DP's ?
+Slug: ur-thoughtfor-interviews-in-tcswiproinfo-j5i5
+Article Type: DISCUSSION
+Posted: 2026-12-02 13:06:31 IST
+Updated: 2026-12-02 13:06:31 IST
+URL: https://leetcode.com/discuss/post/8631643/ur-thoughtfor-interviews-in-tcswiproinfo-j5i5/
+Author: dasika_sarath_kumar
+
+--- Summary ---
+i am a bsc(aiml) student pursuing my final year can i need graphs,backtracking and DP's for companies like tcs,wipro,infosis and accenture
+or mastering normal dsa without these is enough? can anyone give me suggestions...
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Wipro (wipro) [COMPANY]
+  - Accenture (accenture) [COMPANY]
+  - tcs (tcs) [COMPANY]
+  - DSA (dsa) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ezcHudVO
+Title: December Challenge – Day 2
+Slug: december-challenge-day-2-by-aroravansh-c-xv1w
+Article Type: DISCUSSION
+Posted: 2026-12-02 11:31:55 IST
+Updated: 2026-12-02 11:31:55 IST
+URL: https://leetcode.com/discuss/post/8631538/december-challenge-day-2-by-aroravansh-c-xv1w/
+Author: aroravansh-cyber
+
+--- Summary ---
+Solved LeetCode 1202 using DisjointSetUnion(DSU) and Sorting.
+Key Implementation DetailsDSU: Connected indices into groups using the Union-Find approach.PathCompression: Optimized parent lookup to make group identification faster.Sorting: Sorted char
+
+--- Tags ---
+  - Union-Find (union-find) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+  - Disjoint Set Union (DSU) (disjoint-set-union-dsu) []
+  - Path Compression (path-compression-2) []
+  - Greedy Algorithm (greedy-algorithm-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nYGRRovB
+Title: Tekion OA question
+Slug: tekion-oa-question-by-harshitha_yelchuri-7xam
+Article Type: DISCUSSION
+Posted: 2026-12-02 11:08:40 IST
+Updated: 2026-12-02 11:08:40 IST
+URL: https://leetcode.com/discuss/post/8631513/tekion-oa-question-by-harshitha_yelchuri-7xam/
+Author: Harshitha_Yelchuri
+
+--- Summary ---
+32 technical mcq are given along with a coding question:API Rate Limit Violation DetectionDifficulty: Medium
+Topics: Sorting, HashMap, Queue, Sliding WindowProblem DescriptionA system provides API access to multiple users. To prevent excessive API us
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - Tekion (tekion) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - sliding window technique (sliding-window-technique) []
+  - Interview (interview) []
+  - Rate Limiter (rate-limiter) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: PBGqnObZ
+Title: .NET developer (2.8 YOE) preparing for an MNC switch: what am I missing? Looking for honest guidance
+Slug: net-developer-28-yoe-preparing-for-an-mn-xjkp
+Article Type: DISCUSSION
+Posted: 2026-12-02 09:21:52 IST
+Updated: 2026-12-02 09:21:52 IST
+URL: https://leetcode.com/discuss/post/8631423/net-developer-28-yoe-preparing-for-an-mn-xjkp/
+Author: Sandhoshsivan
+
+--- Summary ---
+Hi everyone,I'm Sandhoshsivan M, a .NET developer with 2.8 years of experience (C#, ASP.NET Core, SQL Server, microservices, Azure basics). I'm trying to switch to a product company or MNC so I can grow and support my family better.What I'm doing rig
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: AkG5Nyq2
+Title: Amazon interview Experience
+Slug: amazon-interview-experience-by-anonymous-fi3w
+Article Type: DISCUSSION
+Posted: 2026-12-02 07:07:43 IST
+Updated: 2026-12-02 07:07:43 IST
+URL: https://leetcode.com/discuss/post/8631352/amazon-interview-experience-by-anonymous-fi3w/
+Author: 
+
+--- Summary ---
+Level: L5 front End DevPhone Screen:
+1] 3 LP questions
+2] Pizza LLD questionLoop Round:
+1] AI coding round: use any AI coding tool to build a full functional 1 screen mobile app Functional requirnment were given. NO LP questins.2] LLD Round
+3 LP ques
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OlRrCh9S
+Title: Amazon interviews were inclined but the offer is pending  further approvals has anyone experienced
+Slug: amazon-interviews-were-inclined-but-the-72sad
+Article Type: DISCUSSION
+Posted: 2026-12-02 07:00:16 IST
+Updated: 2026-12-02 07:00:34 IST
+URL: https://leetcode.com/discuss/post/8631346/amazon-interviews-were-inclined-but-the-72sad/
+Author: 
+
+--- Summary ---
+Hi everyone,I recently completed my interview loop at Amazon. The recruiter informed me that the interviewers were inclined and would like to proceed with my application, but they need to secure further approvals first. They mentioned that the team i
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: X74MLA5K
+Title: Need advice: Groww vs FloQast for an SDE 2 role (India)
+Slug: need-advice-groww-vs-floqast-for-an-sde-e6wrf
+Article Type: DISCUSSION
+Posted: 2026-12-02 01:48:09 IST
+Updated: 2026-12-02 01:48:09 IST
+URL: https://leetcode.com/discuss/post/8631234/need-advice-groww-vs-floqast-for-an-sde-e6wrf/
+Author: 
+
+--- Summary ---
+I've got two SDE 2 offers and would love input from people who've worked at either company or faced a similar choice.YOE: 3.5Offer 1: GrowwLocation: Bangalore, 5 days WFO
+Base: 34 LPA
+Joining bonus: 2L (one-time)
+Stock: 16L vesting 25% per year (4L/y
+
+--- Tags ---
+  - Groww (groww) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: sS4NUknV
+Title: usb2shell is chaos
+Slug: usb2shell-is-chaos-by-deadiv-o1lf
+Article Type: DISCUSSION
+Posted: 2026-12-02 01:27:37 IST
+Updated: 2026-12-02 01:27:37 IST
+URL: https://leetcode.com/discuss/post/8631220/usb2shell-is-chaos-by-deadiv-o1lf/
+Author: DeadIV
+
+--- Summary ---
+USB2Shell: Can Plugging in a USB Give Someone Root Access to Linux?Imagine leaving your Linux computer locked, walking away for a minute, and someone plugging a USB device into it.You haven't opened any files. You haven't mounted the drive. Nobody ha
+
+--- Reactions ---
+  UPVOTE: 2
+
