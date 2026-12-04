@@ -1,0 +1,682 @@
+LeetCode Discuss - Latest 28 Articles
+Fetched on: 2026-12-04 09:00:02 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LY71Xr9t
+Title: Where can I get test cases for Leetcode problems?
+Slug: where-can-i-get-test-cases-for-leetcode-39mfh
+Article Type: DISCUSSION
+Posted: 2026-12-04 08:42:44 IST
+Updated: 2026-12-04 08:42:44 IST
+URL: https://leetcode.com/discuss/post/8633648/where-can-i-get-test-cases-for-leetcode-39mfh/
+Author: littlecodes
+
+--- Summary ---
+I guess this question has been asked before, but I could not find a proper answer. It looks like LeetCode does not let us see the test cases for problems, except when our code fails a test. In that case, they show only the failing test.Are there any
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yjkpBvXB
+Title: AI-assisted coding rounds in 2026: what Meta, Google and Microsoft are asking, and how people prep
+Slug: ai-assisted-coding-rounds-in-2026-what-m-mcbq
+Article Type: DISCUSSION
+Posted: 2026-12-04 06:33:01 IST
+Updated: 2026-12-04 06:33:01 IST
+URL: https://leetcode.com/discuss/post/8633592/ai-assisted-coding-rounds-in-2026-what-m-mcbq/
+Author: zewaldo123
+
+--- Summary ---
+There have been a lot of posts here and on Blind lately asking what the new AI-assisted coding rounds look like, so here's a summary of what people have been reporting, plus the prep options that keep coming up. Corrections welcome from anyone who ha
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Meta (facebook) [COMPANY]
+  - Microsoft (microsoft) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Wwpz157v
+Title: 100 Days of DSA Challenge – Day 2/100
+Slug: 100-days-of-dsa-challenge-day-2100-by-is-89ou
+Article Type: DISCUSSION
+Posted: 2026-12-04 02:38:39 IST
+Updated: 2026-12-04 02:39:15 IST
+URL: https://leetcode.com/discuss/post/8633517/100-days-of-dsa-challenge-day-2100-by-is-89ou/
+Author: isM2cbHNjO
+
+--- Summary ---
+Today, I solved LeetCode 81 – Search in Rotated Sorted Array II (Medium)
+Problem: Given a rotated sorted array that may contain duplicate elements, determine whether a target value exists in the array.Approach: Binary Search
+Initialized two pointers:
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UcKxnMcw
+Title: Expedia Software Development Engineer II - Core AI Experiences Interview
+Slug: expedia-software-development-engineer-ii-4ukq
+Article Type: DISCUSSION
+Posted: 2026-12-04 00:28:51 IST
+Updated: 2026-12-04 02:04:55 IST
+URL: https://leetcode.com/discuss/post/8633452/expedia-software-development-engineer-ii-4ukq/
+Author: keerthi_kolan
+
+--- Summary ---
+Hi everyone,I have a screening round coming up for the Software Development Engineer II – Core AI Experiences role and would love some insight from anyone who's been through it.Location: San Jose, CAA few specific questions:What format was the screen
+
+--- Tags ---
+  - Expedia (expedia) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9AEodfiB
+Title: Sliding Window and Prefix Sum Master Guide
+Slug: sliding-window-and-prefix-sum-master-gui-0a5m
+Article Type: DISCUSSION
+Posted: 2026-12-04 00:18:52 IST
+Updated: 2026-12-04 00:18:52 IST
+URL: https://leetcode.com/discuss/post/8633444/sliding-window-and-prefix-sum-master-gui-0a5m/
+Author: uvasistha2
+
+--- Summary ---
+Sliding Window and Prefix Sum CompleteHow does a Sliding Window  work?
+A sliding window works on contiguous subarrays/substrings only when the window condition is monotonic:
+• Expanding (right++) pushes the window toward becoming VALID (for Shortest
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - Prefix Sum (prefix-sum) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 26ZC49d3
+Title: Microsoft Redmond Onsite | SWE II/ Senior SWE (Agentic Security) | What to expect for 2X 1-Hr rounds
+Slug: microsoft-redmond-onsite-swe-ii-senior-s-05aj
+Article Type: DISCUSSION
+Posted: 2026-12-04 00:16:02 IST
+Updated: 2026-12-04 00:16:02 IST
+URL: https://leetcode.com/discuss/post/8633439/microsoft-redmond-onsite-swe-ii-senior-s-05aj/
+Author: pavanreddyr97
+
+--- Summary ---
+Hi all,I have an upcoming final round onsite at Microsoft (Redmond) for a SWE II / Senior SWE position in the Agentic Security Organization (focused on distributed data platforms, graph workloads, and AI agent runtime/orchestration).Interview Structu
+
+--- Tags ---
+  - Microsoft (microsoft) [COMPANY]
+  - System Design (system-design) []
+  - Mid Level (mid-level) []
+  - Onsite (onsite) []
+  - Redmond (redmond) []
+  - Interview (interview) []
+  - Senior Level (senior-level) []
+  - #software engineering (software-engineering-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: jEnEkwe1
+Title: What can be the output of Hiring committee 
+Slug: whats-can-be-the-output-of-hiring-commit-wq2z
+Article Type: DISCUSSION
+Posted: 2026-12-03 22:35:56 IST
+Updated: 2026-12-03 22:38:47 IST
+URL: https://leetcode.com/discuss/post/8633347/whats-can-be-the-output-of-hiring-commit-wq2z/
+Author: 
+
+--- Summary ---
+RatingsCoding Round 1 - Hire (strong feedback)
+Googlyness - Lean Hire (good feedback)
+Coding Round 2 - Strong Hire
+System Desing - Hire (strong feedback)
+Coding Round 3 - NoHire (okay to weak feedback)
+Coding Round 4 (arranged as the last round was n
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Career (career) []
+  - Compensation (compensation) []
+  - Interview (interview) []
+  - google india (google-india-2) []
+  - L5 google (l5-google) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: shm509Ht
+Title: Flipkart | SDE 2 Backend Machine Coding Round | Smart Home System
+Slug: flipkart-sde-2-backend-machine-coding-ro-hcd5
+Article Type: DISCUSSION
+Posted: 2026-12-03 22:32:40 IST
+Updated: 2026-12-03 22:32:40 IST
+URL: https://leetcode.com/discuss/post/8633339/flipkart-sde-2-backend-machine-coding-ro-hcd5/
+Author: 
+
+--- Summary ---
+Flipkart Machine coding round | SDE 2 | BackendSmart Home SystemDescription To build an IoT based Home Automation SystemDevice  Features
+
+A SmartHome device
+a. Google Home
+b. Alexa
+c. More can be added
+
+
+Smart Appliance
+a. Generic Electrical Devices
+
+--- Tags ---
+  - Flipkart (flipkart) [COMPANY]
+  - Interview (interview) []
+  - machine coding (machine-coding-2) []
+  - SDE 2 (sde-2-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: HH0pmkgL
+Title: Day 119 of My DSA Journey | Sort Items by Groups Respecting Dependencies
+Slug: day-119-of-my-dsa-journey-sort-items-by-npkc2
+Article Type: DISCUSSION
+Posted: 2026-12-03 20:52:49 IST
+Updated: 2026-12-03 20:52:49 IST
+URL: https://leetcode.com/discuss/post/8633246/day-119-of-my-dsa-journey-sort-items-by-npkc2/
+Author: JayeshAmundkar
+
+--- Summary ---
+Today marks Day 119 of my DSA journey, and I solved Sort Items by Groups Respecting Dependencies (LeetCode 1203).This problem focuses on arranging items while satisfying two conditions: all dependencies must be respected, and items belonging to the s
+
+--- Tags ---
+  - Topological Sort (topological-sort) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: K3W0mBR8
+Title: Amazon System design (SDE-2 / L5 ) : Design a Scalable Notification service(25k-35k RPS , 90% write)
+Slug: amazon-system-design-sde-2-l5-design-a-s-n22o
+Article Type: DISCUSSION
+Posted: 2026-12-03 19:38:31 IST
+Updated: 2026-12-03 19:38:31 IST
+URL: https://leetcode.com/discuss/post/8633173/amazon-system-design-sde-2-l5-design-a-s-n22o/
+Author: Heisen_47
+
+--- Summary ---
+This is one of the recently asked Amazon SDE-2 / Senior system design questions (order updates, delivery alerts, OTPs, promo pushes).1. Requirements & Scale Targets
+Functional:
+
+Accept notification requests from internal services (order, shipping, ma
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - System Design (system-design) []
+  - Backend (backend) []
+  - Distributed System (distributed-system) []
+  - Interview (interview) []
+  - Backend SWE2 (backend-swe2) []
+  - Kafka (kafka-2) []
+  - sqs (sqs) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8mVPO3gE
+Title: Topological Sorting
+Slug: topological-sorting-by-8660437036-d1g5
+Article Type: DISCUSSION
+Posted: 2026-12-03 19:37:42 IST
+Updated: 2026-12-03 19:37:42 IST
+URL: https://leetcode.com/discuss/post/8633172/topological-sorting-by-8660437036-d1g5/
+Author: 8660437036
+
+--- Summary ---
+There are numCourses courses you have to take, labelled from 0 to numCourses - 1.You are given an array prerequisites where prerequisites[i] = [a, b] indicates that you must take course b first if you want to take course a.Return True if you can fini
+
+--- Tags ---
+  - Topological Sort (topological-sort) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: InNfW12R
+Title: How to prepare for Amazon LPs
+Slug: how-to-prepare-for-amazon-lps-by-anonymo-yn0e
+Article Type: DISCUSSION
+Posted: 2026-12-03 19:36:40 IST
+Updated: 2026-12-03 19:36:40 IST
+URL: https://leetcode.com/discuss/post/8633168/how-to-prepare-for-amazon-lps-by-anonymo-yn0e/
+Author: 
+
+--- Summary ---
+Hi Everyone, I have the upcoming interviews with Amazon. As I heard, there are LPs asked in every interview. Can anyone help me how to prepare for them?
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TbB8Bcd6
+Title: Design Key-Value Store (System Design HLD)
+Slug: design-key-value-store-system-design-hld-vy58
+Article Type: DISCUSSION
+Posted: 2026-12-03 19:00:54 IST
+Updated: 2026-12-03 19:00:54 IST
+URL: https://leetcode.com/discuss/post/8633142/design-key-value-store-system-design-hld-vy58/
+Author: singhShaurya
+
+--- Summary ---
+Key_value store also known as Key_value Database
+It is a type of NoSQL
+Key should be unique (plain text, hashed key, etc)
+Value can be string,list, object, etc
+Question to be asked in interview -
+Design a Key-Value store that supports
+
+put(key,value
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 5wKiwoF3
+Title: q4pr-serialized-20261203
+Slug: q4pr-serialized-20261203-by-q4probe_lc-6fwx
+Article Type: DISCUSSION
+Posted: 2026-12-03 18:58:25 IST
+Updated: 2026-12-03 18:58:25 IST
+URL: https://leetcode.com/discuss/post/8633139/q4pr-serialized-20261203-by-q4probe_lc-6fwx/
+Author: q4probe_lc
+
+--- Summary ---
+q4pr
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: xFUpaUK2
+Title: Panchayat Season 5
+Slug: panchayat-season-5-by-lokesh-kumar-agraw-6hp5
+Article Type: DISCUSSION
+Posted: 2026-12-03 17:46:12 IST
+Updated: 2026-12-03 17:46:12 IST
+URL: https://leetcode.com/discuss/post/8633094/panchayat-season-5-by-lokesh-kumar-agraw-6hp5/
+Author: Lokesh-Kumar-Agrawal
+
+--- Summary ---
+Panchayat Season 5 is released, and thousands of people across India open Prime Video at almost the same time. Everyone is excited to watch the new episodes. People start pressing the Play button, and millions of requests begin reaching the platform.
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SZpXdIOB
+Title: Itc Infotech Chennai Interview Experience (Principal Engineer Role)
+Slug: itc-infotech-chennai-interview-experienc-xech
+Article Type: DISCUSSION
+Posted: 2026-12-03 16:24:52 IST
+Updated: 2026-12-03 16:24:52 IST
+URL: https://leetcode.com/discuss/post/8633024/itc-infotech-chennai-interview-experienc-xech/
+Author: elavarasan92
+
+--- Summary ---
+ITC Infotech – Principal Engineer Interview ExperienceRole: Principal EngineerQuestions Asked
+
+Explain your current application architecture.
+
+
+JWT & Microsoft Entra ID
+
+Explain the internal working of JWT.
+What is the difference between access token
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: jylLt5Ga
+Title: Cashfree SDE-2 Compensation | Backend Engineer | 3.5 YOE
+Slug: cashfree-sde-2-compensation-backend-engi-ex0m
+Article Type: DISCUSSION
+Posted: 2026-12-03 16:14:32 IST
+Updated: 2026-12-03 16:14:32 IST
+URL: https://leetcode.com/discuss/post/8633012/cashfree-sde-2-compensation-backend-engi-ex0m/
+Author: 
+
+--- Summary ---
+CompensationCompany: Cashfree
+Location: Bangalore 5 Days WFO
+Role: SDE-2
+Experience: 3.5 YOEComponentCompensationBase Salary₹26 LPAVariable Bonus₹2 LPAStock Bonus (4-year vesting)~₹14 LPATotal CTC~₹31.5 LPARead My Interview ExperienceI have shared my
+
+--- Tags ---
+  - Cashfree (cashfree) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mbuGcuaW
+Title: Can You Solve This Greedy Challenge? | Maximum Deliveries with Increasing Fuel Cost | Medium
+Slug: can-you-solve-this-greedy-challenge-maxi-wda7
+Article Type: DISCUSSION
+Posted: 2026-12-03 16:03:42 IST
+Updated: 2026-12-03 16:03:42 IST
+URL: https://leetcode.com/discuss/post/8633004/can-you-solve-this-greedy-challenge-maxi-wda7/
+Author: ratneshk12
+
+--- Summary ---
+Hey everyone!While practicing Greedy Algorithms, I developed a coding challenge with AI assistance that combines sorting, prefix sums, and optimization.Problem: Maximum Deliveries with Increasing Fuel CostYou are given an integer array fuel and an in
+
+--- Tags ---
+  - Greedy (greedy) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kIN1FkAc
+Title: Are We Preparing to Become Software Engineers or Just Professional LeetCode Solvers? 
+Slug: are-we-preparing-to-become-software-engi-q5o5
+Article Type: DISCUSSION
+Posted: 2026-12-03 14:55:35 IST
+Updated: 2026-12-03 14:55:35 IST
+URL: https://leetcode.com/discuss/post/8632933/are-we-preparing-to-become-software-engi-q5o5/
+Author: dhayaldhruv274
+
+--- Summary ---
+We solve hundreds of DSA problems, learn complex algorithms, optimize time and space complexity, and chase contest ratings.But here's a question worth discussing:Does solving 500 LeetCode problems automatically make someone a good Software Engineer?A
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+  - DSA X LIFE (dsa-x-life) []
+
+--- Reactions ---
+  UPVOTE: 2
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vSqsC85O
+Title: Bank of America Interview Experience | Software Engineer Apprentice
+Slug: bank-of-america-interview-experience-sof-8v73
+Article Type: DISCUSSION
+Posted: 2026-12-03 14:22:25 IST
+Updated: 2026-12-03 14:22:25 IST
+URL: https://leetcode.com/discuss/post/8632898/bank-of-america-interview-experience-sof-8v73/
+Author: 
+
+--- Summary ---
+I recently went through the Bank of America hiring process for the Software Engineer Apprentice role. Sharing my complete interview experience.Round 1: Online Assessment (HireVue)The first round was conducted through HireVue and consisted of:
+2 Easy
+
+--- Tags ---
+  - Bank of America (bank-of-america) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+  THUMBS_DOWN: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gTFzCA8x
+Title: What's the best Algorithm?
+Slug: whats-the-best-algorithm-by-deadiv-nz9c
+Article Type: DISCUSSION
+Posted: 2026-12-03 11:56:10 IST
+Updated: 2026-12-03 11:56:10 IST
+URL: https://leetcode.com/discuss/post/8632773/whats-the-best-algorithm-by-deadiv-nz9c/
+Author: DeadIV
+
+--- Summary ---
+By studying algortithms and etc..what's the best algorithm for programming.
+
+--- Tags ---
+  - Algorithm (algorithm) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7jRMup63
+Title: GFG Median in a row-wise sorted Matrix | C++ | O(N log M log(max - min)) Time & O(1) Space.
+Slug: gfg-median-in-a-row-wise-sorted-matrix-c-wbgh
+Article Type: DISCUSSION
+Posted: 2026-12-03 11:12:43 IST
+Updated: 2026-12-03 11:13:35 IST
+URL: https://leetcode.com/discuss/post/8632735/gfg-median-in-a-row-wise-sorted-matrix-c-wbgh/
+Author: sauravsrivastava121
+
+--- Summary ---
+C++ | Brute Force to Optimal (Binary Search + lower_bound / upper_bound) | O(N log M log(max - min)) Time & O(1) SpaceProblem StatementGiven a row-wise sorted matrix mat of size N×M where the total number of elements (N×M) is odd, find the median of
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Math (math) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+  - C++ (cpp) []
+  - 2D Matrix (2d-matrix-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WKDGdQV5
+Title: How's Hotstar as org
+Slug: hows-hotstar-as-org-by-anonymous_user-flhj
+Article Type: DISCUSSION
+Posted: 2026-12-03 11:11:02 IST
+Updated: 2026-12-03 11:11:02 IST
+URL: https://leetcode.com/discuss/post/8632733/hows-hotstar-as-org-by-anonymous_user-flhj/
+Author: 
+
+--- Summary ---
+I have got an offer from hotstar.Current yoe : ~4.4
+College : tier 1.5.
+Current TC : ~41LPA + paper money (~50LPA) (Fully remote)offer 1 (JioStar, BLR):
+~60LPA (base + bonus) => all cash , but pf contri is miniscule.
+notice period : 90 daysConcern :
+
+--- Tags ---
+  - Hotstar (hotstar) [COMPANY]
+  - Compensation (compensation) []
+  - JioStar (jiostar) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UgmP7awJ
+Title: got rejected by DB, Rubrik
+Slug: got-rejected-by-db-rubrik-by-anonymous_u-b7uu
+Article Type: DISCUSSION
+Posted: 2026-12-03 10:39:16 IST
+Updated: 2026-12-03 10:39:16 IST
+URL: https://leetcode.com/discuss/post/8632707/got-rejected-by-db-rubrik-by-anonymous_u-b7uu/
+Author: 
+
+--- Summary ---
+Databricks
+gave all the rounds for DB
+came to know that their bar is too high
+they do not want to compromise even for a delayed correct reponse in the interview
+i have seen companies accepting candidates even if the candidate takes small hint from in
+
+--- Tags ---
+  - Rubrik (rubrik) [COMPANY]
+  - Databricks (databricks) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RW7JEbvh
+Title: Rakuten AI ENGG. 2028 FTE JAPAN TOKYO INTERVIEW
+Slug: rakuten-ai-engg-2028-fte-japan-tokyo-int-h8tb
+Article Type: DISCUSSION
+Posted: 2026-12-03 10:06:56 IST
+Updated: 2026-12-03 10:06:56 IST
+URL: https://leetcode.com/discuss/post/8632683/rakuten-ai-engg-2028-fte-japan-tokyo-int-h8tb/
+Author: 
+
+--- Summary ---
+anybody done any interview for these?
+
+--- Tags ---
+  - Rakuten (rakuten) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uEy8qZPU
+Title: December Challenge – Day 3 
+Slug: december-challenge-day-3-by-aroravansh-c-r4hh
+Article Type: DISCUSSION
+Posted: 2026-12-03 09:00:28 IST
+Updated: 2026-12-03 09:00:28 IST
+URL: https://leetcode.com/discuss/post/8632656/december-challenge-day-3-by-aroravansh-c-r4hh/
+Author: aroravansh-cyber
+
+--- Summary ---
+Solved LeetCode 1203 using TopologicalSorting and Kahn′sAlgorithm.Key Implementation Details
+GroupAssignment: Assigned unique groups to items with no group (-1).
+ItemGraph: Created dependencies between items belonging to the same group.
+GroupGraph: C
+
+--- Tags ---
+  - Graph Theory (graph) [TOPIC]
+  - Topological Sort (topological-sort) [TOPIC]
+  - Kahn's Algorithm (kahn-s-algorithm) []
+  - indegree (indegree-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GLylMCmO
+Title: 2 Years of Experience. 9 Months Without a Job. Still Trying to Make It.
+Slug: 2-years-of-experience-9-months-without-a-tgx8
+Article Type: DISCUSSION
+Posted: 2026-12-03 08:13:55 IST
+Updated: 2026-12-03 08:14:11 IST
+URL: https://leetcode.com/discuss/post/8632626/2-years-of-experience-9-months-without-a-tgx8/
+Author: 
+
+--- Summary ---
+I honestly never thought I would be in this situation.I have nearly 2 years of experience as a Java Backend Developer, working with Core Java, Spring Boot, SQL, and backend development.After my layoff in March 2026, I've been trying to get back into
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tMzkTjiK
+Title: Is LMTS in Salesforce posible with 6.5+ yoe?
+Slug: is-lmts-in-salesforce-posible-with-65-yo-wxcm
+Article Type: DISCUSSION
+Posted: 2026-12-03 03:47:22 IST
+Updated: 2026-12-03 03:47:59 IST
+URL: https://leetcode.com/discuss/post/8632506/is-lmts-in-salesforce-posible-with-65-yo-wxcm/
+Author: 
+
+--- Summary ---
+Hey Leetcoders,Needed your help.
+I am currently working in tier 1 product mnc Google/Microsoft and had recent interview loop with Salesforce.
+Very strong interview feedback with LMTS indications.Salesforce folks will really appreciate your suggestion
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Career (career) []
+
