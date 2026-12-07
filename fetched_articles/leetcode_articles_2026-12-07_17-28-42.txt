@@ -1,0 +1,663 @@
+LeetCode Discuss - Latest 28 Articles
+Fetched on: 2026-12-07 17:28:42 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iVdKYafc
+Title: IDE in coding interviews
+Slug: ide-in-coding-interviews-by-o4zhui9sw3-zbcv
+Article Type: DISCUSSION
+Posted: 2026-12-07 17:04:03 IST
+Updated: 2026-12-07 17:04:03 IST
+URL: https://leetcode.com/discuss/post/8637630/ide-in-coding-interviews-by-o4zhui9sw3-zbcv/
+Author: O4zHUI9SW3
+
+--- Summary ---
+Hi, I have a naive question. Do coding interviews and LLDs at Amazon India require you to compile your code in an IDE ? or is it only a whiteboard coding test.
+Also, if anyone has given an AI assisted coding assesment in Amazon India loop, please sha
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ObeaIUte
+Title: Upcoming virtual screening round for SMTS role at DE Shaw
+Slug: upcoming-virtual-screening-round-for-smt-wdea
+Article Type: DISCUSSION
+Posted: 2026-12-07 15:28:13 IST
+Updated: 2026-12-07 15:28:13 IST
+URL: https://leetcode.com/discuss/post/8637536/upcoming-virtual-screening-round-for-smt-wdea/
+Author: 
+
+--- Summary ---
+Anyone having DE Shaw screening round this week or next week?
+If anyone has appeared recently, guidance will be appreciated.
+
+--- Tags ---
+  - DE Shaw (de-shaw) [COMPANY]
+  - Interview (interview) []
+  - SMTS (smts-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tTu8ZvAk
+Title: Meesho SDE-2 Compensation Breakdown | Backend | ₹41 LPA | 4+ YOE
+Slug: meesho-sde-2-compensation-breakdown-back-is6q
+Article Type: DISCUSSION
+Posted: 2026-12-07 13:04:27 IST
+Updated: 2026-12-07 13:04:27 IST
+URL: https://leetcode.com/discuss/post/8637403/meesho-sde-2-compensation-breakdown-back-is6q/
+Author: 
+
+--- Summary ---
+Company: Meesho
+Role: SDE-2
+Experience: 4+ YOE
+Location: Bangalore
+Difficulty: Medium to HardSharing the compensation details for the SDE-2 role at Meesho.Candidate Details
+Years of Experience: 4+ Years
+Previous Experience: Zeta
+Difficulty: Medium to
+
+--- Tags ---
+  - Meesho (meesho) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: HSPTvtRY
+Title: Day 123 of My DSA Journey | Minimum Number of Food Buckets to Feed the Hamsters
+Slug: day-123-of-my-dsa-journey-minimum-number-9qkl
+Article Type: DISCUSSION
+Posted: 2026-12-07 12:33:57 IST
+Updated: 2026-12-07 12:33:57 IST
+URL: https://leetcode.com/discuss/post/8637371/day-123-of-my-dsa-journey-minimum-number-9qkl/
+Author: JayeshAmundkar
+
+--- Summary ---
+Today marks Day 123 of my DSA journey, and I solved Minimum Number of Food Buckets to Feed the Hamsters (LeetCode 2086).This problem focuses on finding the minimum number of food buckets required to feed all hamsters. Each hamster must have a bucket
+
+--- Tags ---
+  - Greedy (greedy) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zXqZJo7z
+Title:  I made a "year in review" for LeetCode profiles
+Slug: i-made-a-year-in-review-for-leetcode-pro-cgvu
+Article Type: DISCUSSION
+Posted: 2026-12-07 12:05:38 IST
+Updated: 2026-12-07 12:05:38 IST
+URL: https://leetcode.com/discuss/post/8637335/i-made-a-year-in-review-for-leetcode-pro-cgvu/
+Author: iaadi4
+
+--- Summary ---
+I built a side project called Rewound. Paste your LeetCode profile link and it plays your 2026 back as a short story with music: problems solved, your top topics, streaks, your most active days, and a card at the end you can save and share.Try it: ht
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3stOafHS
+Title: Meta
+Slug: meta-by-anonymous_user-wqki
+Article Type: DISCUSSION
+Posted: 2026-12-07 07:58:12 IST
+Updated: 2026-12-07 07:58:12 IST
+URL: https://leetcode.com/discuss/post/8637056/meta-by-anonymous_user-wqki/
+Author: 
+
+--- Summary ---
+Given a string s, determine whether it is a valid number (similar to LeetCode 65 Valid Number).A valid number is defined as:An optional sign (+ or -), followed by an integer or a decimal, optionally followed by an exponent part (e or E, then an optio
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - Meta (facebook) [COMPANY]
+  - DSA (dsa) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IMQXTQV2
+Title: [List] Sparse Matrix Operators & Discrete Boundary Calculus: Replacing DP Across Interval Problems
+Slug: list-sparse-matrix-operators-discrete-bo-r521
+Article Type: DISCUSSION
+Posted: 2026-12-07 07:16:24 IST
+Updated: 2026-12-07 07:16:24 IST
+URL: https://leetcode.com/discuss/post/8637028/list-sparse-matrix-operators-discrete-bo-r521/
+Author: mpractice
+
+--- Summary ---
+Summary of Techniques & Mathematical FormulationsMany 1D and 2D interval problems appear to require Dynamic Programming or nested simulation loops, yet their underlying constraint and indicator matrices share contiguous interval support (the consecut
+
+--- Tags ---
+  - Matrix (matrix) [TOPIC]
+  - DSA (dsa) []
+  - numpy (numpy-2) []
+  - DSA Patterns (dsa-patterns) []
+  - vectorization (vectorization) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZLw0yR4p
+Title: December Challange - Day 7
+Slug: december-challange-day-7-by-aroravansh-c-etr6
+Article Type: DISCUSSION
+Posted: 2026-12-07 07:10:11 IST
+Updated: 2026-12-07 07:10:11 IST
+URL: https://leetcode.com/discuss/post/8637023/december-challange-day-7-by-aroravansh-c-etr6/
+Author: aroravansh-cyber
+
+--- Summary ---
+Solved LeetCode 2086 – Minimum Number of Food Buckets to Feed the Hamsters using Greedy Algorithm.Key Implementation Details
+Traversal: Checked hamsters from left to right.
+Greedy Choice: Preferred placing buckets on the right.
+Optimization: Skipped
+
+--- Tags ---
+  - Greedy (greedy) [TOPIC]
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+  - December LeetCoding Challenge (december-leetcoding-challenge) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Q2Q622qK
+Title: How do you identify the right Dynamic Programming pattern ?
+Slug: how-do-you-identify-the-right-dynamic-pr-u457
+Article Type: DISCUSSION
+Posted: 2026-12-07 04:14:47 IST
+Updated: 2026-12-07 04:14:47 IST
+URL: https://leetcode.com/discuss/post/8636963/how-do-you-identify-the-right-dynamic-pr-u457/
+Author: parajiholkar
+
+--- Summary ---
+I've been spending time improving my Dynamic Programming skills, and one thing I've noticed is that understanding the problem is often harder than writing the actual code.There are several DP patterns, such as:
+1D DP
+2D / Grid DP
+0/1 Knapsack
+Unbound
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: eVdDcr4y
+Title: Attended an interesting Google AI conference
+Slug: attended-an-interesting-google-ai-confer-68q8
+Article Type: DISCUSSION
+Posted: 2026-12-07 02:30:00 IST
+Updated: 2026-12-07 02:30:00 IST
+URL: https://leetcode.com/discuss/post/8636915/attended-an-interesting-google-ai-confer-68q8/
+Author: 
+
+--- Summary ---
+Attended a really interesting AI conference recently, and one discussion got me thinking.We build systems assuming that the user accessing them is always a human. But what happens when AI agents become users too?Agents can interact with systems, acce
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tWgMsn54
+Title: Upcoming Intuit interview - Sr. Staff Engineer - 75 minutes screening round || Bay area
+Slug: upcoming-intuit-interview-sr-staff-engin-28x1
+Article Type: DISCUSSION
+Posted: 2026-12-07 01:55:24 IST
+Updated: 2026-12-07 01:55:42 IST
+URL: https://leetcode.com/discuss/post/8636898/upcoming-intuit-interview-sr-staff-engin-28x1/
+Author: 
+
+--- Summary ---
+Hi All, I have upcoming Phone Screen Round at Intuit for Sr. Staf Engineer role. They mentioned it would consist of 25 minutes of System Design and AI Discussion, 25 minutes of Whiteboard Planning and 25 minutes of coding.Can anyone please share thei
+
+--- Tags ---
+  - Intuit (intuit) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wVb8seVP
+Title: Day 4/100 – LeetCode 154: Find Minimum in Rotated Sorted Array II (Hard)
+Slug: day-4100-leetcode-154-find-minimum-in-ro-z92o
+Article Type: DISCUSSION
+Posted: 2026-12-07 01:32:08 IST
+Updated: 2026-12-07 01:32:08 IST
+URL: https://leetcode.com/discuss/post/8636889/day-4100-leetcode-154-find-minimum-in-ro-z92o/
+Author: isM2cbHNjO
+
+--- Summary ---
+Problem StatementYou are given an array that was originally sorted in ascending order and then rotated between 1 and n times.Your task is to find the minimum element in the rotated array.Note: Unlike the previous problem (LeetCode 153), this array ma
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gMwPk1dK
+Title: 507. Perfect Number
+Slug: 507-perfect-number-by-kartavya-jain-h64b
+Article Type: DISCUSSION
+Posted: 2026-12-06 23:53:51 IST
+Updated: 2026-12-06 23:53:51 IST
+URL: https://leetcode.com/discuss/post/8636827/507-perfect-number-by-kartavya-jain-h64b/
+Author: Kartavya-Jain
+
+--- Summary ---
+IntuitionDuring my first approach to solving this question I tried the brute-force approach. The first obvious solution is to iterate from 1 to num. But this solution has a time complexity of O(n), which can be optimized.ApproachThe approach to solve
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oRkcExaZ
+Title: Amazon SDE-2 | Onlines Assessment (OA) | Coding & Work Simulation
+Slug: amazon-sde-2-onlines-assessment-oa-codin-7xnp
+Article Type: DISCUSSION
+Posted: 2026-12-06 23:26:59 IST
+Updated: 2026-12-07 11:41:12 IST
+URL: https://leetcode.com/discuss/post/8636804/amazon-sde-2-onlines-assessment-oa-codin-7xnp/
+Author: 
+
+--- Summary ---
+I recently took the Amazon SDE II online assessment for a role in Hyderabad. My assessment included a coding question, a debugging exercise, a work simulation, and two work-style surveys.1. Coding — Lexicographically Largest IdentifierThe coding ques
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+  - SDE-2 (sde-2-2) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v7b0Oska
+Title: 2460. Apply Operations to an Array
+Slug: 2460-apply-operations-to-an-array-by-aks-uk6a
+Article Type: DISCUSSION
+Posted: 2026-12-06 23:25:48 IST
+Updated: 2026-12-06 23:25:48 IST
+URL: https://leetcode.com/discuss/post/8636803/2460-apply-operations-to-an-array-by-aks-uk6a/
+Author: Akshithmunigala1
+
+--- Summary ---
+IntuitionWe need to perform two operations:
+If two adjacent elements are equal, double the first element and make the second element 0.
+Move all zeros to the end while maintaining the relative order of non-zero elements.
+We can solve this efficiently
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Two Pointers (two-pointers) [TOPIC]
+  - C++ (cpp) []
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: l5bsIVDE
+Title: Amazon Duplicate Application with Different Emails - Will This Cause Issues?
+Slug: amazon-duplicate-application-with-differ-w7t0
+Article Type: DISCUSSION
+Posted: 2026-12-06 22:17:13 IST
+Updated: 2026-12-06 22:17:13 IST
+URL: https://leetcode.com/discuss/post/8636750/amazon-duplicate-application-with-differ-w7t0/
+Author: 
+
+--- Summary ---
+I applied for an Amazon SDE Intern/SDE role about 15 days ago using Email A and received an Online Assessment (OA) invitation.Later, I accidentally/applied again to the exact same job requisition using Email B with the same resume and identical perso
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Career (career) []
+  - Online Assessment (online-assessment) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: U3ALtD0u
+Title: Urgent help needed : Max Compensation for SMTS Salesforce
+Slug: urgent-help-needed-max-compensation-for-26yv8
+Article Type: DISCUSSION
+Posted: 2026-12-06 20:38:17 IST
+Updated: 2026-12-06 20:38:17 IST
+URL: https://leetcode.com/discuss/post/8636678/urgent-help-needed-max-compensation-for-26yv8/
+Author: 
+
+--- Summary ---
+Hey leetcoders,Can anyone please help me with maximum cap for SMTS band includingBase
+Stocks
+JB/ Relocation - is it applicable?
+Had very strong interview feedback for an SMTS role, with some indications that my profile was being considered at the LMT
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Career (career) []
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nW1pyA4n
+Title: Urgent help needed : Is LMTS possible at Salesforce with 6-7 yoe ?
+Slug: urgent-help-needed-is-lmts-possible-at-s-rgx1
+Article Type: DISCUSSION
+Posted: 2026-12-06 20:37:09 IST
+Updated: 2026-12-06 20:37:09 IST
+URL: https://leetcode.com/discuss/post/8636677/urgent-help-needed-is-lmts-possible-at-s-rgx1/
+Author: 
+
+--- Summary ---
+Had very strong interview feedback for SMTS role, with some indications that my profile being considered at the LMTS level.I'm currently at a FAANG company in India, from old IIT, with compensation already around the SMTS band.I pushed for an LMTS po
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Career (career) []
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RU3nSrDg
+Title: Revrr AI SDE | Round 1
+Slug: revrr-ai-sde-round-1-by-nishit-mangal-m1ph
+Article Type: DISCUSSION
+Posted: 2026-12-06 20:09:44 IST
+Updated: 2026-12-06 20:09:44 IST
+URL: https://leetcode.com/discuss/post/8636634/revrr-ai-sde-round-1-by-nishit-mangal-m1ph/
+Author: nishit-mangal
+
+--- Summary ---
+1. DSA Questionhttps://leetcode.com/problems/apply-operations-to-an-array2. System designProblem Statement
+When a customer places an order, the system needs to suggest the 3 nearest locker locations that have available space for their package size wi
+
+--- Tags ---
+  - System Design (system-design) []
+  - SDE (sde) []
+  - DSA (dsa) []
+  - Interview (interview) []
+  - Revrr AI (revrr-ai) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pSxY4Geu
+Title: Need help choosing between 3 offers - BP vs The Standard vs Nielsen/Gracenote | SSE | 7+ YOE
+Slug: need-help-choosing-between-3-offers-bp-v-76b5
+Article Type: DISCUSSION
+Posted: 2026-12-06 20:04:26 IST
+Updated: 2026-12-07 15:12:46 IST
+URL: https://leetcode.com/discuss/post/8636630/need-help-choosing-between-3-offers-bp-v-76b5/
+Author: 
+
+--- Summary ---
+Hi everyone,I’m looking for some advice on choosing between three offers and would appreciate insights from people who have worked at these companies or have experience with their engineering teams.My Background:
+Experience: 7+ years
+Current Company:
+
+--- Tags ---
+  - Nielsen (nielsen) [COMPANY]
+  - BP (bp) [COMPANY]
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oS7h4ILY
+Title: Offer evaluation: Service Now / Salesforce / Ebay 
+Slug: offer-evaluation-service-now-salesforce-9jobd
+Article Type: DISCUSSION
+Posted: 2026-12-06 19:31:01 IST
+Updated: 2026-12-06 19:31:20 IST
+URL: https://leetcode.com/discuss/post/8636605/offer-evaluation-service-now-salesforce-9jobd/
+Author: EjxtamnKPf
+
+--- Summary ---
+I am confused about whether to join Service Now, Ebay or Salesforce. Please need some insights which one to join.ServiceNow
+Senior Software Engineer
+TC: 160k
+Salesforce
+Member of Technical Staff
+TC: 150k
+Ebay
+MTS-1
+TC: 140k
+I am currently at Microsof
+
+--- Tags ---
+  - eBay (ebay) [COMPANY]
+  - Salesforce (salesforce) [COMPANY]
+  - ServiceNow (servicenow) [COMPANY]
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zujF3JPN
+Title: Complete C++ ✅✅
+Slug: complete-c-by-vishalbhagat185-y887
+Article Type: DISCUSSION
+Posted: 2026-12-06 18:40:44 IST
+Updated: 2026-12-06 18:40:44 IST
+URL: https://leetcode.com/discuss/post/8636560/complete-c-by-vishalbhagat185-y887/
+Author: vishalbhagat185
+
+--- Summary ---
+Complete C++ Roadmap – Beginner to Advanced (2026–2027)C++ Mastery RoadmapPhase 1: C++ FundamentalsWeek 1–2 Days 1–14DayTopics1Introduction to C++, compiler, IDE, first program2Variables, constants, data types3Input/output: cin, cout, getline()4Opera
+
+--- Tags ---
+  - C++ (cpp) []
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wL5e7pWV
+Title: How to Transition from UI Developer to SDE/Backend Engineer?
+Slug: how-to-transition-from-ui-developer-to-s-moyu
+Article Type: DISCUSSION
+Posted: 2026-12-06 18:27:03 IST
+Updated: 2026-12-06 18:27:31 IST
+URL: https://leetcode.com/discuss/post/8636548/how-to-transition-from-ui-developer-to-s-moyu/
+Author: tusharverma25072005
+
+--- Summary ---
+Hi everyone! I'm currently working as a UI Developer Intern at FK Internet and switch to transition into an SDE/Backend role. I've already learned the required backend tech stack good in DSA and System Design as well, but I'm unsure and confused how 
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rTGWzfVB
+Title: 2 years of Experience. 1 year masters in the UK and now its been 1 year without a job
+Slug: 2-years-of-experience-1-year-masters-in-n1x4y
+Article Type: DISCUSSION
+Posted: 2026-12-06 16:52:14 IST
+Updated: 2026-12-06 16:52:14 IST
+URL: https://leetcode.com/discuss/post/8636482/2-years-of-experience-1-year-masters-in-n1x4y/
+Author: Tanvi_Ranganekar
+
+--- Summary ---
+Preparing for Amazon Applied Scientist I (2027) — Looking for GuidanceIt's been a long journey.I started aiming for a career in Data Science back in 2022, when I got my first job as a Functional Tester.After working for two years, I went to the UK to
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Lqedtnfu
+Title: Quick thoughts on DP vs Greedy approaches
+Slug: quick-thoughts-on-dp-vs-greedy-approache-waz1
+Article Type: DISCUSSION
+Posted: 2026-12-06 16:42:30 IST
+Updated: 2026-12-06 16:42:30 IST
+URL: https://leetcode.com/discuss/post/8636472/quick-thoughts-on-dp-vs-greedy-approache-waz1/
+Author: hacker_rokerz
+
+--- Summary ---
+When should I really think about DP instead of Greedy?
+Usually if the local optimal choice doesn't guarantee the global optimum. Greedy is fast but brittle. DP handles overlapping subproblems correctly.What's a good trick for spotting DP?
+Look for pr
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3WTfQhGr
+Title: Indium | Backend Engineer | Final Round | 21 → 30 LPA | Was this bar fair?
+Slug: indium-backend-engineer-final-round-21-3-i2of
+Article Type: DISCUSSION
+Posted: 2026-12-06 16:37:19 IST
+Updated: 2026-12-06 16:37:19 IST
+URL: https://leetcode.com/discuss/post/8636470/indium-backend-engineer-final-round-21-3-i2of/
+Author: 
+
+--- Summary ---
+#Interview #Indium Experience: 6+ years backend (Python/Django, microservices) Round: Final round, about 1 hour (system design + coding) Part 1: System design 1. Design how Uber finds the nearest available driver with millions of users. 2. Follow-up:
+
+--- Tags ---
+  - Compensation (compensation) []
+  - Interview (interview) []
+  - Indium (indium-4) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6do7sKbh
+Title: Completed my 500 days on Leetcode today
+Slug: completed-my-500-days-on-leetcode-today-ik77k
+Article Type: DISCUSSION
+Posted: 2026-12-06 16:20:02 IST
+Updated: 2026-12-06 16:20:02 IST
+URL: https://leetcode.com/discuss/post/8636462/completed-my-500-days-on-leetcode-today-ik77k/
+Author: aayush0_4
+
+--- Summary ---
+One thing I've realised over this journey is that consistency matters more than anything else.Out of these 500 days, my current running streak is 488 days. At this point, solving problems has become more of a daily habit than something I have to push
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fly6nLJU
+Title: Infosys SP / DSE OA | Dec 6, 2026 | 4 Questions
+Slug: infosys-sp-dse-oa-dec-6-2026-4-questions-65wk
+Article Type: DISCUSSION
+Posted: 2026-12-06 15:40:45 IST
+Updated: 2026-12-06 16:45:23 IST
+URL: https://leetcode.com/discuss/post/8636431/infosys-sp-dse-oa-dec-6-2026-4-questions-65wk/
+Author: Sreeraj_R_Menon
+
+--- Summary ---
+Gave the Infosys SP/DSE online assessment today (3 hrs, 4 questions with partial marking). Solved 2/4 completely (12/12 testcases on Q1 and Q2, 0 partials on Q3 and Q4). Sharing a summary of the questions and the approaches I used for the first two:Q
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Bit Manipulation (bit-manipulation) [TOPIC]
+  - Infosys (infosys) [COMPANY]
+  - interview experience (interview-experience) []
+  - Online Assessment (online-assessment) []
+  - interview question (interview-question) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
