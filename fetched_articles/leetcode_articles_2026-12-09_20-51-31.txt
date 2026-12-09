@@ -1,0 +1,749 @@
+LeetCode Discuss - Latest 34 Articles
+Fetched on: 2026-12-09 20:51:31 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IbPLobVL
+Title: LeetCode Problem #217 – Contains Duplicate.
+Slug: leetcode-problem-217-contains-duplicate-unjnv
+Article Type: DISCUSSION
+Posted: 2026-12-09 20:32:34 IST
+Updated: 2026-12-09 20:32:34 IST
+URL: https://leetcode.com/discuss/post/8640621/leetcode-problem-217-contains-duplicate-unjnv/
+Author: 
+
+--- Summary ---
+We'll explore three approaches:
+
+Brute Force Approach
+Use nested loops to check every possible pair.
+Time Complexity: O(n²)
+Space Complexity: O(1)
+
+
+Optimized Approach using Sorting
+Time Complexity: O(n*logn) average
+Space Complexity: O(n)
+
+
+Optimize
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: n6gsLZXs
+Title: 3875. Construct Uniform Parity Array I
+Slug: 3875-construct-uniform-parity-array-i-by-p7hu
+Article Type: DISCUSSION
+Posted: 2026-12-09 20:06:42 IST
+Updated: 2026-12-09 20:06:42 IST
+URL: https://leetcode.com/discuss/post/8640589/3875-construct-uniform-parity-array-i-by-p7hu/
+Author: Kartavya-Jain
+
+--- Summary ---
+IntuitionEvery element in the resulting array must have the same parity, meaning all elements must be either odd or even.If all elements in the original array already have same parity, we can simply keep them unchanged.Otherwise, the array contains b
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OsrKiiTr
+Title: Match Substring After Replacement 
+Slug: match-substring-after-replacement-by-lok-fp4b
+Article Type: DISCUSSION
+Posted: 2026-12-09 19:58:42 IST
+Updated: 2026-12-09 19:58:42 IST
+URL: https://leetcode.com/discuss/post/8640579/match-substring-after-replacement-by-lok-fp4b/
+Author: Loki742
+
+--- Summary ---
+Today I learned LeetCode 3081? No — Match Substring After Replacement. One problem, but several useful lessons about Hash Tables and String Matching.
+
+--- Tags ---
+  - Career (career) []
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EFzIKfpN
+Title: De-Shaw SWE OA | 70LPA CTC | Audio + Video Proctored
+Slug: de-shaw-swe-oa-70lpa-ctc-audio-video-pro-e5p6
+Article Type: DISCUSSION
+Posted: 2026-12-09 19:23:14 IST
+Updated: 2026-12-09 19:23:14 IST
+URL: https://leetcode.com/discuss/post/8640537/de-shaw-swe-oa-70lpa-ctc-audio-video-pro-e5p6/
+Author: 
+
+--- Summary ---
+Given an array of “N” integers - divide them into exactly “k” good subsequences. Each element of the array should be part of a particular subsequence. It can be proven that k should always be <=11 for the given constraints.If, say, elements {a3,a5,a8
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DVthEofX
+Title: Parking lot Low level design
+Slug: parking-lot-low-level-design-by-vishalgu-uy85
+Article Type: DISCUSSION
+Posted: 2026-12-09 16:57:07 IST
+Updated: 2026-12-09 16:57:07 IST
+URL: https://leetcode.com/discuss/post/8640377/parking-lot-low-level-design-by-vishalgu-uy85/
+Author: vishalgusaiwal
+
+--- Summary ---
+Functional requirements
+support multiple vehicle types
+support multiple floor parking lot
+support different ticket pricing for different type of vehicle
+issue ticket and make payment
+support different payment modes
+Design patterns
+factory design patt
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4SqN4VEB
+Title: Amazon Data Engineer I  - Phone Interview
+Slug: amazon-data-engineer-i-phone-interview-b-cukh
+Article Type: DISCUSSION
+Posted: 2026-12-09 16:31:40 IST
+Updated: 2026-12-09 16:34:04 IST
+URL: https://leetcode.com/discuss/post/8640351/amazon-data-engineer-i-phone-interview-b-cukh/
+Author: 
+
+--- Summary ---
+Following are the questions I got in the phone interview. I had to solve these under 50 minutes.Didn't expect pandas questions. I know pandas and have practiced it a lot few months back but didn't expect in the interview. He suggested me to use pyspa
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RJc61EuC
+Title: Tried the Project feature of Leectcode 
+Slug: tried-the-project-feature-of-leectcode-b-anc7
+Article Type: DISCUSSION
+Posted: 2026-12-09 16:07:12 IST
+Updated: 2026-12-09 16:07:12 IST
+URL: https://leetcode.com/discuss/post/8640327/tried-the-project-feature-of-leectcode-b-anc7/
+Author: dev_shrivastava
+
+--- Summary ---
+hey guys , i have just tried the new feature of leetcode or we can say a new section of leetcode i.e Project ..
+I think leetcode is quite trying provide the idea of opensource contribbution in a constrained way not much with that pull push request ,
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: l5bC6Ull
+Title: Need Advice on career
+Slug: need-advice-on-career-by-pra_v_n-s78c
+Article Type: DISCUSSION
+Posted: 2026-12-09 14:55:45 IST
+Updated: 2026-12-09 14:55:45 IST
+URL: https://leetcode.com/discuss/post/8640260/need-advice-on-career-by-pra_v_n-s78c/
+Author: pra_v_n
+
+--- Summary ---
+I completed my gradutation on 2025, I don't get any job from then looking for an opportunity, I learn java, spring boot, dsa and other topics, but lately I am loosing confidence, should I pursue software devlopement role while studying or get any typ
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: djNaU2RJ
+Title: Reality of Tier-1 IIT placements 2026
+Slug: reality-of-tier-1-iit-placements-2026-by-sgq9
+Article Type: DISCUSSION
+Posted: 2026-12-09 14:21:33 IST
+Updated: 2026-12-09 14:21:33 IST
+URL: https://leetcode.com/discuss/post/8640226/reality-of-tier-1-iit-placements-2026-by-sgq9/
+Author: 
+
+--- Summary ---
+What the season was like
+Companies like Google, Amazon, Microsoft, Oracle, Uber, Salesforce, ServiceNow, Nvidia etc.. did not visited our campus for placements.
+Some students reportedly cheated in OAs, including remote-access setups, and even after g
+
+--- Tags ---
+  - Placement (placement) [COMPANY]
+  - student (student-4) []
+
+--- Reactions ---
+  UPVOTE: 12
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YMkEEHJL
+Title: Tried a new tool for live interview – looking for other suggestions
+Slug: tried-a-new-tool-for-live-interview-look-6nj3
+Article Type: DISCUSSION
+Posted: 2026-12-09 12:28:09 IST
+Updated: 2026-12-09 12:28:09 IST
+URL: https://leetcode.com/discuss/post/8640103/tried-a-new-tool-for-live-interview-look-6nj3/
+Author: Chinna976
+
+--- Summary ---
+I have 2–4 years of experience in Android development, mainly working with Kotlin. I still struggle with some medium-level coding problems. Recently, I had a sales call that felt as stressful as a technical presentation. A friend suggested AssistedVo
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7AJQqr9Z
+Title: Backend || Principal Engineer || Sr. Staff Engineer || bay area
+Slug: backend-principal-engineer-sr-staff-engi-phfx
+Article Type: DISCUSSION
+Posted: 2026-12-09 11:38:35 IST
+Updated: 2026-12-09 11:39:17 IST
+URL: https://leetcode.com/discuss/post/8640039/backend-principal-engineer-sr-staff-engi-phfx/
+Author: jerseyninja
+
+--- Summary ---
+It's been 8 years since I last interviewed, and now I need to start preparing again. With AI changing the way we work and hire, what kind of interview rounds should candidates expect these days?Any advice on preparation strategies or insights from re
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GnzMZ7Rr
+Title: de shaw interview
+Slug: de-shaw-interview-by-anonymous_user-rqdi
+Article Type: DISCUSSION
+Posted: 2026-12-09 11:27:08 IST
+Updated: 2026-12-09 11:27:08 IST
+URL: https://leetcode.com/discuss/post/8640027/de-shaw-interview-by-anonymous_user-rqdi/
+Author: 
+
+--- Summary ---
+If anyone has recently attended D. E. Shaw's onsite interviews, could you please share your experience?
+
+--- Tags ---
+  - DE Shaw (de-shaw) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: g3GiPJ3c
+Title: Introducing Local Leet – See Your LeetCode Ranking in Your Country
+Slug: introducing-local-leet-see-your-leetcode-yhef
+Article Type: DISCUSSION
+Posted: 2026-12-09 11:25:43 IST
+Updated: 2026-12-09 11:25:43 IST
+URL: https://leetcode.com/discuss/post/8640023/introducing-local-leet-see-your-leetcode-yhef/
+Author: Adham0X1Star
+
+--- Summary ---
+Hi LeetCoders,Today i introduce Local Leet , a Chrome extension That Shows Your Local Ranking on your Country levelan Example how it appears on your Profile
+Another Example how it appears alongside global Ranking
+that's all about Local Leet
+it's now
+
+--- Tags ---
+  - Rank (rank) []
+  - learning (learning-2) []
+  - Open Source Project (open-source-project) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hpHHjQDZ
+Title: Should I Switch to Infosys DSE or Stay at My Current Company? Need Career Advice
+Slug: should-i-switch-to-infosys-dse-or-stay-a-x97r
+Article Type: DISCUSSION
+Posted: 2026-12-09 10:15:55 IST
+Updated: 2026-12-09 10:15:55 IST
+URL: https://leetcode.com/discuss/post/8639947/should-i-switch-to-infosys-dse-or-stay-a-x97r/
+Author: 
+
+--- Summary ---
+Hi everyone,I'm a 2026 B.Tech CSE graduate from a Tier-3 college and have been working as a Software Engineer for the past 7 months, immediately after graduation.I'm currently working at a small company with a CTC of ₹7 LPA. Recently, I received an o
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1v9NaAx3
+Title: AGGRCOW (SPOJ) | C++ Binary Search on Answer + lower_bound (Visual Intuition)
+Slug: aggrcow-spoj-c-binary-search-on-answer-l-wt5m
+Article Type: DISCUSSION
+Posted: 2026-12-09 10:06:34 IST
+Updated: 2026-12-09 10:06:34 IST
+URL: https://leetcode.com/discuss/post/8639933/aggrcow-spoj-c-binary-search-on-answer-l-wt5m/
+Author: sauravsrivastava121
+
+--- Summary ---
+Problem LinkAGGRCOW - Aggressive Cows (SPOJ)Problem Statement (Simplified)You are given N stall positions along a straight line and C cows. Because the cows fight when placed too close together, you must assign all C cows to stalls such that the mini
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: INFZWpso
+Title: How Can Freshers Get Internships or Entry-Level Jobs in Today's AI-Driven IT Industry?
+Slug: how-can-freshers-get-internships-or-entr-j9vf
+Article Type: DISCUSSION
+Posted: 2026-12-09 10:05:12 IST
+Updated: 2026-12-09 10:05:12 IST
+URL: https://leetcode.com/discuss/post/8639929/how-can-freshers-get-internships-or-entr-j9vf/
+Author: rakshitsoni1410
+
+--- Summary ---
+Hello Developers! 👋I want to start a discussion about something that many students and fresh graduates are struggling with today.With AI tools like ChatGPT, GitHub Copilot, and other AI-powered technologies changing the software development industry,
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GKhIbwJo
+Title: Airbnb SWE Intern Technical Interview
+Slug: airbnb-swe-intern-technical-interview-by-3xtx
+Article Type: DISCUSSION
+Posted: 2026-12-09 06:56:52 IST
+Updated: 2026-12-09 06:56:52 IST
+URL: https://leetcode.com/discuss/post/8639806/airbnb-swe-intern-technical-interview-by-3xtx/
+Author: 
+
+--- Summary ---
+Curious if anyone has taken the two 45 min round technicals - any similar leetcode questions to help prepare, or advice in general about the rounds (are they just two problem-solving rounds, ai assisted codebase scenarios, etc)?
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LVl3oEs4
+Title: First weekly contest — unwritten rules and real pitfalls?
+Slug: first-weekly-contest-unwritten-rules-and-w2ze
+Article Type: DISCUSSION
+Posted: 2026-12-09 06:27:38 IST
+Updated: 2026-12-09 06:27:38 IST
+URL: https://leetcode.com/discuss/post/8639801/first-weekly-contest-unwritten-rules-and-w2ze/
+Author: muhaimindev
+
+--- Summary ---
+Joining my first LeetCode weekly contest. I've read the registration page, so I know I need to sign up beforehand. What I want to know is the stuff that isn't obvious:
+
+Penalty time mechanics — "5-minute penalty per wrong submission." How does this a
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vEymtGwW
+Title: 10-Month Career Gap: How to Get Hired in This Tough Job Market?
+Slug: 10-month-career-gap-how-to-get-hired-in-jq263
+Article Type: DISCUSSION
+Posted: 2026-12-09 05:07:53 IST
+Updated: 2026-12-09 05:07:53 IST
+URL: https://leetcode.com/discuss/post/8639775/10-month-career-gap-how-to-get-hired-in-jq263/
+Author: 
+
+--- Summary ---
+Hi everyone,I'm a Java Backend Developer with nearly 2 years of experience working with Java, Spring Boot, SQL, and backend development.Unfortunately, I was laid off in March 2026, and I've been unemployed for around 10 months now.During this period,
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 10
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: XDP9XIjO
+Title: LeetCode is Amazing!
+Slug: leetcode-is-amazing-by-ndengafranck-9gam
+Article Type: DISCUSSION
+Posted: 2026-12-09 03:14:10 IST
+Updated: 2026-12-09 03:14:10 IST
+URL: https://leetcode.com/discuss/post/8639688/leetcode-is-amazing-by-ndengafranck-9gam/
+Author: NdengaFranck
+
+--- Summary ---
+Thanks for the leetcode team for this platform. At first I was just hearing about it but was using other platforms, yesterday I was reviewing the most unused apps of my phone, where I suddenly fell on one of the platforms I used to solve algorithmic 
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OWSubYkR
+Title: Citi Bank Java Full Stack with React Coding + R1 + R2 round Experience - Probable Rejected
+Slug: citi-bank-java-full-stack-with-react-cod-emk0
+Article Type: DISCUSSION
+Posted: 2026-12-09 01:33:25 IST
+Updated: 2026-12-09 01:33:25 IST
+URL: https://leetcode.com/discuss/post/8639585/citi-bank-java-full-stack-with-react-cod-emk0/
+Author: harshendraprajapati
+
+--- Summary ---
+Coding RoundThe coding round had easy to medium level questions.Round 1Taken by 2 lead engineers, one for Java backend and one for React.js.They asked about my current project, with some questions based on it.Q: How do you handle a heavy process on t
+
+--- Tags ---
+  - Citigroup (citi) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OSFNFvXq
+Title: Apple AI and Cloud Data Platform Interview coming up (how to prep)
+Slug: apple-ai-and-cloud-data-platform-intervi-y2wz
+Article Type: DISCUSSION
+Posted: 2026-12-09 01:06:18 IST
+Updated: 2026-12-09 01:06:18 IST
+URL: https://leetcode.com/discuss/post/8639567/apple-ai-and-cloud-data-platform-intervi-y2wz/
+Author: 
+
+--- Summary ---
+Hi all,I have a technical screen coming up for a Senior Software Engineer role on Apple's Data Platform team (Cupertino). The recruiter specifically described the screen as system design, which is a bit unusual for a first screen, so I want to prepar
+
+--- Tags ---
+  - Apple (apple) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iqqnqHO5
+Title: With increasing influence of AI in coding interviews, will the skill of hardcoding be over ??
+Slug: with-increasing-influence-of-ai-in-codin-9tgk
+Article Type: DISCUSSION
+Posted: 2026-12-08 23:08:31 IST
+Updated: 2026-12-08 23:08:31 IST
+URL: https://leetcode.com/discuss/post/8639444/with-increasing-influence-of-ai-in-codin-9tgk/
+Author: khushlord
+
+--- Summary ---
+Companies like Amazon, Meta, Google, Canva, DoorDash and Datadog have introduced or announced AI-assisted formats in at least some stages of their technical hiring processesAs AI continues to reshape software development, we're seeing a shift in how
+
+--- Tags ---
+  - Interview (interview) []
+  - AI Coding (ai-coding) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: g5T7CGOY
+Title: hi guys i now in the world of leetcode and enjoying it ^^^^^^
+Slug: hi-guys-i-now-in-the-world-of-leetcode-a-hrks
+Article Type: DISCUSSION
+Posted: 2026-12-08 23:00:25 IST
+Updated: 2026-12-08 23:00:25 IST
+URL: https://leetcode.com/discuss/post/8639435/hi-guys-i-now-in-the-world-of-leetcode-a-hrks/
+Author: jainaren_s
+
+--- Summary ---
+like it
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Bfx4wHtQ
+Title: Problem Proposal: Design an Undoable Ordered List with TC : O(1)
+Slug: problem-proposal-design-an-undoable-orde-39wk
+Article Type: DISCUSSION
+Posted: 2026-12-08 22:50:31 IST
+Updated: 2026-12-08 22:50:31 IST
+URL: https://leetcode.com/discuss/post/8639417/problem-proposal-design-an-undoable-orde-39wk/
+Author: CI25I5JTsP
+
+--- Summary ---
+Problem Proposal: Design an Undoable Ordered ListI would like to propose a potential new data structure design problem for LeetCode.Problem DescriptionDesign a data structure that maintains a sequence of unique integers in insertion order and support
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CFrSqxCd
+Title: Day 214 of my coding journey.
+Slug: day-214-of-my-coding-journey-by-loki742-naz6
+Article Type: DISCUSSION
+Posted: 2026-12-08 22:17:55 IST
+Updated: 2026-12-08 22:17:55 IST
+URL: https://leetcode.com/discuss/post/8639372/day-214-of-my-coding-journey-by-loki742-naz6/
+Author: Loki742
+
+--- Summary ---
+Practiced Prefix Sum with Minimum Average Difference. The biggest challenge was handling boundary conditions correctly. Learned that small optimizations can make a huge difference in time complexity.
+#LeetCode #DSA
+
+--- Tags ---
+  - Prefix Sum (prefix-sum) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oCJ4fTLR
+Title: Day 124 of My DSA Journey | Minimum Average Difference
+Slug: day-124-of-my-dsa-journey-minimum-averag-g1cb
+Article Type: DISCUSSION
+Posted: 2026-12-08 21:51:06 IST
+Updated: 2026-12-08 21:51:06 IST
+URL: https://leetcode.com/discuss/post/8639343/day-124-of-my-dsa-journey-minimum-averag-g1cb/
+Author: JayeshAmundkar
+
+--- Summary ---
+Today marks Day 124 of my DSA journey, and I solved Minimum Average Difference (LeetCode 2256).This problem focuses on finding the index where the absolute difference between the average of the elements on the left and the average of the elements on
+
+--- Tags ---
+  - Prefix Sum (prefix-sum) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rdqed3rs
+Title: Ixigo, Senior Android Developer
+Slug: ixigo-senior-android-developer-by-jyotik-yk7g
+Article Type: DISCUSSION
+Posted: 2026-12-08 21:50:28 IST
+Updated: 2026-12-08 21:50:28 IST
+URL: https://leetcode.com/discuss/post/8639342/ixigo-senior-android-developer-by-jyotik-yk7g/
+Author: jyotikumari001
+
+--- Summary ---
+Hi everyone! Has anyone interviewed for the Senior Android Developer role at Ixigo recently (in 2026)? I’d love to know about the interview rounds and key areas to focus on.
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0DifE1y6
+Title: Is DSA Still Relevant in the Age of AI?
+Slug: is-dsa-still-relevant-in-the-age-of-ai-b-87j6
+Article Type: DISCUSSION
+Posted: 2026-12-08 21:32:42 IST
+Updated: 2026-12-08 21:32:42 IST
+URL: https://leetcode.com/discuss/post/8639314/is-dsa-still-relevant-in-the-age-of-ai-b-87j6/
+Author: Sachit_kohli
+
+--- Summary ---
+AI is changing the way we write code, but problem-solving is still at the heart of software development.With AI tools becoming more powerful, is learning Data Structures and Algorithms still essential for developers in 2026?Are DSA skills becoming le
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: a4V8PRf1
+Title: Tower Research SWE OA | 90LPA CTC | Camera Proctored
+Slug: tower-research-swe-oa-90lpa-ctc-camera-p-b25g
+Article Type: DISCUSSION
+Posted: 2026-12-08 20:49:17 IST
+Updated: 2026-12-08 20:49:17 IST
+URL: https://leetcode.com/discuss/post/8639253/tower-research-swe-oa-90lpa-ctc-camera-p-b25g/
+Author: 
+
+--- Summary ---
+Given an array of “N”(N<=100000) integers - Find out whether all of them can become equal. In 1 operation any number ai can be selected and this operation can be performed :- a[i] = a[i] + (a[i] mod 10) . You are allowed to do this operation any numb
+
+--- Tags ---
+  - Tower Research Capital (tower-research) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 46CJT6Jv
+Title: OuuIAmAboutToMakeANameForMySelfToday
+Slug: ouuiamabouttomakeanameformyselftoday-by-vkdkn
+Article Type: DISCUSSION
+Posted: 2026-12-08 19:55:21 IST
+Updated: 2026-12-08 19:55:21 IST
+URL: https://leetcode.com/discuss/post/8639174/ouuiamabouttomakeanameformyselftoday-by-vkdkn/
+Author: kavikumarkk777
+
+--- Summary ---
+Yeah...So...kay so i've got your attention now, see i have been preparing for FAANG/MAANG for sometime now and i've got super good at DSA now and i was always good at HLD/LLD stuff.
+Now i am actually going to start interviewing as i will be leaving m
+
+--- Tags ---
+  - Agoda (agoda) [COMPANY]
+  - Career (career) []
+  - Bangkok (bangkok) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: thebg4sy
+Title: doubt regarding project
+Slug: doubt-regarding-project-by-anonymous_use-b6mt
+Article Type: DISCUSSION
+Posted: 2026-12-08 19:19:08 IST
+Updated: 2026-12-08 19:19:08 IST
+URL: https://leetcode.com/discuss/post/8639137/doubt-regarding-project-by-anonymous_use-b6mt/
+Author: 
+
+--- Summary ---
+if you want to integrate your project with ai like adding chat support or recommendation system in food delivery app you need api??
+is api free of cost or not??
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9h4QMKvh
+Title: 3945. Digit Frequency Score
+Slug: 3945-digit-frequency-score-by-kartavya-j-9l1g
+Article Type: DISCUSSION
+Posted: 2026-12-08 19:10:37 IST
+Updated: 2026-12-08 19:10:37 IST
+URL: https://leetcode.com/discuss/post/8639130/3945-digit-frequency-score-by-kartavya-j-9l1g/
+Author: Kartavya-Jain
+
+--- Summary ---
+IntuitionFor every digit d, its contribution is d × frequency(d). This is equivalent to adding the digit once for every time it appears. Therefore, instead of explicitly calculating the frequency of each digit, we can simply find every digit and add
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tNXuPZJm
+Title: bp(british petroleum) software engineer 1
+Slug: bpbritish-petroleum-software-engineer-1-kmepz
+Article Type: DISCUSSION
+Posted: 2026-12-08 18:34:15 IST
+Updated: 2026-12-08 18:34:15 IST
+URL: https://leetcode.com/discuss/post/8639085/bpbritish-petroleum-software-engineer-1-kmepz/
+Author: 4fnEfAwe5C
+
+--- Summary ---
+i gave intervue round which was about 90min covering all aspects DSA SD tech and Ai questions as well.do anyone know whats next ?Yoe 4.7 yrs
+
+--- Tags ---
+  - BP (bp) [COMPANY]
+  - Interview (interview) []
+
