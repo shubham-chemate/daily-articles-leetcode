@@ -1,0 +1,946 @@
+LeetCode Discuss - Latest 40 Articles
+Fetched on: 2026-12-10 22:40:06 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lGP8oufq
+Title: Nebius | Senior Software Engineer | London, UK | Dec 2026 | Reject (my own fault)
+Slug: nebius-senior-software-engineer-london-u-ix8i
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:38:50 IST
+Updated: 2026-12-10 22:38:50 IST
+URL: https://leetcode.com/discuss/post/8642261/nebius-senior-software-engineer-london-u-ix8i/
+Author: c2x
+
+--- Summary ---
+YOE: 9.5 (Faang)
+Location: London, UK
+Source: Recruiter reached out |
+Platform: HackerRankRound 1: LLD (Go)The question was close to an LRU cache: design and implement it, plus a couple of follow-ups. One requirement was that it had to be in Go, and
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 2UYiMF7s
+Title: weekly contest rating update? 
+Slug: weekly-contest-rating-update-by-b9t7elqt-c5v0
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:21:39 IST
+Updated: 2026-12-10 22:21:39 IST
+URL: https://leetcode.com/discuss/post/8642222/weekly-contest-rating-update-by-b9t7elqt-c5v0/
+Author: b9T7ELqtBr
+
+--- Summary ---
+is the rating updated?
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: eEuqntxI
+Title: 3. Longest Substring Without Repeating Characters
+Slug: 3-longest-substring-without-repeating-ch-g961
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:07:36 IST
+Updated: 2026-12-10 22:07:36 IST
+URL: https://leetcode.com/discuss/post/8642199/3-longest-substring-without-repeating-ch-g961/
+Author: Kartavya-Jain
+
+--- Summary ---
+IntuitionThe main idea is to find the longest substring without repeating characters. We can achieve this efficiently using a sliding window and a dictionary to track the last occurrence of each character.ApproachMaintain two pointers left and right
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gNkKr4ri
+Title: Qualcomm Offer for Lead engineer 
+Slug: qualcomm-offer-for-lead-engineer-by-anon-65z2
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:00:22 IST
+Updated: 2026-12-10 22:00:22 IST
+URL: https://leetcode.com/discuss/post/8642191/qualcomm-offer-for-lead-engineer-by-anon-65z2/
+Author: 
+
+--- Summary ---
+Hi leetcode family,currently im working as a sde2 in larget investment bank, current compansation is 29 base + 5 bonusGot an offer from qualcomm as a lead engineer 48 base without retirals + 7 joining bonus + 35k usd stocks vested 3 years.considering
+
+--- Tags ---
+  - Qualcomm (qualcomm) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YCPiRGaf
+Title: Day 126 of My DSA Journey | Replace Elements in an Array
+Slug: day-126-of-my-dsa-journey-replace-elemen-3l3i
+Article Type: DISCUSSION
+Posted: 2026-12-10 21:11:46 IST
+Updated: 2026-12-10 21:11:46 IST
+URL: https://leetcode.com/discuss/post/8642130/day-126-of-my-dsa-journey-replace-elemen-3l3i/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on performing multiple replacement operations on an array. Each operation consists of two values: original and replacement. We need to find the element equal to original and replace it with replacement.The key idea is to use a Ha
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Hash Table (hash-table) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1NUobeGh
+Title: Contest-Tips. 
+Slug: contest-tips-by-g_p_t-njwu
+Article Type: DISCUSSION
+Posted: 2026-12-10 21:03:48 IST
+Updated: 2026-12-10 21:04:28 IST
+URL: https://leetcode.com/discuss/post/8642121/contest-tips-by-g_p_t-njwu/
+Author: G_P_T
+
+--- Summary ---
+I'm planning to participate in LeetCode contest. Any tips or suggestions on how I should prepare for it?
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: VkdU20XX
+Title: How does LeetCode measure runtime and memory ?
+Slug: how-does-leetcode-measure-runtime-and-me-lsmu
+Article Type: DISCUSSION
+Posted: 2026-12-10 20:22:31 IST
+Updated: 2026-12-10 20:58:42 IST
+URL: https://leetcode.com/discuss/post/8642076/how-does-leetcode-measure-runtime-and-me-lsmu/
+Author: piyushchoudhary97
+
+--- Summary ---
+I’m curious about how LeetCode calculates the runtime and memory usage shown for submitted solutions.Sometimes my solution gets 2 ms, while another solution that looks exactly the same gets 0 ms. Why can identical solutions receive different runtime
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pKhu8LaH
+Title: I want to ask something guyz
+Slug: i-want-to-ask-something-guyz-by-anonymou-wpn5
+Article Type: DISCUSSION
+Posted: 2026-12-10 20:15:09 IST
+Updated: 2026-12-10 20:15:09 IST
+URL: https://leetcode.com/discuss/post/8642068/i-want-to-ask-something-guyz-by-anonymou-wpn5/
+Author: 
+
+--- Summary ---
+I am beginner in linkedlist as array I can't able to solve any question byy own please team help me... thanks for your advice
+
+--- Tags ---
+  - Linked List (linked-list) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: g44MjHWd
+Title: Workday | Senior | SSE | R3 | Interview | USA
+Slug: workday-senior-sse-r3-interview-by-jaima-dj5f
+Article Type: DISCUSSION
+Posted: 2026-12-10 20:01:55 IST
+Updated: 2026-12-10 20:46:03 IST
+URL: https://leetcode.com/discuss/post/8642059/workday-senior-sse-r3-interview-by-jaima-dj5f/
+Author: 
+
+--- Summary ---
+Hi, I'm looking for interview experience of people for Principal/SSE at Workday. I have interviews lined up soon. I have API dev & testing, Architecture governance and problem solving rounds next.Any one know what do they ask in these rounds, focus a
+
+--- Tags ---
+  - Workday (workday) [COMPANY]
+  - System Design (system-design) []
+  - Dublin (dublin) []
+  - interview question (interview-question) []
+  - Interview (interview) []
+  - pleasanton (pleasanton-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KqtSdda0
+Title: Need Help -- Amazon 1st round DSA is now ai assisted coding .
+Slug: need-help-amazon-1st-round-dsa-is-now-ai-7okv
+Article Type: DISCUSSION
+Posted: 2026-12-10 18:47:27 IST
+Updated: 2026-12-10 18:48:23 IST
+URL: https://leetcode.com/discuss/post/8641976/need-help-amazon-1st-round-dsa-is-now-ai-7okv/
+Author: 
+
+--- Summary ---
+Hi guys,
+I have my amazon interview lineup for next week , HR mentioned first round is now the ai assisted DSA/Repo coding instead of directly writing DSA code. i am not talking about OA AI round , i have already cleared that.
+Anybody recenly gone th
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+  - amazon sde 2 interview experience (amazon-sde-2-interview-experience) []
+  - AI round (ai-round) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rpZDuGmZ
+Title: Oct 2026 - Turing - First Round - Software engineer
+Slug: oct-2026-turing-first-round-software-eng-xeft
+Article Type: DISCUSSION
+Posted: 2026-12-10 18:42:49 IST
+Updated: 2026-12-10 18:42:49 IST
+URL: https://leetcode.com/discuss/post/8641972/oct-2026-turing-first-round-software-eng-xeft/
+Author: user9046
+
+--- Summary ---
+CODING CHALLENGE - PART 1: Bird Class with API Integration and Pandas DataFrame.
+Define a Python class called Bird that models data fetched from an external API,
+demonstrating OOP, HTTP integration and data organization with pandas. Keep AI assistant
+
+--- Tags ---
+  - Turing (turing) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: aQ00Lzzm
+Title: 412 Leetcode  problems solved! 
+Slug: 412-leetcode-problems-solved-by-loki742-6dir
+Article Type: DISCUSSION
+Posted: 2026-12-10 18:27:18 IST
+Updated: 2026-12-10 18:27:18 IST
+URL: https://leetcode.com/discuss/post/8641955/412-leetcode-problems-solved-by-loki742-6dir/
+Author: Loki742
+
+--- Summary ---
+Earned the 200-Day Badge and built a 226-day active streak. With a 1,629 contest_rating, I’m focused on improving through Consistency , curiosity, and daily practice. One problem at a time. Every challenge teaches me something new.
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: XikgIlfI
+Title: BMW TechWorks | Backend Engineer (SDE-2) | Bangalore
+Slug: bmw-techworks-backend-engineer-sde-2-ban-czt9
+Article Type: DISCUSSION
+Posted: 2026-12-10 16:39:40 IST
+Updated: 2026-12-10 16:39:40 IST
+URL: https://leetcode.com/discuss/post/8641831/bmw-techworks-backend-engineer-sde-2-ban-czt9/
+Author: lcuser1234
+
+--- Summary ---
+Education: B.Tech / B.E. in Computer Science (or related field)
+Years of Experience: ~6 Years
+Prior Experience: SDE-2 at a Fintech Company (Backend Engineering)
+Company: BMW TechWorks India
+Title/Level: Senior Software Engineer
+Location: Bangalore, I
+
+--- Tags ---
+  - BMW Group (bmw) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: X9wmMK08
+Title: Need some advice
+Slug: need-some-advice-by-gayathiri3000-mtlz
+Article Type: DISCUSSION
+Posted: 2026-12-10 16:23:28 IST
+Updated: 2026-12-10 16:23:28 IST
+URL: https://leetcode.com/discuss/post/8641813/need-some-advice-by-gayathiri3000-mtlz/
+Author: Gayathiri3000
+
+--- Summary ---
+So I been solving problems for a while but still can confidently solve new problems or understand the required pattern even though I learn problems pattern wise. If any of you guys could share your methods or journey it would be really helpful.
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JYJn5vjt
+Title: Online Book Store design || Practice low level design of Online book store
+Slug: online-book-store-design-by-vishalgusaiw-pq13
+Article Type: DISCUSSION
+Posted: 2026-12-10 16:12:40 IST
+Updated: 2026-12-10 16:45:18 IST
+URL: https://leetcode.com/discuss/post/8641807/online-book-store-design-by-vishalgusaiw-pq13/
+Author: vishalgusaiwal
+
+--- Summary ---
+We need to design an Online Book Store where users can browse books, search by title or author, add books to a cart, place orders, and make payments. The system should also manage book inventory, customer information, order status, and payment detail
+
+--- Tags ---
+  - System Design (system-design) []
+  - Low Level Design (low-level-design) []
+  - Interview (interview) []
+  - online book store (online-book-store) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uc2od8Hz
+Title: transitioning from swe to ai engineering — looking for advice on closing the gap
+Slug: transitioning-from-swe-to-ai-engineering-t8bt
+Article Type: DISCUSSION
+Posted: 2026-12-10 15:39:50 IST
+Updated: 2026-12-10 15:39:50 IST
+URL: https://leetcode.com/discuss/post/8641776/transitioning-from-swe-to-ai-engineering-t8bt/
+Author: larpdino
+
+--- Summary ---
+looking for my next role, particularly in the uk, europe or us, with visa sponsorship.i have 4.5 years of swe experience and am looking to transition into ai engineering.i need to brush up on dsa and system design, which i haven't actively practised
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zQQkQTCX
+Title: 2026 Rewind ⏪ | Commit Your Year, Build Your Next 
+Slug: 2026-rewind-commit-your-year-build-your-opgnw
+Article Type: DISCUSSION
+Posted: 2026-12-10 15:35:53 IST
+Updated: 2026-12-10 15:35:53 IST
+URL: https://leetcode.com/discuss/post/8641764/2026-rewind-commit-your-year-build-your-opgnw/
+Author: LeetCode
+
+--- Summary ---
+Another year is coming to a close!It's time to open your Year in Review and look back at everything you've built in 2026.What challenges did you overcome?
+What new skills did you pick up?
+Any unexpected wins?
+And which goals are still sitting in your
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Rewind (rewind) []
+
+--- Reactions ---
+  UPVOTE: 12
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8js5hrkW
+Title: Morgan Stanley SDE 1 CTC - Fresh Graduate 2027 from Tier 1 College
+Slug: morgan-stanley-sde-1-ctc-tier-1-fresh-gr-tb2e
+Article Type: DISCUSSION
+Posted: 2026-12-10 13:31:28 IST
+Updated: 2026-12-10 16:45:03 IST
+URL: https://leetcode.com/discuss/post/8641597/morgan-stanley-sde-1-ctc-tier-1-fresh-gr-tb2e/
+Author: 
+
+--- Summary ---
+Past Experience : 2 months summer internship at Morgan Stanley (on campus internship drive)
+Graduating from Tier 1 College
+Internship Stipend : 1.1 Lakhs per monthMode : Received a Pre-placement Offer (PPO) to return as full time SDE in 2027.CTC : 33
+
+--- Tags ---
+  - Morgan Stanley (morgan-stanley) [COMPANY]
+  - Placement (placement) [COMPANY]
+  - Career (career) []
+  - Compensation (compensation) []
+  - Software Development (software-development-2) []
+  - campus-placement (campus-placement-2) []
+  - Internship (internship-3) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YovoyOIt
+Title: I keep bombing system design. Need to fix it before next year's interviews.
+Slug: i-keep-bombing-system-design-need-to-fix-0in9
+Article Type: DISCUSSION
+Posted: 2026-12-10 11:54:37 IST
+Updated: 2026-12-10 11:54:37 IST
+URL: https://leetcode.com/discuss/post/8641461/i-keep-bombing-system-design-need-to-fix-0in9/
+Author: Drtyuiop
+
+--- Summary ---
+With coding I can hold my own, it's SD that keeps sinking me. I knowthe basics and all that, but I still mess up the rounds. I'm not sure what else I need to do to get this bogey off me.
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 11
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WhjECWwC
+Title: POTD#2295 – Replace Elements in an Array
+Slug: potd2295-replace-elements-in-an-array-by-16l0
+Article Type: DISCUSSION
+Posted: 2026-12-10 11:37:56 IST
+Updated: 2026-12-10 11:37:56 IST
+URL: https://leetcode.com/discuss/post/8641431/potd2295-replace-elements-in-an-array-by-16l0/
+Author: 
+
+--- Summary ---
+We'll explore two approaches:Brute Force Approach
+Time Complexity: O(n²)
+Space Complexity: O(1)Optimized Approach using HashMap
+Time Complexity: O(n + m)
+Space Complexity: O(n)We'll understand the intuition, walk through an example, implement all app
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+  - DSA Java (dsa-java) []
+  - DSA Resources (dsa-resources) []
+  - DSA Patterns (dsa-patterns) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: X2oifO7V
+Title: Question Regarding an Edge Case in LeetCode
+Slug: question-regarding-an-edge-case-in-leetc-3wsz
+Article Type: DISCUSSION
+Posted: 2026-12-10 11:29:10 IST
+Updated: 2026-12-10 11:29:10 IST
+URL: https://leetcode.com/discuss/post/8641422/question-regarding-an-edge-case-in-leetc-3wsz/
+Author: Yugen_jr_847
+
+--- Summary ---
+Problem: Make Array Elements Equal to ZeroMy Submission: View SubmissionI encountered an interesting test case:I genuinely question the reasoning behind this test case.The array is already zero. There is nothing to decrement, nothing to balance, and
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gorv2h8k
+Title: 2025 Graduate Seeking Java Developer Opportunities | Referrals and Career Guidance
+Slug: 2025-graduate-seeking-java-developer-opp-h0tl
+Article Type: DISCUSSION
+Posted: 2026-12-10 11:16:20 IST
+Updated: 2026-12-10 11:16:20 IST
+URL: https://leetcode.com/discuss/post/8641418/2025-graduate-seeking-java-developer-opp-h0tl/
+Author: yashwanth1810
+
+--- Summary ---
+Seeking Guidance and Job Opportunities – 2025 Graduate | Java DeveloperHello everyone!I am a 2025 graduate currently looking for an opportunity to start my career in the software industry.I have been preparing for technical interviews and improving m
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SuBKrak5
+Title: Amazon | SDE II | Mexico | Offer [2026]
+Slug: amazon-sde-ii-mexico-offer-2026-by-_roha-b7dj
+Article Type: DISCUSSION
+Posted: 2026-12-10 10:43:39 IST
+Updated: 2026-12-10 10:48:47 IST
+URL: https://leetcode.com/discuss/post/8641380/amazon-sde-ii-mexico-offer-2026-by-_roha-b7dj/
+Author: _Ro_Ku_Du_
+
+--- Summary ---
+BackgroundExperience: 5 YOELocation: MexicoStatus: SelectedLoop (4 Rounds)All rounds were 60 minutes, mixing Leadership Principles (LP) behavioral discussions with technical coding or design.Round 1: Problem Solving (~40 mins), Leadership Principles
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BKrzPSiO
+Title: Unnecessary hashMap deletion 
+Slug: unnecessary-hashmap-deletion-by-vkfxfe66-fo14
+Article Type: DISCUSSION
+Posted: 2026-12-10 10:06:58 IST
+Updated: 2026-12-10 10:06:58 IST
+URL: https://leetcode.com/discuss/post/8641319/unnecessary-hashmap-deletion-by-vkfxfe66-fo14/
+Author: VKFxfE66eP
+
+--- Summary ---
+Unnecessary HashMap Deletion: After replacement, there is no need to delete the old value from the hash map. Keeping it won't affect correctness (because the old value will never appear again), but some solutions will unnecessarily delete it.
+
+--- Tags ---
+  - Hash Table (hash-table) [TOPIC]
+  - Union-Find (union-find) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9JhN3iuO
+Title: Infosys Specialist Programmer L2 – Results Still Pending (August 2026 Interview)
+Slug: infosys-specialist-programmer-l2-results-q8n4
+Article Type: DISCUSSION
+Posted: 2026-12-10 08:28:29 IST
+Updated: 2026-12-10 08:28:29 IST
+URL: https://leetcode.com/discuss/post/8641234/infosys-specialist-programmer-l2-results-q8n4/
+Author: maheshwari_0906
+
+--- Summary ---
+Hi everyone,I attended my first Infosys interview in August 2026 for the Specialist Programmer role and completed the L2 interview process.However, my results are still pending as of December 10, 2026.It's been quite a while since the interview, and
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: I06KaZ80
+Title: Intuit
+Slug: intuit-by-anonymous_user-4zgk
+Article Type: DISCUSSION
+Posted: 2026-12-10 07:40:36 IST
+Updated: 2026-12-10 07:40:36 IST
+URL: https://leetcode.com/discuss/post/8641200/intuit-by-anonymous_user-4zgk/
+Author: 
+
+--- Summary ---
+We have a bookcase with multiple shelves. Each shelf holds books with certain widths (the numbers are book widths). Each shelf has a maximum capacity of 20 units.We want to insert a new book of width w into shelf idx. If it does not fit, we must move
+
+--- Tags ---
+  - Intuit (intuit) [COMPANY]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Cpmkdcbu
+Title: CoreWeave | Software Engineer | Golang coderpad interview ?
+Slug: coreweave-software-engineer-golang-coder-gz6t
+Article Type: DISCUSSION
+Posted: 2026-12-10 05:05:06 IST
+Updated: 2026-12-10 05:05:06 IST
+URL: https://leetcode.com/discuss/post/8641136/coreweave-software-engineer-golang-coder-gz6t/
+Author: 
+
+--- Summary ---
+Is anyone willing share their interview experince with CoreWeave for senior/software engg roles? Any insigthts on the type of questions asked for the Golang coderpad round?
+
+--- Tags ---
+  - Interview (interview) []
+  - CoreWeave (coreweave) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: xXoyNvDd
+Title: ServiceNow | Staff software engineer (IC4) interview
+Slug: servicenow-staff-software-engineer-ic4-i-texw
+Article Type: DISCUSSION
+Posted: 2026-12-10 02:05:19 IST
+Updated: 2026-12-10 02:05:41 IST
+URL: https://leetcode.com/discuss/post/8641085/servicenow-staff-software-engineer-ic4-i-texw/
+Author: 
+
+--- Summary ---
+Hi, I'm looking for interview experience of people for Staff/SSE. I  have interview coming up next week. I have System design, Problem solving, AI and then coding rounds next. Maybe behavioral later.Any one know what do they ask in these rounds?
+
+--- Tags ---
+  - ServiceNow (servicenow) [COMPANY]
+  - System Design (system-design) []
+  - Santa Clara (santa-clara) []
+  - interview question (interview-question) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ObF3TpFq
+Title: Indeed | Software Engineer II (L2) | Hyderabad
+Slug: indeed-software-engineer-ii-l2-hyderabad-4s4p
+Article Type: DISCUSSION
+Posted: 2026-12-10 01:30:06 IST
+Updated: 2026-12-10 01:30:06 IST
+URL: https://leetcode.com/discuss/post/8641040/indeed-software-engineer-ii-l2-hyderabad-4s4p/
+Author: 
+
+--- Summary ---
+Years of Experience: ~3
+Applied through: Indeed
+Verdict: Received an offer
+Offer Details: Compensation breakdownI had a technical screen first, followed about a month later by five rounds on the same day. The recruiter sent a round-by-round overview
+
+--- Tags ---
+  - Indeed (indeed) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: dnwL2NkJ
+Title: Indeed | Software Engineer II | Hyderabad | Remote
+Slug: indeed-software-engineer-ii-hyderabad-re-qhtx
+Article Type: DISCUSSION
+Posted: 2026-12-10 01:18:55 IST
+Updated: 2026-12-10 01:31:26 IST
+URL: https://leetcode.com/discuss/post/8641017/indeed-software-engineer-ii-hyderabad-re-qhtx/
+Author: 
+
+--- Summary ---
+Interview experience here.Background
+Education B.Tech. in CSE (Tier 2)
+Years of Experience ~3
+Prior Experience SWE2 at a product company
+Current TC ₹40–45L
+Offer Details
+Date of Offer: December 2026
+Company: Indeed
+Title/Level: Software Engineer II /
+
+--- Tags ---
+  - Indeed (indeed) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 9
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lnYADsOW
+Title: Can't understand Graph
+Slug: cant-understand-graph-by-sakshiiii7-ccix
+Article Type: DISCUSSION
+Posted: 2026-12-10 00:36:11 IST
+Updated: 2026-12-10 00:36:11 IST
+URL: https://leetcode.com/discuss/post/8640913/cant-understand-graph-by-sakshiiii7-ccix/
+Author: Sakshiiii7
+
+--- Summary ---
+Bro i am not able to solve graph no matter how much i try i just can't build the logic not able to think any solution though most problems are solved by BFS/DFS and i know that still i am not able to write code for problem statements.
+can anyone tell
+
+--- Tags ---
+  - DSA (dsa) []
+  - graph (graph-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BdS4EDUZ
+Title: Jio Platforms Limited | On-Campus SDE-1 Interview Experience | Selected | 8 LPA | 2026
+Slug: jio-platforms-limited-on-campus-sde-1-in-a440
+Article Type: DISCUSSION
+Posted: 2026-12-10 00:00:10 IST
+Updated: 2026-12-10 00:01:53 IST
+URL: https://leetcode.com/discuss/post/8640888/jio-platforms-limited-on-campus-sde-1-in-a440/
+Author: ianmol94
+
+--- Summary ---
+Company: Jio Platforms Limited
+Role: Software Development Engineer (SDE-1)
+Placement Type: On-Campus
+Package: 8 LPA
+Interview Date: 30 November 2026
+Interview Rounds: 1 Technical Interview
+Final Result: SelectedI appeared for the on-campus SDE-1 inte
+
+--- Tags ---
+  - Jio (jio) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+  - jio platforms limited (jio-platforms-limited) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JOMUt567
+Title: Looking for Java Backend Developer Opportunities – Open to Referrals | ~2 YOE
+Slug: looking-for-java-backend-developer-oppor-700p
+Article Type: DISCUSSION
+Posted: 2026-12-09 22:46:01 IST
+Updated: 2026-12-09 22:46:01 IST
+URL: https://leetcode.com/discuss/post/8640807/looking-for-java-backend-developer-oppor-700p/
+Author: Pranav7020
+
+--- Summary ---
+Hi everyone,I'm reaching out to this community because I'm actively looking for a new opportunity as a Java Backend Developer / SDE-1.I have nearly 2 years of experience working with Java backend technologies, including:
+Core Java
+Spring Boot
+REST AP
+
+--- Tags ---
+  - Career (career) []
+  - Referral  (referral-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RxzQ6vJm
+Title: Apple Interview query(~7.5 year Exp)
+Slug: apple-interview-query75-year-exp-by-anon-2pgk
+Article Type: DISCUSSION
+Posted: 2026-12-09 22:43:34 IST
+Updated: 2026-12-09 22:43:34 IST
+URL: https://leetcode.com/discuss/post/8640804/apple-interview-query75-year-exp-by-anon-2pgk/
+Author: 
+
+--- Summary ---
+I am having nearly 7.5 year of experience, and i want to know the hiring process of apple for software engineers or SSE for any location.like what kind of question they ask? leetcode medium-hard ?
+and does they have LLD and HLD as well or any system
+
+--- Tags ---
+  - Apple (apple) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QpvXWQot
+Title: Not Getting Interview Calls Despite Having Development Experience – Need Career Guidance
+Slug: not-getting-interview-calls-despite-havi-7zlv
+Article Type: DISCUSSION
+Posted: 2026-12-09 22:34:02 IST
+Updated: 2026-12-09 22:34:02 IST
+URL: https://leetcode.com/discuss/post/8640790/not-getting-interview-calls-despite-havi-7zlv/
+Author: suhanshi_rwt
+
+--- Summary ---
+Hi everyone, I have completed my BCA and am currently pursuing my MCA. I have around 8 months of professional experience as an Associate Developer. My technical skills include: - HTML, CSS and JavaScript - PHP and Laravel - MySQL and PostgreSQL - Pyt
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LKSRBkSk
+Title: Field Service App Team Salesforce
+Slug: field-service-app-team-salesforce-by-ano-vflg
+Article Type: DISCUSSION
+Posted: 2026-12-09 22:19:39 IST
+Updated: 2026-12-09 22:19:39 IST
+URL: https://leetcode.com/discuss/post/8640776/field-service-app-team-salesforce-by-ano-vflg/
+Author: 
+
+--- Summary ---
+Anyone giving interview for Field Service App Team in Salesforce?
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: L46mYZBu
+Title: Qualcomm | Python Engineer Interview | Need Advice
+Slug: qualcomm-python-engineer-interview-need-0rxou
+Article Type: DISCUSSION
+Posted: 2026-12-09 22:04:05 IST
+Updated: 2026-12-09 22:04:29 IST
+URL: https://leetcode.com/discuss/post/8640763/qualcomm-python-engineer-interview-need-0rxou/
+Author: 
+
+--- Summary ---
+I have an upcoming interview at Qualcomm for the Engineer – AI/GenAI/Python Framework Development role, and I have 3+ years of experience.I'd like to hear from people who have interviewed for similar roles at Qualcomm:What technical topics should I e
+
+--- Tags ---
+  - Qualcomm (qualcomm) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UdoDesiD
+Title: Day 125 of My DSA Journey | Match Substring After Replacement
+Slug: day-125-of-my-dsa-journey-match-substrin-v4iq
+Article Type: DISCUSSION
+Posted: 2026-12-09 21:48:26 IST
+Updated: 2026-12-09 21:48:26 IST
+URL: https://leetcode.com/discuss/post/8640746/day-125-of-my-dsa-journey-match-substrin-v4iq/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on determining whether a given substring can be matched within a larger string when certain character replacements are allowed.The key idea is to use a Boolean Mapping Array and String Traversal. We create a 2D boolean array to s
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #39
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: s2yZv6k0
+Title: Google FDE Technical Round (DSA)
+Slug: google-fde-technical-round-dsa-by-amxn17-nnix
+Article Type: DISCUSSION
+Posted: 2026-12-09 21:07:07 IST
+Updated: 2026-12-09 21:07:07 IST
+URL: https://leetcode.com/discuss/post/8640649/google-fde-technical-round-dsa-by-amxn17-nnix/
+Author: amxn1702
+
+--- Summary ---
+I have google FDE intern 2027 technical interview, The interview is of 45 minutes and consists of DSA. What topics should i prepare and how, the interview will be taken in the google docs. Any Suggestions and the help would be appreciated.
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #40
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IbPLobVL
+Title: LeetCode Problem #217 – Contains Duplicate.
+Slug: leetcode-problem-217-contains-duplicate-unjnv
+Article Type: DISCUSSION
+Posted: 2026-12-09 20:32:34 IST
+Updated: 2026-12-09 20:32:34 IST
+URL: https://leetcode.com/discuss/post/8640621/leetcode-problem-217-contains-duplicate-unjnv/
+Author: 
+
+--- Summary ---
+We'll explore three approaches:
+
+Brute Force Approach
+Use nested loops to check every possible pair.
+Time Complexity: O(n²)
+Space Complexity: O(1)
+
+
+Optimized Approach using Sorting
+Time Complexity: O(n*logn) average
+Space Complexity: O(n)
+
+
+Optimize
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+
