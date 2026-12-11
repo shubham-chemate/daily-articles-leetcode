@@ -1,0 +1,933 @@
+LeetCode Discuss - Latest 41 Articles
+Fetched on: 2026-12-12 00:04:39 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nH7yv92L
+Title: 🔥 From Bill Gates' Research to LeetCode | The Fascinating Story Behind Pancake Sorting
+Slug: from-bill-gates-research-to-leetcode-the-i4co
+Article Type: DISCUSSION
+Posted: 2026-12-11 22:40:19 IST
+Updated: 2026-12-11 22:40:19 IST
+URL: https://leetcode.com/discuss/post/8643480/from-bill-gates-research-to-leetcode-the-i4co/
+Author: Vrajchoksi2005
+
+--- Summary ---
+What if I told you Pancake Sorting has a connection to a research paper co-authored by Bill Gates?While solving LeetCode 969 – Pancake Sorting, I discovered an interesting research paper from 1979:📄 “Bounds for Sorting by Prefix Reversal”✍️ Authors:
+
+--- Tags ---
+  - Greedy (greedy) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 07skD9qi
+Title: Day 127 of My DSA Journey | Subsequence After One Replacement
+Slug: day-127-of-my-dsa-journey-subsequence-af-hjfu
+Article Type: DISCUSSION
+Posted: 2026-12-11 21:50:00 IST
+Updated: 2026-12-11 21:50:00 IST
+URL: https://leetcode.com/discuss/post/8643403/day-127-of-my-dsa-journey-subsequence-af-hjfu/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on determining whether a string s can be a subsequence of another string t after replacing at most one character in t.The key idea is to use a Greedy Approach with Two Pointers. We traverse both strings while matching characters
+
+--- Tags ---
+  - Two Pointers (two-pointers) [TOPIC]
+  - String (string) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NlU1zfET
+Title: Amazon SDE OA-AI coding assistant in a repository environment
+Slug: amazon-sde-oa-ai-coding-assistant-in-a-r-gwqm
+Article Type: DISCUSSION
+Posted: 2026-12-11 21:49:25 IST
+Updated: 2026-12-11 21:49:25 IST
+URL: https://leetcode.com/discuss/post/8643402/amazon-sde-oa-ai-coding-assistant-in-a-r-gwqm/
+Author: avulasneha03
+
+--- Summary ---
+Regarding the online assessment of amazon..
+Does anyone know about the resources, mock test ,practice platforms to prepare for it?
+And does the difficulty varies with the framework we choose?
+In what way AI helps us in resolving the bugs and solve th
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qJA9LKMw
+Title: LTM (Larsen & Toubro) – Java Microservices Backend Interview Experience | 3.9 YOE
+Slug: ltm-larsen-toubro-java-microservices-bac-2beu
+Article Type: DISCUSSION
+Posted: 2026-12-11 21:16:28 IST
+Updated: 2026-12-11 21:16:28 IST
+URL: https://leetcode.com/discuss/post/8643361/ltm-larsen-toubro-java-microservices-bac-2beu/
+Author: nraj2001
+
+--- Summary ---
+Recently attended an AI-based technical interview for a Java Microservices Backend Developer position at LTM.Sharing my interview experience for anyone preparing for similar roles.Interview Process1. Introduction and Resume Discussion
+Self-introducti
+
+--- Tags ---
+  - Java (java) []
+  - Interview (interview) []
+  - Larsen & Toubro (larsen-toubro) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: HcbKHY4h
+Title: Need Advice, 2nd year IT student at tier 2/2.5 college 
+Slug: need-advice-2nd-year-it-student-at-tier-kr877
+Article Type: DISCUSSION
+Posted: 2026-12-11 21:00:45 IST
+Updated: 2026-12-11 22:08:55 IST
+URL: https://leetcode.com/discuss/post/8643340/need-advice-2nd-year-it-student-at-tier-kr877/
+Author: Error404Loop
+
+--- Summary ---
+Hi there, currently i am struggling to decide what to study in this ai era, i have studied dsa till now and only dp and graph is pending which will be done in 2 weeks, so i'm unable to decide what should i study after dsa, like AI is able to do every
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: u3XFU4Mq
+Title: What's the Most Useful Algorithm You Learned in 2026 ⁉️
+Slug: whats-the-most-useful-algorithm-you-lear-q9qb
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:46:54 IST
+Updated: 2026-12-11 20:46:54 IST
+URL: https://leetcode.com/discuss/post/8643327/whats-the-most-useful-algorithm-you-lear-q9qb/
+Author: ShiYoBo
+
+--- Summary ---
+We learn plenty of algorithms while preparing for DSA interviews, but some completely change the way we approach problems.For example, understanding prefix sums can simplify problems that initially seem to require nested loops, while learning binary
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+  - 2026/27 (2026-27) []
+
+--- Reactions ---
+  THUMBS_DOWN: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: H6wZgyKG
+Title: How Consistent Were You on LeetCode in 2026 ⁉️
+Slug: how-consistent-were-you-on-leetcode-in-2-qkdg
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:46:36 IST
+Updated: 2026-12-11 20:46:36 IST
+URL: https://leetcode.com/discuss/post/8643326/how-consistent-were-you-on-leetcode-in-2-qkdg/
+Author: ShiYoBo
+
+--- Summary ---
+LeetCode streaks are interesting because they show how consistently someone returns to problem-solving, but they don't necessarily reveal how much progress they've made.Some people solve a problem every day, while others practice intensively for a fe
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+  - 2026/27 (2026-27) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uoIiFpAB
+Title: What DSA Mistake Won't You Repeat in 2027 ⁉️
+Slug: what-dsa-mistake-wont-you-repeat-in-2027-vlsq
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:46:12 IST
+Updated: 2026-12-11 20:46:12 IST
+URL: https://leetcode.com/discuss/post/8643325/what-dsa-mistake-wont-you-repeat-in-2027-vlsq/
+Author: ShiYoBo
+
+--- Summary ---
+Looking back at 2026, I'm curious what everyone would change about their DSA preparation if they could start the year again.Maybe you spent too much time following tutorials, jumped into difficult problems too early, ignored revision, or focused on c
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: dLwlpDWt
+Title: Did LeetCode Help You Land a Job in 2026 ⁉️
+Slug: did-leetcode-help-you-land-a-job-in-2026-0zwa
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:45:53 IST
+Updated: 2026-12-11 20:45:53 IST
+URL: https://leetcode.com/discuss/post/8643323/did-leetcode-help-you-land-a-job-in-2026-0zwa/
+Author: ShiYoBo
+
+--- Summary ---
+Many students spend months practicing DSA because coding interviews at major tech companies often involve algorithmic problem-solving.But I'm curious how much that preparation actually helped people who secured software engineering jobs in 2026.Was y
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3lEwQtWM
+Title: Which LeetCode Problem Took You the Longest to Solve ⁉️
+Slug: which-leetcode-problem-took-you-the-long-y4d4
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:45:36 IST
+Updated: 2026-12-11 20:45:36 IST
+URL: https://leetcode.com/discuss/post/8643322/which-leetcode-problem-took-you-the-long-y4d4/
+Author: ShiYoBo
+
+--- Summary ---
+Some LeetCode problems take only a few minutes, while others can stay in your mind for days before you finally discover the right approach.I'm particularly interested in problems that people solved independently after several failed attempts, rather
+
+--- Tags ---
+  - Career (career) []
+  - 2027 (2027) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: h6r7PlkG
+Title: What's Your LeetCode Goal for 2027 ⁉️
+Slug: whats-your-leetcode-goal-for-2027-by-shi-ola5
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:45:07 IST
+Updated: 2026-12-11 20:45:07 IST
+URL: https://leetcode.com/discuss/post/8643321/whats-your-leetcode-goal-for-2027-by-shi-ola5/
+Author: ShiYoBo
+
+--- Summary ---
+With another year approaching, I'm curious what everyone is planning to achieve in 2027.Some might be targeting a particular contest rating, completing a specific number of problems, mastering advanced algorithms, or preparing for interviews at their
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RS71ItHk
+Title: Did Your LeetCode Contest Rating Improve in 2026 ⁉️
+Slug: did-your-leetcode-contest-rating-improve-sebi
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:44:46 IST
+Updated: 2026-12-11 20:44:46 IST
+URL: https://leetcode.com/discuss/post/8643320/did-your-leetcode-contest-rating-improve-sebi/
+Author: ShiYoBo
+
+--- Summary ---
+Solving problems during practice and solving unfamiliar problems under contest pressure can feel completely different.I'm curious how much everyone's contest performance changed throughout 2026. Did regular participation make a noticeable difference,
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Contest (contest) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+  - Leetcode Weekly Contest (leetcode-weekly-contest) []
+  - 2026/27 (2026-27) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: b2KwxCPd
+Title: How Many LeetCode Problems Did You Solve in 2026 ⁉️
+Slug: how-many-leetcode-problems-did-you-solve-0rl2
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:44:17 IST
+Updated: 2026-12-11 20:44:17 IST
+URL: https://leetcode.com/discuss/post/8643317/how-many-leetcode-problems-did-you-solve-0rl2/
+Author: ShiYoBo
+
+--- Summary ---
+Now that LeetCode Rewind 2026 is available, I'm curious how many problems everyone managed to solve this year.Some people focus on solving a few problems every day, while others spend more time understanding difficult concepts or participating in con
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2026/27 (2026-27) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9p6lmh90
+Title: What Was Your Biggest Coding Achievement in 2026 ⁉️
+Slug: what-was-your-biggest-coding-achievement-vhdy
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:43:54 IST
+Updated: 2026-12-11 20:43:54 IST
+URL: https://leetcode.com/discuss/post/8643316/what-was-your-biggest-coding-achievement-vhdy/
+Author: ShiYoBo
+
+--- Summary ---
+With 2026 coming to an end, I'm curious what everyone managed to accomplish this year.Maybe you solved your first LeetCode Hard, reached a new contest rating, landed a software engineering job, built your first real project, or finally understood a c
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - 2027 (2027) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NbduGzOo
+Title: Have You Checked Your LeetCode Rewind 2026 ⁉️
+Slug: have-you-checked-your-leetcode-rewind-20-sq3m
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:41:45 IST
+Updated: 2026-12-11 20:41:45 IST
+URL: https://leetcode.com/discuss/post/8643310/have-you-checked-your-leetcode-rewind-20-sq3m/
+Author: ShiYoBo
+
+--- Summary ---
+LeetCode has released its 2026 Rewind, giving users a look back at their coding journey, challenges, skills, and milestones throughout the year.It's an interesting way to reflect on your progress before 2027, especially if you've spent the year pract
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pB6EmGdK
+Title: Today’s LeetCode challenge: Subsequence After One Replacement.
+Slug: todays-leetcode-challenge-subsequence-af-2jed
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:22:40 IST
+Updated: 2026-12-11 20:22:40 IST
+URL: https://leetcode.com/discuss/post/8643292/todays-leetcode-challenge-subsequence-af-2jed/
+Author: Loki742
+
+--- Summary ---
+Explored the Two Pointers and Greedy approach, learning how to handle character mismatches without modifying the original string.
+Key takeaway: Think logically before writing code!https://leetcode.com/u/Loki742/
+
+--- Tags ---
+  - Two Pointers (two-pointers) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FDV01YSe
+Title: Salesforce SMTS Offer : Need URGENT help in negotiation pls
+Slug: salesforce-smts-offer-need-urgent-help-i-d42o
+Article Type: DISCUSSION
+Posted: 2026-12-11 20:21:10 IST
+Updated: 2026-12-11 20:24:00 IST
+URL: https://leetcode.com/discuss/post/8643290/salesforce-smts-offer-need-urgent-help-i-d42o/
+Author: 
+
+--- Summary ---
+Hey Leetcoders,Would really appreciate some guidance, especially from folks currently at Salesforce or familiar with its compensation structure.Background:
+College: Tier-1 IIT
+Experience: ~7 YOE
+Current Company: Top FAANG/MAANG
+Salesforce Offer:
+Base
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Compensation (compensation) []
+  - offer (offer-2) []
+  - SMTS (smts-2) []
+  - negotiation (negotiation-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MDKntnLq
+Title: compensation comparison
+Slug: compensation-comparison-by-anonymous_use-7z8x
+Article Type: DISCUSSION
+Posted: 2026-12-11 19:57:25 IST
+Updated: 2026-12-11 19:57:25 IST
+URL: https://leetcode.com/discuss/post/8643260/compensation-comparison-by-anonymous_use-7z8x/
+Author: 
+
+--- Summary ---
+Education: CSE Tier-1 college
+YOE: FresherOffer 1: Amazon SDE 1Location: Bangalore
+Base: 19.17L
+Sign-on Bonus:
+Year 1: 6.47L
+Year 2: 5.18 L
+RSUs: 15.56L (5-15-40-40 vesting)
+Relocation: 1.5LOffer 2: Salesforce AMTSLocation: Hyd/Bangalore
+Base: 16.5L
+
+--- Tags ---
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hYqt1CnW
+Title: Day 1 of My DSA Journey | Best Time to Buy and Sell Stock II
+Slug: day-1-of-my-dsa-journey-best-time-to-buy-yftt
+Article Type: DISCUSSION
+Posted: 2026-12-11 18:59:46 IST
+Updated: 2026-12-11 18:59:46 IST
+URL: https://leetcode.com/discuss/post/8643200/day-1-of-my-dsa-journey-best-time-to-buy-yftt/
+Author: pratappatra078
+
+--- Summary ---
+Problem OverviewIn this problem, we are given an array of stock prices where prices[i] represents the stock price on the ith day.Our goal is to maximize the total profit by buying and selling stocks. We can perform multiple transactions, but we must
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: u00PNHvy
+Title: On-Campus REA Interview Questions | ₹50K Stipend + PPO Opportunity
+Slug: on-campus-rea-interview-questions-rs50k-yemhf
+Article Type: DISCUSSION
+Posted: 2026-12-11 18:04:23 IST
+Updated: 2026-12-11 18:04:23 IST
+URL: https://leetcode.com/discuss/post/8643157/on-campus-rea-interview-questions-rs50k-yemhf/
+Author: 
+
+--- Summary ---
+I came across these technical interview questions for Real Estate Australia and wanted to share them with the community to help others prepare.Interview Questions1. Operating SystemsIn a text editor such as Notepad, what happens at the operating-syst
+
+--- Tags ---
+  - On campus (on-campus) []
+  - Interview (interview) []
+  - REA group (rea-group) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MiYBkFZt
+Title: On-campus REA paper test questions | ₹50K stipend + PPO opportunity!
+Slug: on-campus-rea-paper-test-questions-rs50k-d4sd
+Article Type: DISCUSSION
+Posted: 2026-12-11 17:58:09 IST
+Updated: 2026-12-11 17:58:09 IST
+URL: https://leetcode.com/discuss/post/8643153/on-campus-rea-paper-test-questions-rs50k-d4sd/
+Author: 
+
+--- Summary ---
+Code-Pair Challenge: API Rate Limiter (Fixed Window + Sliding Window)Problem StatementAn API must prevent any single client from sending too many requests. Your task is to implement a rate limiter that reads a list of commands and decides whether eac
+
+--- Tags ---
+  - On campus (on-campus) []
+  - Interview (interview) []
+  - REA group (rea-group) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: y0BFb2tM
+Title: Looking for advice.
+Slug: looking-for-advice-by-tej_theambitiouski-ja6k
+Article Type: DISCUSSION
+Posted: 2026-12-11 16:51:27 IST
+Updated: 2026-12-11 16:51:27 IST
+URL: https://leetcode.com/discuss/post/8643096/looking-for-advice-by-tej_theambitiouski-ja6k/
+Author: Tej_theambitiouskid
+
+--- Summary ---
+Hi everyone,
+I’m currently in Class 11 (high school) and planning to pursue Computer Science for undergrad (aiming for top universities like IITs in India or via the MEXT scholarship in Japan). Long-term, my goal is to become a Software Engineer at a
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ggbuaugk
+Title: Tips to Revise DSA
+Slug: tips-to-revise-dsa-by-snehachennai2003-ptqf
+Article Type: DISCUSSION
+Posted: 2026-12-11 15:50:50 IST
+Updated: 2026-12-11 15:52:43 IST
+URL: https://leetcode.com/discuss/post/8643045/tips-to-revise-dsa-by-snehachennai2003-ptqf/
+Author: snehachennai2003
+
+--- Summary ---
+I am an AI Engineer with 2 YOE. I have had a plenty of hands-on both on basic and advanced data structrures but I had to take a 6 month break due to my project stress. Now i wanna bounce back on the DSA grind but i have to revise the concepts and the
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8Tlmq0iv
+Title: AI + Cybersecurity: How to Get Started?
+Slug: ai-cybersecurity-how-to-get-started-by-m-zux5
+Article Type: DISCUSSION
+Posted: 2026-12-11 15:32:50 IST
+Updated: 2026-12-11 15:32:50 IST
+URL: https://leetcode.com/discuss/post/8643031/ai-cybersecurity-how-to-get-started-by-m-zux5/
+Author: Mehul_0090
+
+--- Summary ---
+Hey everyone! 👋Is anyone here working or learning in AI + Cybersecurity?I want to explore how AI and Cybersecurity can be integrated in real-world projects.I'd love to know:
+What skills and technologies should I learn?
+Which AI and security tools are
+
+--- Tags ---
+  - Cyber security (cyber-security-2) []
+  - Artificial Intelligence (artificial-intelligence-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OK4HIJg3
+Title: Solved 500+ LeetCode Problems, But Still Struggle in Coding Interviews. Why?
+Slug: solved-500-leetcode-problems-but-still-s-ld59
+Article Type: DISCUSSION
+Posted: 2026-12-11 15:05:29 IST
+Updated: 2026-12-11 15:05:29 IST
+URL: https://leetcode.com/discuss/post/8643001/solved-500-leetcode-problems-but-still-s-ld59/
+Author: Ganesh981
+
+--- Summary ---
+I've been preparing for coding interviews for months. I've solved hundreds of problems. But why do I still struggle with writing code during interviews?Something I've been thinking about lately.When solving problems on LeetCode, I sometimes feel conf
+
+--- Tags ---
+  - Interview (interview) []
+  - interview-prep (interview-prep-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: j4ICDggP
+Title:  SDE 1 Freshers Interview - Amazon
+Slug: sde-1-freshers-interview-amazon-by-anony-fc7a
+Article Type: DISCUSSION
+Posted: 2026-12-11 14:25:27 IST
+Updated: 2026-12-11 14:26:25 IST
+URL: https://leetcode.com/discuss/post/8642959/sde-1-freshers-interview-amazon-by-anony-fc7a/
+Author: 
+
+--- Summary ---
+So 1 month ago I gave the oa for amazon and today I received the interview scheduler and hiring interest form in which we have to fill the preferred location, compensation details are present.So I need the guidance to prepare for the interviews so if
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OqKRvKc7
+Title: Oracle (IC3 – SMTS) interview experience
+Slug: oracle-ic3-smts-interview-experience-by-zo4lp
+Article Type: DISCUSSION
+Posted: 2026-12-11 14:08:37 IST
+Updated: 2026-12-11 14:08:37 IST
+URL: https://leetcode.com/discuss/post/8642941/oracle-ic3-smts-interview-experience-by-zo4lp/
+Author: 
+
+--- Summary ---
+Location: Bangalore, India
+Application Source: Instahyre
+Interview Process: 1 screening round + 4 loop rounds
+5.2 YOE, Tier 1 clg.Round 1 : Initial Technical Screening (Qualifying Round, 1 hour)
+Current product architecture + 1 medium DSA question +
+
+--- Tags ---
+  - Oracle (oracle) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TESBTgop
+Title: Introducing --> LeetCode Problem Rating < -- : See Problem Ratings in Descriptions & Problem Lists
+Slug: introducing-leetcode-problem-rating-see-xbx7g
+Article Type: DISCUSSION
+Posted: 2026-12-11 13:26:33 IST
+Updated: 2026-12-11 13:26:33 IST
+URL: https://leetcode.com/discuss/post/8642891/introducing-leetcode-problem-rating-see-xbx7g/
+Author: shreyank001
+
+--- Summary ---
+Hii, LeetCoders! 👋Today, I'm introducing LeetCode Problem Rating, a Chrome extension that allows you to view problem ratings directly on LeetCode — both in the Problem Description tab and the Problem Lists.Here's how the ratings will appear:
+In the P
+
+--- Tags ---
+  - Chrome extension (chrome-extension-2) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hxRBoX4w
+Title: Share | Using regex to solve daily preblem(2026/12/11)
+Slug: share-using-regex-to-solve-daily-preblem-dpia
+Article Type: DISCUSSION
+Posted: 2026-12-11 13:23:17 IST
+Updated: 2026-12-11 13:23:17 IST
+URL: https://leetcode.com/discuss/post/8642887/share-using-regex-to-solve-daily-preblem-dpia/
+Author: regexdev
+
+--- Summary ---
+3983. Subsequence After One Replacement3983. Subsequence After One Replacement
+View the step-by-step matching process in RegexDev
+For more regex solutions, please see my collection
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - C# (csharp) []
+  - Problem Solving (problem-solving-2) []
+  - trending (trending-2) []
+  - problem (problem-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YFkZM1ZI
+Title: Need Advice on how to Switch companies as SDE
+Slug: need-advice-on-how-to-switch-companies-a-vgz9
+Article Type: DISCUSSION
+Posted: 2026-12-11 12:36:40 IST
+Updated: 2026-12-11 12:36:40 IST
+URL: https://leetcode.com/discuss/post/8642826/need-advice-on-how-to-switch-companies-a-vgz9/
+Author: Phoenix1812
+
+--- Summary ---
+Hi I am currently working as an SDE 1 in a fintech .I have aroud 1 year 7 months of experience. I have tried to switch earlier when i had 1 year experience .Studied LLD ,DSA but never got an interview call though applied Regularly.But now I want to a
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Irb21bdO
+Title: How I Made My Technical Interview Preparation Easier?
+Slug: how-i-made-my-technical-interview-prepar-y09d
+Article Type: DISCUSSION
+Posted: 2026-12-11 12:23:11 IST
+Updated: 2026-12-11 12:23:11 IST
+URL: https://leetcode.com/discuss/post/8642808/how-i-made-my-technical-interview-prepar-y09d/
+Author: Chinna976
+
+--- Summary ---
+I've been working on my Java and Spring Boot interview preparation, but DSA practice often gets pushed aside. Recently, AssistedVoice helped me organize my thoughts and understand coding problems better using its Code and Diagram tabs. It made my pre
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7OuYVORW
+Title: Need information about Linkedin Interviews 
+Slug: need-information-about-linkedin-intervie-ykmn
+Article Type: DISCUSSION
+Posted: 2026-12-11 11:11:53 IST
+Updated: 2026-12-11 11:12:35 IST
+URL: https://leetcode.com/discuss/post/8642715/need-information-about-linkedin-intervie-ykmn/
+Author: 
+
+--- Summary ---
+Hey All,I have recently applied to Linkedin Bangalore for SWE Role and got a call back from the recruiter.I need some tips and tricks which folks had used in the past to crack Linkedin. DSA rounds should not be an issue for me. I am more interested i
+
+--- Tags ---
+  - LinkedIn (linkedin) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yAK2OccT
+Title: Confused about my career
+Slug: confused-about-my-career-by-kaushik_chha-n905
+Article Type: DISCUSSION
+Posted: 2026-12-11 10:40:04 IST
+Updated: 2026-12-11 10:40:04 IST
+URL: https://leetcode.com/discuss/post/8642688/confused-about-my-career-by-kaushik_chha-n905/
+Author: kaushik_chhappaniya
+
+--- Summary ---
+Hi there, I’m a software engineer 4 YOE and working in a service based company in designing serverless workflows. Now looking for switch. Earlier worked in python flaks for 1 yr then due to client shifted to GoLang but it’s only workflows now, no GoL
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uQJL6BEg
+Title: A Small Milestone in My DSA Journey!
+Slug: a-small-milestone-in-my-dsa-journey-by-l-8nmu
+Article Type: DISCUSSION
+Posted: 2026-12-11 10:12:45 IST
+Updated: 2026-12-11 10:12:45 IST
+URL: https://leetcode.com/discuss/post/8642660/a-small-milestone-in-my-dsa-journey-by-l-8nmu/
+Author: Loki742
+
+--- Summary ---
+My LeetCode contest rating has improved from 1629 to 1687 (+58 points).
+With 412+ problems solved and a 226-day active streak, I'm continuing to improve my problem-solving skills.
+Every contest teaches me something new. Still learning, still improvin
+
+--- Reactions ---
+  UPVOTE: 9
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 08lrHo7c
+Title: Help me with leetcode
+Slug: help-me-with-leetcode-by-eittml3u0l-t1mj
+Article Type: DISCUSSION
+Posted: 2026-12-11 09:27:32 IST
+Updated: 2026-12-11 09:27:32 IST
+URL: https://leetcode.com/discuss/post/8642612/help-me-with-leetcode-by-eittml3u0l-t1mj/
+Author: EItTML3u0l
+
+--- Summary ---
+Hello seniors, i am new to leetcode and coding giveme advice to how could i solve these kinda problems and tips for gaining coding knowledge.
+Thank you
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZBXNrYZu
+Title: How?? I get my first job 
+Slug: how-i-get-my-first-job-by-gyanend0736-4rxt
+Article Type: DISCUSSION
+Posted: 2026-12-11 08:26:13 IST
+Updated: 2026-12-11 08:26:13 IST
+URL: https://leetcode.com/discuss/post/8642575/how-i-get-my-first-job-by-gyanend0736-4rxt/
+Author: gyanend0736
+
+--- Summary ---
+Hi, friends!I'm a B.Tech graduate, and I need some guidance on finding my first job.Unfortunately, I never got an internship during my college days, so my resume's experience section is completely empty. Every time I apply for a job, I get rejected.
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0NtKwrfH
+Title: Question about Problem List for a Specific Company
+Slug: question-about-problem-list-for-a-specif-opuh
+Article Type: DISCUSSION
+Posted: 2026-12-11 07:28:39 IST
+Updated: 2026-12-11 07:28:39 IST
+URL: https://leetcode.com/discuss/post/8642553/question-about-problem-list-for-a-specif-opuh/
+Author: LCLCLCLC
+
+--- Summary ---
+Which list should I be doing for a Google screening round (Round 1 of 2)?I see this one https://leetcode.com/company/google/?favoriteSlug=google-thirty-days where I can sort by frequency and they seem to be pretty high but there's also this one https
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nDnxVyt8
+Title: How would you design a scalable, zero-data-loss Payment Gateway?
+Slug: how-would-you-design-a-scalable-zero-dat-jw6p
+Article Type: DISCUSSION
+Posted: 2026-12-11 07:27:51 IST
+Updated: 2026-12-11 07:27:51 IST
+URL: https://leetcode.com/discuss/post/8642552/how-would-you-design-a-scalable-zero-dat-jw6p/
+Author: RambhanSingh
+
+--- Summary ---
+I am preparing for System Design interviews and working through the classic "Design a Payment Gateway" problem (think Razorpay / Stripe / Adyen).
+
+  The core challenge isn't just handling high throughput—it's guaranteeing zero data loss, strict id
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #39
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: e8eG1jRq
+Title: Amazon SDE2 Interview Experience 
+Slug: amazon-sde2-interview-experience-by-salm-kxqx
+Article Type: DISCUSSION
+Posted: 2026-12-10 23:46:16 IST
+Updated: 2026-12-10 23:46:32 IST
+URL: https://leetcode.com/discuss/post/8642325/amazon-sde2-interview-experience-by-salm-kxqx/
+Author: 
+
+--- Summary ---
+Linkedin had helped me so much in my preparation. A part of contribution from my sideExperience : 3.5 years
+Applied through career site but never got any reply as I was already intern at Amazon reached my hiring manager and they sent OARound 1 (OA) N
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #40
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CiFvl6nw
+Title: Is there any possibility of getting shortlist just by solving one problem of OA of Amazon 
+Slug: is-there-any-possibility-of-getting-shor-dgva
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:42:18 IST
+Updated: 2026-12-10 22:42:18 IST
+URL: https://leetcode.com/discuss/post/8642262/is-there-any-possibility-of-getting-shor-dgva/
+Author: Mr_harshu05
+
+--- Summary ---
+Recently i ahve given an OA for amazon sde and due to literally technical isssue i ahve been abel to solve only 1st problem so is there any chance of getting shortlist for further round
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #41
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lGP8oufq
+Title: Nebius | Senior Software Engineer | London, UK | Dec 2026 | Reject (my own fault)
+Slug: nebius-senior-software-engineer-london-u-ix8i
+Article Type: DISCUSSION
+Posted: 2026-12-10 22:38:50 IST
+Updated: 2026-12-10 22:38:50 IST
+URL: https://leetcode.com/discuss/post/8642261/nebius-senior-software-engineer-london-u-ix8i/
+Author: c2x
+
+--- Summary ---
+YOE: 9.5 (Faang)
+Location: London, UK
+Source: Recruiter reached out |
+Platform: HackerRankRound 1: LLD (Go)The question was close to an LRU cache: design and implement it, plus a couple of follow-ups. One requirement was that it had to be in Go, and
+
+--- Tags ---
+  - Nebius (nebius) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 6
+
