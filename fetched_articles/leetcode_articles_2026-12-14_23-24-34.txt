@@ -1,0 +1,752 @@
+LeetCode Discuss - Latest 33 Articles
+Fetched on: 2026-12-14 23:24:34 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Mo7gpyHs
+Title: 14 ARRAYS Pattern
+Slug: 14-arrays-pattern-by-rahul_gunkar-de80
+Article Type: DISCUSSION
+Posted: 2026-12-14 23:08:22 IST
+Updated: 2026-12-14 23:08:22 IST
+URL: https://leetcode.com/discuss/post/8647327/14-arrays-pattern-by-rahul_gunkar-de80/
+Author: Rahul_Gunkar
+
+--- Summary ---
+Mastering LeetCode Arrays: The Complete 14-Pattern GuideArrays are the single most tested data structure in technical interviews. Yet most candidates approach them the worst possible way: solving 150 random problems, memorizing isolated tricks, and s
+
+--- Tags ---
+  - Array Questions (array-questions) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7ZOwrygz
+Title: Amazon AI assistant repository coding question 
+Slug: amazon-ai-assistant-repository-coding-qu-xu6x
+Article Type: DISCUSSION
+Posted: 2026-12-14 22:23:44 IST
+Updated: 2026-12-14 22:23:44 IST
+URL: https://leetcode.com/discuss/post/8647264/amazon-ai-assistant-repository-coding-qu-xu6x/
+Author: avulasneha03
+
+--- Summary ---
+Today i have given the OA of amazon. passing all the test cases for AI Assistant repository based question frlt very hard for me. If anyone of had cleared this please share your strategies , resources and your approach to solve the bugs.your suggesti
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oOt1oyn4
+Title: Got a Meta(India) Referral! How Can I Maximize My Chances of Getting Interview Callbacks?
+Slug: got-a-metaindia-referral-how-can-i-maxim-nd0q
+Article Type: DISCUSSION
+Posted: 2026-12-14 21:11:51 IST
+Updated: 2026-12-14 21:11:51 IST
+URL: https://leetcode.com/discuss/post/8647171/got-a-metaindia-referral-how-can-i-maxim-nd0q/
+Author: 
+
+--- Summary ---
+Hey everyone!I recently received a referral from Meta and wanted to get some advice from people who have experience with Meta's referral process.I have a few questions:
+How should I make the most of this referral to maximize my chances of getting int
+
+--- Tags ---
+  - Meta (facebook) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: E6TKfnOJ
+Title: LeetCode 2088 | Dynamic Programming 
+Slug: leetcode-2088-dynamic-programming-by-lok-3xpr
+Article Type: DISCUSSION
+Posted: 2026-12-14 20:45:53 IST
+Updated: 2026-12-14 20:45:53 IST
+URL: https://leetcode.com/discuss/post/8647141/leetcode-2088-dynamic-programming-by-lok-3xpr/
+Author: Loki742
+
+--- Summary ---
+A pyramid follows a simple mathematical pattern: 1, 3, 5, 7...
+Using DP, the maximum height at each cell is determined by the minimum of three neighboring heights + 1.
+Turn geometry into mathematics, then optimize!
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Fqtw0Y0c
+Title: Guidance for Best System Design Course for Placements 2026
+Slug: guidance-for-best-system-design-course-f-wg5y
+Article Type: DISCUSSION
+Posted: 2026-12-14 20:31:04 IST
+Updated: 2026-12-14 20:31:40 IST
+URL: https://leetcode.com/discuss/post/8647117/guidance-for-best-system-design-course-f-wg5y/
+Author: sonubuilds
+
+--- Summary ---
+Hi everyone,I'm preparing for placements and upcoming interviews, and I want to add system design to my prep. I've done a fair amount of DSA on LeetCode, but system design is new territory for me, and I'd rather learn it properly than jump between ra
+
+--- Tags ---
+  - Career (career) []
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 70o9QGGF
+Title: CapGemini OA experience-DEC 2026 VIT
+Slug: capgemini-oa-experience-dec-2026-vit-by-yxix6
+Article Type: DISCUSSION
+Posted: 2026-12-14 20:17:16 IST
+Updated: 2026-12-14 20:17:16 IST
+URL: https://leetcode.com/discuss/post/8647106/capgemini-oa-experience-dec-2026-vit-by-yxix6/
+Author: Harshitha_Yelchuri
+
+--- Summary ---
+First round:40ques 50min
+1.AI situational related questions
+2.Technical MCQ (but not straight forward questions-mostly scenario based)Second Round:25min
+Debugging-problem statement and code is given
+kind of easy onlyThird Round:40min
+AI prompt coding
+
+--- Tags ---
+  - Capgemini (capgemini) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ybmPyb1S
+Title: What Happens When You Type a URL in Your Browser? | DNS, TCP & HTTPS Explained | System Design
+Slug: what-happens-when-you-type-a-url-in-your-j6yu
+Article Type: DISCUSSION
+Posted: 2026-12-14 19:28:10 IST
+Updated: 2026-12-14 19:28:10 IST
+URL: https://leetcode.com/discuss/post/8647063/what-happens-when-you-type-a-url-in-your-j6yu/
+Author: curiousToLearn
+
+--- Summary ---
+Ever wondered what actually happens when you type a URL and press Enter in your browser?In this video, we break down the complete journey from DNS resolution to TCP connection establishment and HTTPS, explaining how your browser connects to a server
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: AwQeLnHU
+Title: is solving leet hard in 20 min the current expectations in interview? INDIA
+Slug: is-solving-leet-hard-in-20-min-the-curre-m4ef
+Article Type: DISCUSSION
+Posted: 2026-12-14 18:25:50 IST
+Updated: 2026-12-14 19:04:44 IST
+URL: https://leetcode.com/discuss/post/8646990/is-solving-leet-hard-in-20-min-the-curre-m4ef/
+Author: 
+
+--- Summary ---
+hey all,started looking out for job recently. i have been asked to code a leetcode premium hard question in 20min. just question given and asked to code.no approach discussion, interviewer wanted output in 20min, he went offline came back after 20min
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6dAesaOY
+Title: the outage wasn't the bug. our retry logic was.
+Slug: the-outage-wasnt-the-bug-our-retry-logic-bl61
+Article Type: DISCUSSION
+Posted: 2026-12-14 18:10:49 IST
+Updated: 2026-12-14 18:10:49 IST
+URL: https://leetcode.com/discuss/post/8646978/the-outage-wasnt-the-bug-our-retry-logic-bl61/
+Author: 
+
+--- Summary ---
+interviewer: "the bank API gets slow for 30 seconds. what happens to your payment service?"me: "we have retries, so requests will eventually go through."him: "how many retries, and who else is retrying at the same time?"i had no answer to the second
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uC2JG8Ci
+Title: Anyone recently Interviewed at Bloomberg Pune for Senior Software Engineer - BPaas team?
+Slug: anyone-recently-interviewed-at-bloomberg-jue5
+Article Type: DISCUSSION
+Posted: 2026-12-14 17:53:45 IST
+Updated: 2026-12-14 17:53:45 IST
+URL: https://leetcode.com/discuss/post/8646959/anyone-recently-interviewed-at-bloomberg-jue5/
+Author: 
+
+--- Summary ---
+I've gone through all discussions on Leetcode related to Bloomberg and it helped me understand a lot about DSA rounds.
+But I've a doubt about System design, do they keep system design round close to the role or is it generic?
+The role I'm looking is
+
+--- Tags ---
+  - Bloomberg (bloomberg) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MSnVhyla
+Title: How Do National Welfare Portals Scale Safely for Millions of Users?
+Slug: how-do-national-welfare-portals-scale-sa-2qv1
+Article Type: DISCUSSION
+Posted: 2026-12-14 17:24:19 IST
+Updated: 2026-12-14 17:24:19 IST
+URL: https://leetcode.com/discuss/post/8646936/how-do-national-welfare-portals-scale-sa-2qv1/
+Author: masondaniel
+
+--- Summary ---
+Most system design interviews focus on familiar products: social feeds, ride-sharing apps, payment gateways, or URL shorteners. Rarely do we talk about another class of high-scale distributed system that serves just as many people under far tougher r
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NAnfpu4g
+Title: Which questions to expect in Technical Interviews?
+Slug: which-questions-to-expect-in-technical-i-v2ap
+Article Type: DISCUSSION
+Posted: 2026-12-14 15:46:59 IST
+Updated: 2026-12-14 15:47:23 IST
+URL: https://leetcode.com/discuss/post/8646835/which-questions-to-expect-in-technical-i-v2ap/
+Author: Anonymous_fkjdskj
+
+--- Summary ---
+Hello everyone, I'm a fresher and I'm preparing for interviews while practicing DSA, and I have no idea what to prepare. Unlike DSA, I don't have a roadmap or sheet to follow. I know most questions depend on the role, but if you could share any inter
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vtSe2p56
+Title: Atlassian | SDE 2 | Software Engineer | India | Nov 2026 | Selected
+Slug: atlassian-sde-2-software-engineer-india-mr16h
+Article Type: DISCUSSION
+Posted: 2026-12-14 15:00:56 IST
+Updated: 2026-12-14 15:02:13 IST
+URL: https://leetcode.com/discuss/post/8646785/atlassian-sde-2-software-engineer-india-mr16h/
+Author: 
+
+--- Summary ---
+🚀 Atlassian SDE 2 Interview ExperienceExperience: 3 years 3 months
+Current Role: Software Engineer 2, Startup and Prev, SDE 1, ~FAANG, India
+Education: B.Tech, CS, Tier 1, India
+Current Compensation: ₹50 LPA📝 Application
+I noticed that Atlassian has
+
+--- Tags ---
+  - Atlassian (atlassian) [COMPANY]
+  - Backend (backend) []
+  - India (india) []
+  - Interview (interview) []
+  - SDE 2 (sde-2-3) []
+
+--- Reactions ---
+  UPVOTE: 25
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0M3dhYOX
+Title: LinkedIn Software Engineer Interview Experience | IC2 | Systems and Infra
+Slug: linkedin-software-engineer-interview-exp-xts4
+Article Type: DISCUSSION
+Posted: 2026-12-14 13:53:22 IST
+Updated: 2026-12-14 13:53:22 IST
+URL: https://leetcode.com/discuss/post/8646731/linkedin-software-engineer-interview-exp-xts4/
+Author: 
+
+--- Summary ---
+Hi all, sharing my interview experience for Screening rond for LinkedIn Software Engineer IC2 (Systems and Infra team)
+
+Discussion on my current company's project, what were the challenges, how I resolved it etc
+
+
+CS fundamentals questions:
+
+a. Diffe
+
+--- Tags ---
+  - LinkedIn (linkedin) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qQuMfoBL
+Title: Oracle SMTS Interview Experience
+Slug: oracle-pmts-interview-experience-by-anon-rl7a
+Article Type: DISCUSSION
+Posted: 2026-12-14 12:39:45 IST
+Updated: 2026-12-14 12:49:26 IST
+URL: https://leetcode.com/discuss/post/8646651/oracle-pmts-interview-experience-by-anon-rl7a/
+Author: 
+
+--- Summary ---
+Oracle SMTS Interview ExperienceYOE - 4.5 years in FinTech and Product based company.Got a call from recruiter in the 3rd week of November. The interviews were scheduled in 1st week of December.Phone Screen10 mins - Introduction + resume deep dive
+20
+
+--- Tags ---
+  - Oracle (oracle) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: icFdse1r
+Title: Need Help For Solving Question ...
+Slug: need-help-for-solving-question-by-pratee-9pxa
+Article Type: DISCUSSION
+Posted: 2026-12-14 12:37:54 IST
+Updated: 2026-12-14 12:37:54 IST
+URL: https://leetcode.com/discuss/post/8646650/need-help-for-solving-question-by-pratee-9pxa/
+Author: Prateek_Chourasia
+
+--- Summary ---
+As a Newbie , How i can study DSA and how i can solve leetcode problems ... because even though i know how to solve problem statements but Leetcode needs different approach ... ????? From where and How i can study ?
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+  - HELP (help-2) []
+  - question (question-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tcwJucRW
+Title: Looking for a Study Partner
+Slug: looking-for-a-study-partner-by-kl2600033-6kqj
+Article Type: DISCUSSION
+Posted: 2026-12-14 12:09:17 IST
+Updated: 2026-12-14 12:09:17 IST
+URL: https://leetcode.com/discuss/post/8646624/looking-for-a-study-partner-by-kl2600033-6kqj/
+Author: kl2600033561
+
+--- Summary ---
+Hey everyone! I'm looking for a partner to start DSA from scratch. I know a bit of DSA and have tried practicing LeetCode multiple times, but I've never been consistent and somehow always ended up getting distracted.I'm looking for someone who can de
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZSCbuwgT
+Title: Leetcode 1vs1 
+Slug: leetcode-1vs1-by-ichigo_goat-gabt
+Article Type: DISCUSSION
+Posted: 2026-12-14 10:50:51 IST
+Updated: 2026-12-14 10:50:51 IST
+URL: https://leetcode.com/discuss/post/8646545/leetcode-1vs1-by-ichigo_goat-gabt/
+Author: ichigo_goat
+
+--- Summary ---
+Hi LeetCode Community ->Grinding LeetCode alone is boring.So my friend  built ZLeet — https://zleet.vercel.app/Includes -ZClash: 1v1 battles with your friend's , no login , just enter LeetCode username. 2 rounds, first accepted submission wins., no m
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LPkLz9Ns
+Title: Hunting Down Cheaters!!!
+Slug: hunting-down-cheaters-by-anonymous_user-ttjn
+Article Type: DISCUSSION
+Posted: 2026-12-14 10:08:48 IST
+Updated: 2026-12-14 18:05:25 IST
+URL: https://leetcode.com/discuss/post/8646484/hunting-down-cheaters-by-anonymous_user-ttjn/
+Author: 
+
+--- Summary ---
+I joined LeetCode fairly recently, full of enthusiasm and eager to test my problem solving skills against others.After participating in a few contests, I realized how far behind I was. I could barely solve two problems within the allotted time, while
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: dwBtYj02
+Title: Generate Parentheses: the close < open check is the whole validity proof
+Slug: generate-parentheses-the-close-open-chec-ksv9
+Article Type: DISCUSSION
+Posted: 2026-12-14 09:36:52 IST
+Updated: 2026-12-14 09:36:52 IST
+URL: https://leetcode.com/discuss/post/8646453/generate-parentheses-the-close-open-chec-ksv9/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+When I first wrote backtracking for Generate Parentheses, I treated the two guards as just "don't add too many of either bracket." They actually do different jobs, and separating them made the correctness argument much clearer to me.open < n is only
+
+--- Tags ---
+  - Backtracking (backtracking) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pJqurEqY
+Title:  How to approach DSA practice after completing all major topics and patterns once?
+Slug: how-to-approach-dsa-practice-after-compl-t637
+Article Type: DISCUSSION
+Posted: 2026-12-14 08:51:05 IST
+Updated: 2026-12-14 08:51:05 IST
+URL: https://leetcode.com/discuss/post/8646420/how-to-approach-dsa-practice-after-compl-t637/
+Author: Dharamveer18
+
+--- Summary ---
+I've gone through almost all major DSA topics and patterns once. Now I want to focus on serious problem-solving practice.I'm confused about how to approach this next phase:
+Should I revise previously solved problems and try to solve them again withou
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SVbCX3EO
+Title: Looking for a Study Partner
+Slug: looking-for-a-study-partner-by-mysticmug-c5v6
+Article Type: DISCUSSION
+Posted: 2026-12-14 08:12:22 IST
+Updated: 2026-12-14 08:12:22 IST
+URL: https://leetcode.com/discuss/post/8646401/looking-for-a-study-partner-by-mysticmug-c5v6/
+Author: MysticMuggle934
+
+--- Summary ---
+Hey everyone! I'm looking for a partner to start DSA from scratch. I know a bit of DSA and have tried practicing LeetCode multiple times, but I've never been consistent and somehow always ended up getting distracted.I'm looking for someone who can de
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: H2JRhHdD
+Title: Stripe
+Slug: stripe-by-anonymous_user-yvlg
+Article Type: DISCUSSION
+Posted: 2026-12-14 08:05:55 IST
+Updated: 2026-12-14 08:09:30 IST
+URL: https://leetcode.com/discuss/post/8646397/stripe-by-anonymous_user-yvlg/
+Author: 
+
+--- Summary ---
+Print Monthly Calendar
+This is a three-part problem:Given a year, month and day, compute the day of the week.Add leap-year handling (divisible by 4 and not by 100, or divisible by 400).Given a year and a month, print that month as a calendar:
+The fir
+
+--- Tags ---
+  - Stripe (stripe) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KqbB8yIV
+Title: OpenAI
+Slug: openai-by-anonymous_user-qxrk
+Article Type: DISCUSSION
+Posted: 2026-12-14 08:02:39 IST
+Updated: 2026-12-14 08:02:39 IST
+URL: https://leetcode.com/discuss/post/8646395/openai-by-anonymous_user-qxrk/
+Author: 
+
+--- Summary ---
+Design a data structure that manages multiple rectangles. Each rectangle is defined by (x1, y1, x2, y2), where (x1, y1) is the top-left corner and (x2, y2) is the bottom-right corner (assume the y-axis points downward, x1 <= x2, y1 <= y2, and boundar
+
+--- Tags ---
+  - OpenAI (openai) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kZ6aegeo
+Title: I'm a 2028 CSE student preparing for placements. Looking for a practical Python and DSA roadmap. Any genuine suggestions
+Slug: im-a-2028-cse-student-preparing-for-plac-dl51
+Article Type: DISCUSSION
+Posted: 2026-12-14 07:56:31 IST
+Updated: 2026-12-14 07:56:31 IST
+URL: https://leetcode.com/discuss/post/8646392/im-a-2028-cse-student-preparing-for-plac-dl51/
+Author: 
+
+--- Tags ---
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4JUedL2u
+Title: 3561. Resulting String After Adjacent Removals
+Slug: 3561-resulting-string-after-adjacent-rem-ccay
+Article Type: DISCUSSION
+Posted: 2026-12-14 07:19:32 IST
+Updated: 2026-12-14 07:19:32 IST
+URL: https://leetcode.com/discuss/post/8646362/3561-resulting-string-after-adjacent-rem-ccay/
+Author: Kartavya-Jain
+
+--- Summary ---
+IntuitionWe need to repeatedly remove the leftmost pair of adjacent characters that are consecutive in the alphabet.A stack can help simulate these removals efficiently. Instead of modifying the string repeatedly, we process each character once and c
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - Stack (stack) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: N4Mqrno4
+Title: Koko Eating Bananas isn't a trick question—it's the blueprint for "Binary Search on Answer"
+Slug: koko-eating-bananas-isnt-a-trick-questio-z790
+Article Type: DISCUSSION
+Posted: 2026-12-14 05:06:44 IST
+Updated: 2026-12-14 05:06:44 IST
+URL: https://leetcode.com/discuss/post/8646316/koko-eating-bananas-isnt-a-trick-questio-z790/
+Author: Saimon98
+
+--- Summary ---
+When I first saw 875. Koko Eating Bananas, I tried to track piles and simulate eating speeds step-by-step. Huge mistake.The moment it clicked was realizing I wasn't searching inside the array—I was binary searching the answer space:
+
+Minimum possible
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+
+--- Reactions ---
+  THUMBS_DOWN: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1oHwhEnY
+Title: I wish LeetCode had a "Wrong Solutions" leaderboard
+Slug: i-wish-leetcode-had-a-wrong-solutions-le-2yjh
+Article Type: DISCUSSION
+Posted: 2026-12-14 02:34:15 IST
+Updated: 2026-12-14 02:34:15 IST
+URL: https://leetcode.com/discuss/post/8646270/i-wish-leetcode-had-a-wrong-solutions-le-2yjh/
+Author: mehakworkstation
+
+--- Summary ---
+Not a leaderboard for people who solve problems the fastest.A leaderboard for people who find the most convincing solutions that are completely wrong.Hear me out.Imagine a problem where 90% of the submissions fail because of the same subtle assumptio
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OXQt7hc0
+Title: Is LeetCode accidentally rewarding pattern memorization over problem-solving?
+Slug: is-leetcode-accidentally-rewarding-patte-lees
+Article Type: DISCUSSION
+Posted: 2026-12-14 02:22:06 IST
+Updated: 2026-12-14 02:22:06 IST
+URL: https://leetcode.com/discuss/post/8646267/is-leetcode-accidentally-rewarding-patte-lees/
+Author: mehakworkstation
+
+--- Summary ---
+Give someone a problem tagged "Sliding Window" and they might solve it in 5 minutes. Remove the tag and suddenly it's a 40-minute problem.Same person. Same problem. Same knowledge.The only difference is knowing which tool to reach for.I think identif
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qPUB5f7v
+Title: Glean
+Slug: glean-by-anonymous_user-eu52
+Article Type: DISCUSSION
+Posted: 2026-12-14 01:28:24 IST
+Updated: 2026-12-14 01:28:24 IST
+URL: https://leetcode.com/discuss/post/8646241/glean-by-anonymous_user-eu52/
+Author: 
+
+--- Summary ---
+Given a 4x4 2048 board (0 means empty) and a direction (left, right, up, down), implement a single slide move and return the resulting board.Rules:All non-zero tiles slide as far as possible in the given direction, eliminating gaps.
+Two adjacent equa
+
+--- Tags ---
+  - Glean (glean) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UEVVAvmL
+Title: Infosys SP L3 / DSE Coding Assessment Experience | 13 December 2026 | 4 DSA Questions
+Slug: infosys-sp-l3-dse-coding-assessment-expe-01s2
+Article Type: DISCUSSION
+Posted: 2026-12-14 00:09:38 IST
+Updated: 2026-12-14 00:09:38 IST
+URL: https://leetcode.com/discuss/post/8646193/infosys-sp-l3-dse-coding-assessment-expe-01s2/
+Author: bansvai
+
+--- Summary ---
+I appeared for the Infosys coding assessment on 13 December 2026. Sharing the questions for future candidates to practise.Assessment Pattern
+Total questions: 4
+Test cases per question: 12
+Passing score mentioned: 70
+Difficulty levels: Easy, Medium, H
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Infosys (infosys) [COMPANY]
+  - Sweep Line (sweep-line) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+  - Greedy Algorithm (greedy-algorithm-2) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: XyrVOqJy
+Title: 🚀 90-Day FAANG Preparation Challenge | DSA + System Design | Looking for Study Partners
+Slug: 90-day-faang-preparation-challenge-dsa-s-2912
+Article Type: DISCUSSION
+Posted: 2026-12-13 23:42:13 IST
+Updated: 2026-12-13 23:42:13 IST
+URL: https://leetcode.com/discuss/post/8646152/90-day-faang-preparation-challenge-dsa-s-2912/
+Author: kuldeepyadav312002
+
+--- Summary ---
+🚀 90-Day FAANG Preparation Challenge | DSA + System Design | Looking for Study PartnersI'm starting a 90-day focused preparation challenge to strengthen my problem-solving skills and prepare for interviews at FAANG and other top product-based compani
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rpo3iQOk
+Title: Nielsen MTS-2 Interview Experience | 3.5 YOE
+Slug: nielsen-mts-2-interview-experience-35-yo-4kb7
+Article Type: DISCUSSION
+Posted: 2026-12-13 22:16:35 IST
+Updated: 2026-12-13 22:16:35 IST
+URL: https://leetcode.com/discuss/post/8646040/nielsen-mts-2-interview-experience-35-yo-4kb7/
+Author: 
+
+--- Summary ---
+Nielsen MTS-2 Interview Experience | 3.5 YOESharing my Nielsen interview experience for anyone preparing for similar SDE-2 roles.Round 1 – DSA
+2 DSA questions.
+Topics were around Sliding Window and Trees.
+Discussion around the approach, complexity, e
+
+--- Tags ---
+  - Nielsen (nielsen) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
