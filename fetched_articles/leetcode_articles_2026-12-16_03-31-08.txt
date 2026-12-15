@@ -1,0 +1,982 @@
+LeetCode Discuss - Latest 42 Articles
+Fetched on: 2026-12-16 03:31:08 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nKjGBZEH
+Title: Amagi labs OA 
+Slug: amagi-labs-oa-by-harshitha_yelchuri-529y
+Article Type: DISCUSSION
+Posted: 2026-12-16 00:35:17 IST
+Updated: 2026-12-16 00:35:17 IST
+URL: https://leetcode.com/discuss/post/8649213/amagi-labs-oa-by-harshitha_yelchuri-529y/
+Author: Harshitha_Yelchuri
+
+--- Summary ---
+Amagi Labs – Online Assessment Experiencedate:15/12/2026 at vit college
+Company: Amagi Labs
+Round: Online Assessment
+1.aptitude
+2.technical mcq
+3.two coding questions
+I encountered the following two coding problems.Problem 1: Catch the Thief – Guard
+
+--- Tags ---
+  - Amagi (amagi) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8WLXHxDm
+Title: QSC company OA 
+Slug: qsc-company-oa-by-harshitha_yelchuri-mgno
+Article Type: DISCUSSION
+Posted: 2026-12-16 00:31:52 IST
+Updated: 2026-12-16 00:31:52 IST
+URL: https://leetcode.com/discuss/post/8649210/qsc-company-oa-by-harshitha_yelchuri-mgno/
+Author: Harshitha_Yelchuri
+
+--- Summary ---
+QSC Labs – Online Assessment ExperienceCompany: QSC Labs
+Round: Online AssessmentProblem 1: Number Pad NavigationYou are given a number pad represented as an A × B matrix containing digits from 0 to 9 in a random order.You are also given:
+An integer
+
+--- Tags ---
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v8pkmv3J
+Title: Amazon SDE2 | DSA round | Most and Least Loaded Bin (O(1) design)
+Slug: amazon-sde2-dsa-round-most-and-least-loa-czkq
+Article Type: DISCUSSION
+Posted: 2026-12-16 00:09:21 IST
+Updated: 2026-12-16 00:09:21 IST
+URL: https://leetcode.com/discuss/post/8649196/amazon-sde2-dsa-round-most-and-least-loa-czkq/
+Author: 
+
+--- Summary ---
+Design a data structure that manages bins, where each bin holds a collection of items. It must report the bin holding the most items and the bin holding the fewest items.Implement the BinManager class:
+BinManager() initializes the object with no bins
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: HXVg826h
+Title: Day 5 of My DSA Journey | Find All Groups of Farmland & Subset Sum
+Slug: day-5-of-my-dsa-journey-find-all-groups-j33fa
+Article Type: DISCUSSION
+Posted: 2026-12-15 23:35:23 IST
+Updated: 2026-12-15 23:35:23 IST
+URL: https://leetcode.com/discuss/post/8649164/day-5-of-my-dsa-journey-find-all-groups-j33fa/
+Author: pratappatra078
+
+--- Summary ---
+Problem OverviewToday, I solved two problems on LeetCode:
+Find All Groups of Farmland
+Subset Sum Equal to Target
+The first problem is a grid problem, and I solved it in three ways: Recursion, DFS using a stack, and BFS. The second is a Dynamic Progra
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Breadth-First Search (breadth-first-search) [TOPIC]
+  - Recursion (recursion) [TOPIC]
+  - Matrix (matrix) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ghTOidxX
+Title: 15 different problems, same 6 lines of code — monotonic stack finally clicked for me
+Slug: 15-different-problems-same-6-lines-of-co-qlqc
+Article Type: DISCUSSION
+Posted: 2026-12-15 23:24:28 IST
+Updated: 2026-12-15 23:24:28 IST
+URL: https://leetcode.com/discuss/post/8649149/15-different-problems-same-6-lines-of-co-qlqc/
+Author: sakibemon
+
+--- Summary ---
+For the longest time I treated Daily Temperatures, Next Greater Element and Largest Rectangle in Histogram as completely unrelated problems. Brute force, TLE, peek at the editorial, copy the idea, forget it within a week. Repeat.Then one evening I ac
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+  - Discussion (discussion-2) []
+  - monotonic-stack (monotonic-stack-2) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: umMNt9lN
+Title: Need help: Machine learning practice
+Slug: need-help-machine-learning-practice-by-k-z7zq
+Article Type: DISCUSSION
+Posted: 2026-12-15 23:21:22 IST
+Updated: 2026-12-15 23:24:48 IST
+URL: https://leetcode.com/discuss/post/8649143/need-help-machine-learning-practice-by-k-z7zq/
+Author: 
+
+--- Summary ---
+I have started learning machine learning recently and have been watching CampusX machine learning playlist on Youtube. But i want to start practicing also. Can you please help me by giving a roadmap of how to practice and where to solve the questions
+
+--- Tags ---
+  - MachineLearning (machinelearning-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: M3X6QLPZ
+Title: Topological Sorting deep dive and its relation with DP
+Slug: topological-sorting-deep-dive-and-its-re-gvdb
+Article Type: DISCUSSION
+Posted: 2026-12-15 22:14:51 IST
+Updated: 2026-12-15 22:23:47 IST
+URL: https://leetcode.com/discuss/post/8649033/topological-sorting-deep-dive-and-its-re-gvdb/
+Author: dhiman31
+
+--- Summary ---
+There is some reason behind existence of everything in DSA. And this is the best thing about it because you can always understand the logic behind the existence.Read this and do the questions I have given and I promise it would be more than enough to
+
+--- Tags ---
+  - Topological Sort (topological-sort) [TOPIC]
+  - Kahn's Algorithm (kahn-s-algorithm) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wYgYezty
+Title: How to Build an Online Electricity Bill Checker Using Input Validation?
+Slug: how-to-build-an-online-electricity-bill-ka1zv
+Article Type: DISCUSSION
+Posted: 2026-12-15 21:48:37 IST
+Updated: 2026-12-15 21:48:37 IST
+URL: https://leetcode.com/discuss/post/8648986/how-to-build-an-online-electricity-bill-ka1zv/
+Author: lDLihLtW66
+
+--- Summary ---
+Hello everyone,I am interested in discussing how online electricity bill-checking systems can be developed using web technologies.For example, in Pakistan, electricity consumers often use a 14-digit Reference Number or a 10-digit Customer ID to acces
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Pj4pjoWW
+Title: Referral
+Slug: referral-by-yogi0105-c71d
+Article Type: DISCUSSION
+Posted: 2026-12-15 21:17:36 IST
+Updated: 2026-12-15 21:17:36 IST
+URL: https://leetcode.com/discuss/post/8648949/referral-by-yogi0105-c71d/
+Author: Yogi0105
+
+--- Summary ---
+how can one get referral? is there any website or something like that?
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vWoaPAYd
+Title: LLD Interview Practice
+Slug: lld-interview-practice-by-anonymous_user-t3ns
+Article Type: DISCUSSION
+Posted: 2026-12-15 20:04:20 IST
+Updated: 2026-12-15 20:04:20 IST
+URL: https://leetcode.com/discuss/post/8648840/lld-interview-practice-by-anonymous_user-t3ns/
+Author: 
+
+--- Summary ---
+Anyone up for LLD Interview Practice?
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rzTPceS7
+Title: Need Help
+Slug: nvidia-ic3-by-anonymous_user-l0wd
+Article Type: DISCUSSION
+Posted: 2026-12-15 19:25:58 IST
+Updated: 2026-12-15 19:27:39 IST
+URL: https://leetcode.com/discuss/post/8648772/nvidia-ic3-by-anonymous_user-l0wd/
+Author: 
+
+--- Summary ---
+Hi Leetcode community, Need help from all of you.If you all are going through the interviews, can you please help to let us know what type of questions and topics are getting asked in the current job market.
+If you are fresher or a senior please help
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: D0PdwSV5
+Title: Java | DP + Sieve of Eratosthenes | Easy to Understand | Contest Problem C
+Slug: java-dp-sieve-of-eratosthenes-easy-to-un-9v6k
+Article Type: DISCUSSION
+Posted: 2026-12-15 19:03:45 IST
+Updated: 2026-12-15 19:03:45 IST
+URL: https://leetcode.com/discuss/post/8648746/java-dp-sieve-of-eratosthenes-easy-to-un-9v6k/
+Author: code_with_ujjwal26
+
+--- Summary ---
+class Solution {
+boolean isprime(int x){
+if(x<2){
+return false;for(int i=0;i<n;i++){
+max = Math.max(max, nums[i]);
+}
+boolean[] prime = new boolean[max + 1];}
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: eYcooWUb
+Title: Nielsen | On-Campus Interview Experience | December 2026
+Slug: nielsen-interview-on-campus-december-202-0vl9
+Article Type: DISCUSSION
+Posted: 2026-12-15 18:07:12 IST
+Updated: 2026-12-15 18:08:51 IST
+URL: https://leetcode.com/discuss/post/8648674/nielsen-interview-on-campus-december-202-0vl9/
+Author: 
+
+--- Summary ---
+Interview Mode: Online
+Interview Type: Technical
+Duration: Approximately 1 hour
+Result: AwaitedIntroduction and AI-related questionsThe interview started with the interviewer introducing himself, followed by my introduction.He then asked me a few que
+
+--- Tags ---
+  - Nielsen (nielsen) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1advssQ5
+Title: How I'd prepare system design in 6 weeks if I started today
+Slug: how-id-prepare-system-design-in-6-weeks-z7hft
+Article Type: DISCUSSION
+Posted: 2026-12-15 18:04:44 IST
+Updated: 2026-12-15 18:04:44 IST
+URL: https://leetcode.com/discuss/post/8648671/how-id-prepare-system-design-in-6-weeks-z7hft/
+Author: 
+
+--- Summary ---
+if i had a system design interview in 6 weeks and was starting from zero, this is the order i'd do it in. most people jump straight to "design twitter" in week 1 and stall.week 1: the building blocks
+load balancer, cache, database, queue, CDN. for ea
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WoltIdWB
+Title: LeetCode 1992 (POTD) - Find All Groups of Farmland | Classic BFS
+Slug: leetcode-1992-potd-find-all-groups-of-fa-o6fd
+Article Type: DISCUSSION
+Posted: 2026-12-15 18:00:26 IST
+Updated: 2026-12-15 18:00:26 IST
+URL: https://leetcode.com/discuss/post/8648666/leetcode-1992-potd-find-all-groups-of-fa-o6fd/
+Author: 
+
+--- Summary ---
+We'll understand the intuition, walk through an example, implement all approaches in Java, and compare their time and space complexities.If you're learning Data Structures and Algorithms or preparing for coding interviews, I hope this explanation hel
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+  - DSA Java (dsa-java) []
+  - daily dsa session (daily-dsa-session) []
+  - DSA Resources (dsa-resources) []
+  - DSA Patterns (dsa-patterns) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IxdmJaNH
+Title: 2027 graduates
+Slug: 2027-graduates-by-divyanshurai_27-uxy4
+Article Type: DISCUSSION
+Posted: 2026-12-15 17:57:20 IST
+Updated: 2026-12-15 17:57:20 IST
+URL: https://leetcode.com/discuss/post/8648659/2027-graduates-by-divyanshurai_27-uxy4/
+Author: divyanshurai_27
+
+--- Summary ---
+Need advice! currently in 7th sem , working at a mid-based startup as in QA intern which going to end jan,I'm an average not done many dsa questions for now-need guidance how to move forward and land a job in next few months  targeting software devel
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZZs0BCs6
+Title: Neo4j pair programming round
+Slug: neo4j-pair-programming-round-by-fozzyx8u-w6dm
+Article Type: DISCUSSION
+Posted: 2026-12-15 17:52:59 IST
+Updated: 2026-12-15 17:52:59 IST
+URL: https://leetcode.com/discuss/post/8648655/neo4j-pair-programming-round-by-fozzyx8u-w6dm/
+Author: FozZYX8uaL
+
+--- Summary ---
+Has anyone given the neo4j pair programming round after the take home task? Do you know what they asked you build for on top of the assignment?
+
+--- Tags ---
+  - Interview (interview) []
+  - neo4j (neo4j-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WLWUJain
+Title: Amazon SDE Intern OA | Dec 15 2026 | ₹1.5Lakhs/Month Stipend
+Slug: amazon-sde-intern-oa-dec-15-2026-rs15lak-u11p
+Article Type: DISCUSSION
+Posted: 2026-12-15 17:29:52 IST
+Updated: 2026-12-15 17:29:52 IST
+URL: https://leetcode.com/discuss/post/8648630/amazon-sde-intern-oa-dec-15-2026-rs15lak-u11p/
+Author: 
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DZA7pVnx
+Title: [C / C++ / Python3] In-Place Two Pointers | O(n) Time, O(1) Space + Language Trade-offs
+Slug: c-c-python3-in-place-two-pointers-on-tim-5yhh
+Article Type: DISCUSSION
+Posted: 2026-12-15 17:20:21 IST
+Updated: 2026-12-15 17:20:21 IST
+URL: https://leetcode.com/discuss/post/8648619/c-c-python3-in-place-two-pointers-on-tim-5yhh/
+Author: niccolo-paparella
+
+--- Summary ---
+IntuitionTo reverse a character array in-place without allocating extra memory, we can mirror elements from both ends toward the center. Using two pointers initialized at the first and last indices, we swap characters symmetrically until the pointers
+
+--- Tags ---
+  - Two Pointers (two-pointers) [TOPIC]
+  - String (string) [TOPIC]
+  - C (c) [COMPANY]
+  - C++ (cpp) []
+  - Python3 (python3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6QEgnHEN
+Title: Akamai( India) SWE II – AI | Round 1 Interview Experience
+Slug: akamai-swe-ii-ai-round-1-interview-exper-0sgo
+Article Type: DISCUSSION
+Posted: 2026-12-15 16:53:41 IST
+Updated: 2026-12-15 17:19:05 IST
+URL: https://leetcode.com/discuss/post/8648591/akamai-swe-ii-ai-round-1-interview-exper-0sgo/
+Author: 
+
+--- Summary ---
+Received a call from an Akamai recruiter just two days before the interview, informing me that my interview was scheduled. Interestingly, I hadn't applied for the position.Completed the first round on Friday. It was a good experience, covering resume
+
+--- Tags ---
+  - Akamai (akamai) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: keeQvZrd
+Title: i made python package!!!!
+Slug: i-made-python-package-by-nguyendinhtung2-7t18
+Article Type: DISCUSSION
+Posted: 2026-12-15 16:48:46 IST
+Updated: 2026-12-15 16:48:46 IST
+URL: https://leetcode.com/discuss/post/8648587/i-made-python-package-by-nguyendinhtung2-7t18/
+Author: nguyendinhtung2014
+
+--- Summary ---
+its called nottorch, check it out at https://pypi.org/project/nottorch/!
+as the name implies, its not pytorch
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fvsrx21h
+Title: Looking for a study partner for DSA in JS
+Slug: looking-for-a-study-partner-for-dsa-in-j-hc7h
+Article Type: DISCUSSION
+Posted: 2026-12-15 16:22:29 IST
+Updated: 2026-12-15 16:22:29 IST
+URL: https://leetcode.com/discuss/post/8648551/looking-for-a-study-partner-for-dsa-in-j-hc7h/
+Author: UmeshGolani
+
+--- Summary ---
+I'm a professional full stack developer (React, python), now thinking to practice dsa (mostly in Js) to upskill myself, with consistency everyday and will dedicate my whole time to dsa for now, looking for someone who can connect on everyday basis an
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wIBAbzNU
+Title: Consultadd Interview Experience | Cyber Security Role | ₹50K Stipend | ₹12 LPA PPO
+Slug: consultadd-interview-experience-cyber-se-6ips
+Article Type: DISCUSSION
+Posted: 2026-12-15 16:09:57 IST
+Updated: 2026-12-15 16:09:57 IST
+URL: https://leetcode.com/discuss/post/8648534/consultadd-interview-experience-cyber-se-6ips/
+Author: 
+
+--- Summary ---
+Sharing my first-round interview experience at Consultadd during on-campus placements.Opportunity Details
+Role: Cyber Security
+Stipend: ₹50,000
+PPO: ₹12 LPA
+Hiring Process: DSA OA + Technical Interview
+Round 1: DSA Online Assessment
+2 DSA coding ques
+
+--- Tags ---
+  - ConsultAdd (consultadd) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Z7Xb8npT
+Title: How do you prep for companies that don't ask LC?
+Slug: how-do-you-prep-for-companies-that-dont-947nw
+Article Type: DISCUSSION
+Posted: 2026-12-15 15:41:56 IST
+Updated: 2026-12-15 15:41:56 IST
+URL: https://leetcode.com/discuss/post/8648504/how-do-you-prep-for-companies-that-dont-947nw/
+Author: fbRgdxjK2b
+
+--- Summary ---
+I'm trying to prep for Stripe, and a bunch of startup and I'm not sure how to go about it. I've never really interviewed with a non-lc company before now. Is there a way practicing LC helps?
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v9T3EJlO
+Title: How Do You Build Consistency While Practicing Coding Problems?
+Slug: how-do-you-build-consistency-while-pract-t6u1
+Article Type: DISCUSSION
+Posted: 2026-12-15 15:35:16 IST
+Updated: 2026-12-15 15:35:16 IST
+URL: https://leetcode.com/discuss/post/8648496/how-do-you-build-consistency-while-pract-t6u1/
+Author: sobonix
+
+--- Summary ---
+Learning data structures and algorithms takes more than solving problems occasionally. One of the biggest challenges is staying consistent while understanding different problem-solving approaches.Some problems become easier with practice, while other
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: P6GDOpUj
+Title: Looking for a study partner for DSA(JAVA) & DEVELOPMENT (Experienced only)
+Slug: looking-for-a-study-partner-for-dsajava-gh9c7
+Article Type: DISCUSSION
+Posted: 2026-12-15 14:39:06 IST
+Updated: 2026-12-15 14:39:06 IST
+URL: https://leetcode.com/discuss/post/8648408/looking-for-a-study-partner-for-dsajava-gh9c7/
+Author: 
+
+--- Summary ---
+Hey everyone! I'm looking for a partner to start DSA. I know every standard question of DSA and 4+ years of Experience as a Java Developer (with Springboot).I'm looking for someone who can dedicate 2+ hours every day to solving problems together and
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iri63VxM
+Title: Master All Data Structures and Algorithms - Become Leetcode GOD !  - Follow DSA Pattern Master Sheet
+Slug: master-all-data-structures-and-algorithm-nwba
+Article Type: DISCUSSION
+Posted: 2026-12-15 14:31:15 IST
+Updated: 2026-12-15 14:31:15 IST
+URL: https://leetcode.com/discuss/post/8648390/master-all-data-structures-and-algorithm-nwba/
+Author: AryanSSSSS
+
+--- Summary ---
+DSA Pattern Master Sheet - 40 Patterns, 400+ ProblemsMost coding interview problems are variations of a small number of patterns. This sheet helps you spot the pattern first, then solve the problem.What's inside
+40 patterns in study order (Hashing ->
+
+--- Tags ---
+  - DSA (dsa) []
+  - DSA Patterns (dsa-patterns) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vCjew8ns
+Title: Reminder: Leetcode Problem Rating
+Slug: reminder-leetcode-problem-rating-by-shre-orkt
+Article Type: DISCUSSION
+Posted: 2026-12-15 14:02:20 IST
+Updated: 2026-12-15 14:02:20 IST
+URL: https://leetcode.com/discuss/post/8648316/reminder-leetcode-problem-rating-by-shre-orkt/
+Author: shreyank001
+
+--- Summary ---
+💥 Built a Chrome extension for LeetCode!LeetCode Problem Rating displays numerical problem ratings directly in:
+Problem descriptions
+Problem lists
+⬇️
+⬇️
+No need to switch between platforms to check problem ratings!Built to make problem selection and
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Chrome extension (chrome-extension-2) []
+  - Tools  (tools-2) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: E2vfR8gI
+Title: Palo Alto Principal  vs Zscaler Senior Staff
+Slug: palo-alto-principal-vs-zscaler-senior-st-e2ji
+Article Type: DISCUSSION
+Posted: 2026-12-15 12:25:46 IST
+Updated: 2026-12-15 12:25:46 IST
+URL: https://leetcode.com/discuss/post/8648174/palo-alto-principal-vs-zscaler-senior-st-e2ji/
+Author: 
+
+--- Summary ---
+Have two competing offers for
+previous OCI IC3
+
+Palo alto networks Principal
+Fixed (Base +PF) -> 6890000 INR
+Variable(15%)    -> 1200000 INR
+RSUs             -> 100k USD for 4 years
+
+
+Zscaler Senior Staff
+(Base +PF).    -> 6880000 INR
+Variable (12%)
+
+--- Tags ---
+  - Palo Alto Networks (palo-alto-networks) [COMPANY]
+  - ZScaler (zscaler) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zp961r5J
+Title: 📢 Scheduled Maintenance on Dec 16 at 22:00 (UTC)
+Slug: scheduled-maintenance-on-dec-16-at-2200-2vrw2
+Article Type: DISCUSSION
+Posted: 2026-12-15 11:47:26 IST
+Updated: 2026-12-15 11:47:26 IST
+URL: https://leetcode.com/discuss/post/8648121/scheduled-maintenance-on-dec-16-at-2200-2vrw2/
+Author: LeetCode
+
+--- Summary ---
+Hello LeetCoders!We will be performing scheduled maintenance on Dec 16, 2026, at 22:00 (UTC). During this time, the website will be temporarily unavailable for about 30 minutes.We apologize for any inconvenience and appreciate your patience. This upd
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1gIljqcq
+Title: How should i start my  journey?
+Slug: how-should-i-start-my-journey-by-yash_ku-19o2
+Article Type: DISCUSSION
+Posted: 2026-12-15 11:08:18 IST
+Updated: 2026-12-15 11:08:18 IST
+URL: https://leetcode.com/discuss/post/8648045/how-should-i-start-my-journey-by-yash_ku-19o2/
+Author: yash_kumar_11
+
+--- Summary ---
+Hello everyone My name is Yash I am a first-year BCA student, and I'm currently learning the basics of Java. I'm interested in programming and want to build a strong foundation in software development. However, I'm confused about where and how to sta
+
+--- Tags ---
+  - Java (java) []
+  - Career (career) []
+  - Programming (programming-2) []
+  - BCAStudent (bcastudent) []
+  - BeginnerDeveloper (beginnerdeveloper) []
+  - DeveloperJourney (developerjourney) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LhIU9N0G
+Title: Should I switch to Java for development!!
+Slug: should-i-switch-to-java-for-development-edxb2
+Article Type: DISCUSSION
+Posted: 2026-12-15 10:59:05 IST
+Updated: 2026-12-15 10:59:05 IST
+URL: https://leetcode.com/discuss/post/8648033/should-i-switch-to-java-for-development-edxb2/
+Author: gyanend0736
+
+--- Summary ---
+Hey friends!I'm a C++ developer, and I've noticed that opportunities for C++ developers seem relatively limited, especially for freshers. I'm thinking about switching to Java for backend development to broaden my job search.My plan is to continue sol
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: S4Js9ESN
+Title: **Need Guidance on Preparing for a Software Developer Job (Target: 7–8 LPA)**
+Slug: need-guidance-on-preparing-for-a-softwar-u7yo
+Article Type: DISCUSSION
+Posted: 2026-12-15 10:18:30 IST
+Updated: 2026-12-15 10:18:30 IST
+URL: https://leetcode.com/discuss/post/8647980/need-guidance-on-preparing-for-a-softwar-u7yo/
+Author: Abdul_Basha__2
+
+--- Summary ---
+Hi everyone,I am currently preparing for software developer roles and would really appreciate some guidance from experienced developers and people who have recently secured jobs.Here is my current situation:
+I have a good understanding of theoretical
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 2u7P0Db6
+Title: Remove Duplicates vs Remove Element: same write pointer, different comparison
+Slug: remove-duplicates-vs-remove-element-same-wg3y
+Article Type: DISCUSSION
+Posted: 2026-12-15 09:32:20 IST
+Updated: 2026-12-15 09:32:20 IST
+URL: https://leetcode.com/discuss/post/8647918/remove-duplicates-vs-remove-element-same-wg3y/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+I solved 26. Remove Duplicates from Sorted Array and 27. Remove Element back to back, and they look almost identical once you see the invariant:nums[0:slow] is always the final kept prefix, slow is the next write position, and when the scan ends slow
+
+--- Tags ---
+  - Two Pointers (two-pointers) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Wz1YK43B
+Title: I'm currently in my 5th semester. Should I focus more on improving my CGPA (6.7) or developing my technical skills
+Slug: im-currently-in-my-5th-semester-should-i-7m8x
+Article Type: DISCUSSION
+Posted: 2026-12-15 09:30:32 IST
+Updated: 2026-12-15 09:30:32 IST
+URL: https://leetcode.com/discuss/post/8647911/im-currently-in-my-5th-semester-should-i-7m8x/
+Author: Sourabh_gour007
+
+--- Summary ---
+I currently have a CGPA of 6.7, and I’m a little confused about what I should prioritize at this stage. Should I focus more on improving my CGPA or spend more time developing my technical skills, such as DSA and Full Stack Development? I sometimes fe
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: udy3w1MU
+Title: MongoDB SE3 (Query team, Dublin) – technical screen format?
+Slug: mongodb-se3-query-team-dublin-technical-4f70f
+Article Type: DISCUSSION
+Posted: 2026-12-15 01:37:22 IST
+Updated: 2026-12-15 01:37:22 IST
+URL: https://leetcode.com/discuss/post/8647464/mongodb-se3-query-team-dublin-technical-4f70f/
+Author: ZEng_dev
+
+--- Summary ---
+Title: MongoDB SE3 (Query team, Dublin) – technical screen format?Hi all, I have a technical screen for MongoDB Software Engineer 3 on the Query team (Dublin) in January. If anyone has interviewed for the Query or server teams recently, what was the
+
+--- Tags ---
+  - MongoDB (mongodb) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Ie204YfX
+Title: Day 4 of My DSA Journey | Count Fertile Pyramids, Stock with Fee, Stock with Cooldown
+Slug: day-4-of-my-dsa-journey-count-fertile-py-m8v9
+Article Type: DISCUSSION
+Posted: 2026-12-15 01:21:15 IST
+Updated: 2026-12-15 01:21:15 IST
+URL: https://leetcode.com/discuss/post/8647458/day-4-of-my-dsa-journey-count-fertile-py-m8v9/
+Author: pratappatra078
+
+--- Summary ---
+Today, I solved 3 problems on LeetCode:
+Count Fertile Pyramids in a Land
+Best Time to Buy and Sell Stock with Transaction Fee
+Best Time to Buy and Sell Stock with Cooldown
+The first problem is a 2D grid DP where each cell depends on the three cells b
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Recursion (recursion) [TOPIC]
+  - Memoization (memoization) [TOPIC]
+  - Matrix (matrix) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vBk32qEJ
+Title: ACCENTURE OnCampus Hiring Experience for ASE, AASE and AAE role.
+Slug: accenture-oncampus-hiring-experience-for-zzw5
+Article Type: DISCUSSION
+Posted: 2026-12-15 00:52:21 IST
+Updated: 2026-12-15 00:52:51 IST
+URL: https://leetcode.com/discuss/post/8647446/accenture-oncampus-hiring-experience-for-zzw5/
+Author: sharmanmol29
+
+--- Summary ---
+Technical Round: The MCQs were easy to moderate and covered software engineering, DevOps basics, pseudocode, and MS Office tools. Each round was eliminatory.Coding Round: 1 medium array-based DSA problem, 1 easy SQL query, and 3 frontend JavaScript q
+
+--- Tags ---
+  - Accenture (accenture) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #39
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KSqb4gnL
+Title: is solving LEETCODE hard under 20 min the current market expectation in interview ??
+Slug: is-solving-leetcode-hard-under-20-min-th-5bvc
+Article Type: DISCUSSION
+Posted: 2026-12-15 00:21:46 IST
+Updated: 2026-12-15 00:21:46 IST
+URL: https://leetcode.com/discuss/post/8647427/is-solving-leetcode-hard-under-20-min-th-5bvc/
+Author: khushlord
+
+--- Summary ---
+started looking out for job recently. i have been asked to code a leetcode premium hard question in 20min. just question given and asked to code.no approach discussion, interviewer wanted output in 20min, he went offline came back after 20min and i c
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #40
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: VunP8JEO
+Title: OneHouse Interview Experience 2026
+Slug: onehouse-interview-experience-2026-by-an-w4lq
+Article Type: DISCUSSION
+Posted: 2026-12-14 23:56:37 IST
+Updated: 2026-12-14 23:57:45 IST
+URL: https://leetcode.com/discuss/post/8647391/onehouse-interview-experience-2026-by-an-w4lq/
+Author: 
+
+--- Summary ---
+Round 1:-Screening round on Hackerearth (1hr)
+You are given a 2D grid matrix of size n cross m where each cell contains a color represented by an integer. Your task is to count the number of distinct paths from the top left corner to the bottom right
+
+--- Tags ---
+  - Interview (interview) []
+  - Onehouse (onehouse-4) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #41
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: sy5HUSPn
+Title: Day 130 of My DSA Journey | Count Fertile Pyramids in a Land
+Slug: day-130-of-my-dsa-journey-count-fertile-6bi8p
+Article Type: DISCUSSION
+Posted: 2026-12-14 23:28:53 IST
+Updated: 2026-12-14 23:28:53 IST
+URL: https://leetcode.com/discuss/post/8647355/day-130-of-my-dsa-journey-count-fertile-6bi8p/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on counting all possible fertile pyramids and inverse fertile pyramids in a binary grid. A fertile pyramid consists of cells containing 1, where each lower row expands outward by one cell on both sides. An inverse pyramid follows
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Matrix (matrix) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #42
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Mo7gpyHs
+Title: 14 ARRAYS Pattern
+Slug: 14-arrays-pattern-by-rahul_gunkar-de80
+Article Type: DISCUSSION
+Posted: 2026-12-14 23:08:22 IST
+Updated: 2026-12-14 23:08:22 IST
+URL: https://leetcode.com/discuss/post/8647327/14-arrays-pattern-by-rahul_gunkar-de80/
+Author: Rahul_Gunkar
+
+--- Summary ---
+Mastering LeetCode Arrays: The Complete 14-Pattern GuideArrays are the single most tested data structure in technical interviews. Yet most candidates approach them the worst possible way: solving 150 random problems, memorizing isolated tricks, and s
+
+--- Tags ---
+  - Array Questions (array-questions) []
+
+--- Reactions ---
+  UPVOTE: 13
+
