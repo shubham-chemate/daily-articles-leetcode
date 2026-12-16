@@ -1,0 +1,305 @@
+LeetCode Discuss - Latest 13 Articles
+Fetched on: 2026-12-16 19:11:32 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BDfldLKY
+Title: Application Engineer google : No team match calls since 7months
+Slug: application-engineer-google-no-team-matc-54eo
+Article Type: DISCUSSION
+Posted: 2026-12-16 18:28:55 IST
+Updated: 2026-12-16 18:28:55 IST
+URL: https://leetcode.com/discuss/post/8650076/application-engineer-google-no-team-matc-54eo/
+Author: 
+
+--- Summary ---
+Received 0 team matching calls. It's around 7months, looks like my even after clearing all rounds 0 matching. Is this over? Anyone else also stuck?
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: bv2LozwG
+Title: State Street Swe Compensation
+Slug: state-street-swe-compensation-by-anonymo-nu12
+Article Type: DISCUSSION
+Posted: 2026-12-16 18:08:09 IST
+Updated: 2026-12-16 18:08:09 IST
+URL: https://leetcode.com/discuss/post/8650058/state-street-swe-compensation-by-anonymo-nu12/
+Author: 
+
+--- Summary ---
+Company-STATE STREETRole-SWEoffer- 6months intern then full timeStipend during intern -110KEducation - Masters from Tier 1 collegeCompensation - 24lakh base salary + 3 lakh joining bonus and other perks
+
+--- Tags ---
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SlmyFqqy
+Title: Google SWE3 PhoneScreen Interview(₹85LPA CTC)
+Slug: google-swe3-phonescreen-interviewrs85lpa-96rs
+Article Type: DISCUSSION
+Posted: 2026-12-16 17:25:06 IST
+Updated: 2026-12-16 17:25:06 IST
+URL: https://leetcode.com/discuss/post/8650022/google-swe3-phonescreen-interviewrs85lpa-96rs/
+Author: 
+
+--- Summary ---
+Given a graph of “N” nodes and “M” un-directed edges. Find the length of shortest journey possible from the source node “S” to all other nodes (1,2,3,.....,N).You are given power[] signalling the power of each node “i”Journey has the following rules
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: sEh4ZypT
+Title: Java | O(n) | Left run + right run, then try every index as the replaced one
+Slug: java-on-left-run-right-run-then-try-ever-6yfw
+Article Type: DISCUSSION
+Posted: 2026-12-16 17:16:13 IST
+Updated: 2026-12-16 17:16:13 IST
+URL: https://leetcode.com/discuss/post/8650013/java-on-left-run-right-run-then-try-ever-6yfw/
+Author: mitarthluvs
+
+--- Summary ---
+Problem: 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element (today's Daily Challenge)IntuitionMy first thought was a sliding window with "one bad spot allowed", but the replaced value is free, so it's easier to think about it t
+
+--- Tags ---
+  - Array (array) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ME24Jr6X
+Title: System Design in One Shot
+Slug: system-design-in-one-shot-by-curioustole-7sqi
+Article Type: DISCUSSION
+Posted: 2026-12-16 15:52:13 IST
+Updated: 2026-12-16 15:52:13 IST
+URL: https://leetcode.com/discuss/post/8649928/system-design-in-one-shot-by-curioustole-7sqi/
+Author: curiousToLearn
+
+--- Summary ---
+Topics covered in this video:
+System Design Fundamentals
+High-Level Design (HLD) vs Low-Level Design (LLD)
+Monolithic vs Microservices Architecture
+Functional and Non-Functional Requirements and Capacity Estimation
+Latency, Throughput and Bottlenecks
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LFHAz5zM
+Title: My Zoho Interview Experience
+Slug: my-zoho-interview-experience-by-chinna97-84gv
+Article Type: DISCUSSION
+Posted: 2026-12-16 15:20:56 IST
+Updated: 2026-12-16 15:20:56 IST
+URL: https://leetcode.com/discuss/post/8649892/my-zoho-interview-experience-by-chinna97-84gv/
+Author: Chinna976
+
+--- Summary ---
+I recently had a Zoho interview, and getting back into timed coding after years was a bit challenging. I struggled with the Floyd cycle detection problem in linked lists. A colleague suggested AssistedVoice, so I gave it a try during my preparation.
+
+--- Tags ---
+  - Zoho (zoho) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: VVmGvf6l
+Title: Atlassian | P40 | P50 
+Slug: atlassian-p40-p50-by-anonymous_user-qirm
+Article Type: DISCUSSION
+Posted: 2026-12-16 14:05:25 IST
+Updated: 2026-12-16 14:05:25 IST
+URL: https://leetcode.com/discuss/post/8649772/atlassian-p40-p50-by-anonymous_user-qirm/
+Author: 
+
+--- Summary ---
+Cleared interviews for Atlassian, is the offer getting rolled out by hiring commitee ?#Atlassian
+
+--- Tags ---
+  - Atlassian (atlassian) [COMPANY]
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  THUMBS_DOWN: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: duoPF1Ti
+Title: how do you prep system design when all you've done is leetcode
+Slug: how-do-you-prep-system-design-when-all-y-hjsg
+Article Type: DISCUSSION
+Posted: 2026-12-16 13:59:37 IST
+Updated: 2026-12-16 13:59:37 IST
+URL: https://leetcode.com/discuss/post/8649764/how-do-you-prep-system-design-when-all-y-hjsg/
+Author: 
+
+--- Summary ---
+i've done a ton of leetcode and honestly system design feels like a different thing. no test cases, no right answer, so i never know if i'm getting better.i've been using systemcraft to prep, so take my view with a grain of salt. but even with that i
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hHgQshBE
+Title: What is the best way to CRACK DSA ?
+Slug: what-is-the-best-way-to-crack-dsa-by-aka-fzd6
+Article Type: DISCUSSION
+Posted: 2026-12-16 13:03:30 IST
+Updated: 2026-12-16 13:03:30 IST
+URL: https://leetcode.com/discuss/post/8649703/what-is-the-best-way-to-crack-dsa-by-aka-fzd6/
+Author: Akash-Dhanwate
+
+--- Summary ---
+i was always wondiring how the people are getting so good in the DSA. which readmap they follow so i started the watching the videso on the youtube and i watched 100 or more than that videos but not get what is the correct way to approach the problem
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FkWJPArx
+Title: From an Accident to Selection: My SAP Star Scholar Interview Experience ❤️
+Slug: from-an-accident-to-selection-my-sap-sta-srpn
+Article Type: DISCUSSION
+Posted: 2026-12-16 10:49:25 IST
+Updated: 2026-12-16 10:49:25 IST
+URL: https://leetcode.com/discuss/post/8649526/from-an-accident-to-selection-my-sap-sta-srpn/
+Author: Vansh27102005
+
+--- Summary ---
+SAP Scholar Program Interview ExperienceSo, the interview was on 19th August 2026, and I was called in at roughly around 12 PM. There were two interviewers on the panel. They first introduced themselves and shared their respective years of experience
+
+--- Tags ---
+  - SAP (sap) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: a0DBAFz8
+Title: Divide Two Integers: why INT_MIN / -1 is the only overflow case
+Slug: divide-two-integers-why-int_min-1-is-the-u1m4
+Article Type: DISCUSSION
+Posted: 2026-12-16 09:37:54 IST
+Updated: 2026-12-16 09:37:54 IST
+URL: https://leetcode.com/discuss/post/8649453/divide-two-integers-why-int_min-1-is-the-u1m4/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+While solving 29. Divide Two Integers, the part that finally made the edge case click for me was separating the sign from the magnitude.Division here truncates toward zero, so -7 / 2 should be -3, not -4. If I first take absolute values, build the qu
+
+--- Tags ---
+  - Math (math) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MHgU2M3V
+Title:  Amazon SDE-2 Interview Experience | 4 YOE | Backend | NIT
+Slug: amazon-sde-2-interview-experience-4-yoe-4kgfx
+Article Type: DISCUSSION
+Posted: 2026-12-16 08:59:38 IST
+Updated: 2026-12-16 08:59:38 IST
+URL: https://leetcode.com/discuss/post/8649424/amazon-sde-2-interview-experience-4-yoe-4kgfx/
+Author: 
+
+--- Summary ---
+Interview ExperienceI recently interviewed for the SDE-2 role at Amazon with approximately 4 years of experience.I applied directly through Amazon's careers portal. The overall interview process consisted of five rounds, covering problem-solving, Low
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 10
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nKjGBZEH
+Title: Amagi labs OA 
+Slug: amagi-labs-oa-by-harshitha_yelchuri-529y
+Article Type: DISCUSSION
+Posted: 2026-12-16 00:35:17 IST
+Updated: 2026-12-16 00:35:17 IST
+URL: https://leetcode.com/discuss/post/8649213/amagi-labs-oa-by-harshitha_yelchuri-529y/
+Author: Harshitha_Yelchuri
+
+--- Summary ---
+Amagi Labs – Online Assessment Experiencedate:15/12/2026 at vit college
+Company: Amagi Labs
+Round: Online Assessment
+1.aptitude
+2.technical mcq
+3.two coding questions
+I encountered the following two coding problems.Problem 1: Catch the Thief – Guard
+
+--- Tags ---
+  - Amagi (amagi) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
