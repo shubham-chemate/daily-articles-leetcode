@@ -1,0 +1,466 @@
+LeetCode Discuss - Latest 21 Articles
+Fetched on: 2026-12-17 14:16:17 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7PHt5IFE
+Title: Feeling Lost After Taking a Long Break from DSA. How Do I Start Again?
+Slug: feeling-lost-after-taking-a-long-break-f-ucbb
+Article Type: DISCUSSION
+Posted: 2026-12-17 13:23:03 IST
+Updated: 2026-12-17 13:23:48 IST
+URL: https://leetcode.com/discuss/post/8651139/feeling-lost-after-taking-a-long-break-f-ucbb/
+Author: Ninjavas-24
+
+--- Summary ---
+Hello everyone!It's been a long time since I last used LeetCode, and I recently thought of getting back to DSA and picking up where I left off.But when I opened LeetCode, I realised I was completely lost😭. I couldn't even remember where I had stopped
+
+--- Tags ---
+  - DSA (dsa) []
+  - Motivation (motivation-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gI4KENBn
+Title: Navi SDE-1 Interview Experience 2026 (On-Campus, Day 1) | OA + 3 Rounds | Offer
+Slug: navi-sde-1-interview-experience-2026-on-cfklv
+Article Type: DISCUSSION
+Posted: 2026-12-17 12:59:12 IST
+Updated: 2026-12-17 12:59:12 IST
+URL: https://leetcode.com/discuss/post/8651119/navi-sde-1-interview-experience-2026-on-cfklv/
+Author: 
+
+--- Summary ---
+Sharing my interview experience for the SDE-1 role at Navi during on-campus placements. The overall process had an Online Assessment followed by three in-person rounds—one DSA round, one intensive resume deep-dive, and a short casual fit conversation
+
+--- Tags ---
+  - Tree (tree) [TOPIC]
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Breadth-First Search (breadth-first-search) [TOPIC]
+  - Graph Theory (graph) [TOPIC]
+  - Topological Sort (topological-sort) [TOPIC]
+  - Navi (navi) [COMPANY]
+  - On campus (on-campus) []
+  - Compensation (compensation) []
+  - DSA (dsa) []
+  - Interview (interview) []
+  - SDE-1 (sde-1-3) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QaUzTIzI
+Title: Need help for Google Summer of Code
+Slug: need-help-for-google-summer-of-code-by-s-ffpn
+Article Type: DISCUSSION
+Posted: 2026-12-17 11:54:24 IST
+Updated: 2026-12-17 11:54:24 IST
+URL: https://leetcode.com/discuss/post/8651002/need-help-for-google-summer-of-code-by-s-ffpn/
+Author: Shivangpal
+
+--- Summary ---
+Any can help and join for the prepration of the GSoC 2027 , i have in hand experiance in FullStack(MERN) and AIML , GenAI through project i created , I am a fresher Student.
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YRrQ6hpB
+Title: Me fixing 4Sum: changed > to ==, still got Wrong Answer because I forgot target and right pointer
+Slug: me-fixing-4sum-changed-to-still-got-wron-9qfb
+Article Type: DISCUSSION
+Posted: 2026-12-17 09:45:53 IST
+Updated: 2026-12-17 09:45:53 IST
+URL: https://leetcode.com/discuss/post/8650709/me-fixing-4sum-changed-to-still-got-wron-9qfb/
+Author: skt-100
+
+--- Summary ---
+Spent 20 minutes staring at my 4Sum code like it personally betrayed me.Fixed the duplicate check (> -> ==), felt like a 10x engineer, hit Run... still wrong.
+Realized I was comparing total with 0 instead of target because muscle memory from 3Sum too
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Two Pointers (two-pointers) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iDzMhrTu
+Title: Simple Iterative k-Sum Pattern (No Recursion): Sorting + Nested Loops + Two Pointers
+Slug: simple-iterative-k-sum-pattern-no-recurs-rey8
+Article Type: DISCUSSION
+Posted: 2026-12-17 09:43:47 IST
+Updated: 2026-12-17 09:43:47 IST
+URL: https://leetcode.com/discuss/post/8650705/simple-iterative-k-sum-pattern-no-recurs-rey8/
+Author: skt-100
+
+--- Summary ---
+IntuitionMost k-Sum solutions jump straight into recursion, which can feel unnecessary when you just want a clean, predictable pattern for 3Sum, 4Sum, and similar problems.The core idea is simple: fix k - 2 elements using nested loops, and solve the
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Two Pointers (two-pointers) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7nZKsiet
+Title: Longest Valid Parentheses: why the stack starts with -1
+Slug: longest-valid-parentheses-why-the-stack-o7kk5
+Article Type: DISCUSSION
+Posted: 2026-12-17 09:30:41 IST
+Updated: 2026-12-17 09:30:41 IST
+URL: https://leetcode.com/discuss/post/8650698/longest-valid-parentheses-why-the-stack-o7kk5/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+When I first wrote the stack solution for Longest Valid Parentheses, the initial -1 looked like a trick to avoid an empty-stack check. It is actually the key idea: the bottom of the stack is not a bracket at all, it is the index just before the curre
+
+--- Tags ---
+  - Stack (stack) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Gm5B5WEP
+Title: Discrete Signal Theory for Array Problems: Kronecker Delta, Dipoles & Run-Length Envelopes
+Slug: discrete-signal-theory-for-array-problem-7orz
+Article Type: DISCUSSION
+Posted: 2026-12-17 05:51:51 IST
+Updated: 2026-12-17 05:51:51 IST
+URL: https://leetcode.com/discuss/post/8650589/discrete-signal-theory-for-array-problem-7orz/
+Author: mpractice
+
+--- Summary ---
+OverviewMany array problems that allow modifying or removing a single element to restore a structural property (constant values, linear ramps, monotonic segments) can be modeled directly with discrete-time signal processing (DSP) instead of branching
+
+--- Tags ---
+  - DSA (dsa) []
+  - DSA Patterns (dsa-patterns) []
+  - Signal Theory (signal-theory) []
+
+--- Reactions ---
+  THUMBS_DOWN: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0n2a43Kj
+Title: Day 6 of My DSA Journey | longest non-decreasing subarray , construct parity array & stone game 
+Slug: day-6-of-my-dsa-journey-longest-non-decr-y7ev
+Article Type: DISCUSSION
+Posted: 2026-12-17 03:12:06 IST
+Updated: 2026-12-17 03:12:06 IST
+URL: https://leetcode.com/discuss/post/8650555/day-6-of-my-dsa-journey-longest-non-decr-y7ev/
+Author: pratappatra078
+
+--- Summary ---
+Day 6 of My DSA Journey | Longest Non-Decreasing Subarray After Replacing One Element, Construct Uniform Parity Array I & Stone Game
+Tags: Array, Dynamic Programming, Recursion, Memoization, Prefix Sum, Math, Game TheoryProblem OverviewToday, I solve
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Suffix Array (suffix-array) [TOPIC]
+  - Prefix Sum (prefix-sum) [TOPIC]
+  - Prefix (prefix-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kgyvsN1b
+Title: Career Advice: Should I Stay at My Current Company or Join Infosys DSE?
+Slug: career-advice-should-i-stay-at-my-curren-50qw
+Article Type: DISCUSSION
+Posted: 2026-12-16 23:23:05 IST
+Updated: 2026-12-16 23:23:05 IST
+URL: https://leetcode.com/discuss/post/8650419/career-advice-should-i-stay-at-my-curren-50qw/
+Author: 
+
+--- Summary ---
+Hi everyone,I'm a 2026 B.Tech CSE graduate with around 7 months of full-time experience as a Software Engineer.Current Company:
+CTC: ₹7 LPA (fixed).
+Small healthcare SaaS startup.
+Primarily working with Python and SQL on healthcare data ingestion.
+Li
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MALbY1Qr
+Title: 🚨 The Cloud Went Down. Millions Felt It. But What Actually Failed? ☁️
+Slug: the-cloud-went-down-millions-felt-it-but-v8qm
+Article Type: DISCUSSION
+Posted: 2026-12-16 23:00:14 IST
+Updated: 2026-12-16 23:00:14 IST
+URL: https://leetcode.com/discuss/post/8650392/the-cloud-went-down-millions-felt-it-but-v8qm/
+Author: blacksoul13
+
+--- Summary ---
+Imagine writing an algorithm with O(log n) time complexity, deploying it on a powerful cloud server, and still getting...503 Service Unavailable 💀No bug in your algorithm. No infinite loop. No memory leak.Just infrastructure that stopped responding.R
+
+--- Tags ---
+  - System Design (system-design) []
+  - Backend (backend) []
+  - Software Engineering Intern (software-engineering-intern) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: xvJtkkYr
+Title: Facing problem with 4. Median of Two Sorted Arrays
+Slug: facing-problem-with-4-median-of-two-sort-688x
+Article Type: DISCUSSION
+Posted: 2026-12-16 22:46:07 IST
+Updated: 2026-12-16 22:46:07 IST
+URL: https://leetcode.com/discuss/post/8650377/facing-problem-with-4-median-of-two-sort-688x/
+Author: meghaofficial001
+
+--- Summary ---
+I have solved this question on May 26, 2025 using this approach.And it was submitted as wellAnd now the same solution is showingI want to ask leetcode team, have you updated the submission pattern?
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KQr6jocK
+Title: Looking for a Study Partner for DSA (Java) & System Design (Experienced only, Staff prep)
+Slug: looking-for-a-study-partner-for-dsa-java-4cdc
+Article Type: DISCUSSION
+Posted: 2026-12-16 22:17:16 IST
+Updated: 2026-12-16 22:17:16 IST
+URL: https://leetcode.com/discuss/post/8650343/looking-for-a-study-partner-for-dsa-java-4cdc/
+Author: NaveenHugar
+
+--- Summary ---
+Hey everyone! I'm looking for a partner to prepare for Staff Engineer interviews. I have 10 years of experience as a Java backend developer (Spring Boot, microservices, Kafka). I'm looking for someone who is preparing for a job switch and can commit 
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Iocl5ztz
+Title: Salesforce (SMTS) – Senior Software Engineer | Interview Experience
+Slug: salesforce-smts-senior-software-engineer-su62
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:56:44 IST
+Updated: 2026-12-16 21:56:44 IST
+URL: https://leetcode.com/discuss/post/8650310/salesforce-smts-senior-software-engineer-su62/
+Author: 
+
+--- Summary ---
+The process consisted of four rounds followed by an onsite discussion.Round 1 – Managerial / Technical Screening
+
+A detailed discussion around my current work, projects, and technical contributions.
+
+
+HLD concepts, particularly microservices architec
+
+--- Tags ---
+  - Salesforce (salesforce) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: bMPZwaSI
+Title: Oracle OCI – SMTS (Observability, OCI Compute) | Interview Experience
+Slug: oracle-oci-smts-observability-oci-comput-ze2y
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:48:11 IST
+Updated: 2026-12-16 21:48:11 IST
+URL: https://leetcode.com/discuss/post/8650291/oracle-oci-smts-observability-oci-comput-ze2y/
+Author: kush1912
+
+--- Summary ---
+Sharing my interview experience for an SMTS role in Oracle Cloud Infrastructure (OCI), specifically within the Observability team under OCI Compute. Hope this helps others preparing for similar opportunities.The process consisted of an initial screen
+
+--- Tags ---
+  - Oracle (oracle) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pDj0weHM
+Title: could someone tell me how to start dsa in 2027?
+Slug: could-someone-tell-me-how-to-start-dsa-i-lxa0
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:45:05 IST
+Updated: 2026-12-16 21:45:05 IST
+URL: https://leetcode.com/discuss/post/8650285/could-someone-tell-me-how-to-start-dsa-i-lxa0/
+Author: Geethika_Sai_
+
+--- Summary ---
+Since AI is writing code just tell me why exactly I should learn DSA?
+And help me how to start pleaseee
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cKvJanYg
+Title: AI Panel Interview for preparation
+Slug: ai-panel-interview-for-preparation-by-g3-u468
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:32:31 IST
+Updated: 2026-12-16 21:32:31 IST
+URL: https://leetcode.com/discuss/post/8650273/ai-panel-interview-for-preparation-by-g3-u468/
+Author: G3dCRdwpVi
+
+--- Summary ---
+Hey
+did you guys tried once AI panel interviews for preparation. I tried meetandgreet and I will a bit more prepared for the next interview. wanted to hear your opinion on that kind of preparation
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QpsWSWEr
+Title: AI Panel Interview for preparation
+Slug: ai-panel-interview-for-preparation-by-g3-rmu2
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:32:17 IST
+Updated: 2026-12-16 21:32:17 IST
+URL: https://leetcode.com/discuss/post/8650272/ai-panel-interview-for-preparation-by-g3-rmu2/
+Author: G3dCRdwpVi
+
+--- Summary ---
+Hey
+did you guys tried once AI panel interviews for preparation. I tried meetandgreet and I will a bit more prepared for the next interview. wanted to hear your opinion on that kind of preparation
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0ncImbUa
+Title: Is competitive programming on LeetCode becoming a race between humans and AI tools?
+Slug: is-competitive-programming-on-leetcode-b-quya
+Article Type: DISCUSSION
+Posted: 2026-12-16 21:18:47 IST
+Updated: 2026-12-16 21:18:47 IST
+URL: https://leetcode.com/discuss/post/8650257/is-competitive-programming-on-leetcode-b-quya/
+Author: robin_poonia
+
+--- Summary ---
+I want to raise a serious concern about the latest LeetCode Weekly Contest 532.During the contest, I noticed some extremely unusual submission patterns:
+Some participants appeared to finish all four problems in under 2–5 minutes.
+Some accounts appear
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CHmE4l5J
+Title: TIL Python's sort() notices when your data is already almost sorted
+Slug: til-pythons-sort-notices-when-your-data-sxyk3
+Article Type: DISCUSSION
+Posted: 2026-12-16 19:57:59 IST
+Updated: 2026-12-16 19:57:59 IST
+URL: https://leetcode.com/discuss/post/8650170/til-pythons-sort-notices-when-your-data-sxyk3/
+Author: sakibemon
+
+--- Summary ---
+For the longest time I treated sort() as a fixed O(n log n) tax. Need things in order? Pay the tax, move on.Then I actually timed it on almost-sorted data and got confused, because it was way too fast:On my machine the almost-sorted one finished roug
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8V5OVGoh
+Title: Here's Some of list methods
+Slug: heres-some-of-list-methods-by-sandy_09-h-3cdf
+Article Type: DISCUSSION
+Posted: 2026-12-16 19:43:12 IST
+Updated: 2026-12-16 19:43:12 IST
+URL: https://leetcode.com/discuss/post/8650154/heres-some-of-list-methods-by-sandy_09-h-3cdf/
+Author: sandy_09-h
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BDfldLKY
+Title: Application Engineer google : No team match calls since 7months
+Slug: application-engineer-google-no-team-matc-54eo
+Article Type: DISCUSSION
+Posted: 2026-12-16 18:28:55 IST
+Updated: 2026-12-16 18:28:55 IST
+URL: https://leetcode.com/discuss/post/8650076/application-engineer-google-no-team-matc-54eo/
+Author: 
+
+--- Summary ---
+Received 0 team matching calls. It's around 7months, looks like my even after clearing all rounds 0 matching. Is this over? Anyone else also stuck?
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
