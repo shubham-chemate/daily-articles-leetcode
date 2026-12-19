@@ -1,0 +1,926 @@
+LeetCode Discuss - Latest 41 Articles
+Fetched on: 2026-12-19 13:55:13 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1E1p8pOz
+Title: HashedIn by Deloitte On-Campus Placement | Interview Rounds, Preparation & CTC
+Slug: hashedin-by-deloitte-on-campus-placement-0ezd
+Article Type: DISCUSSION
+Posted: 2026-12-19 13:44:59 IST
+Updated: 2026-12-19 13:44:59 IST
+URL: https://leetcode.com/discuss/post/8653334/hashedin-by-deloitte-on-campus-placement-0ezd/
+Author: 
+
+--- Summary ---
+HashedIn by Deloitte Interview Experience | On-CampusThe interview process at HashedIn by Deloitte consisted of four rounds, including an online assessment, two technical interviews, and a fitment round.Round 1: Online AssessmentDuration: 1.5 hoursTh
+
+--- Tags ---
+  - Deloitte (deloitte) [COMPANY]
+  - HashedIn (hashedin) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BVzAmGf4
+Title: Infosys Specialist Programmer Interview Experience – From Online Assessment to Selection (2026)
+Slug: infosys-specialist-programmer-interview-dj5yl
+Article Type: DISCUSSION
+Posted: 2026-12-19 13:19:49 IST
+Updated: 2026-12-19 13:20:43 IST
+URL: https://leetcode.com/discuss/post/8653310/infosys-specialist-programmer-interview-dj5yl/
+Author: Sowmya_Kurapati26
+
+--- Summary ---
+Hello everyone!I'm a 2027 graduate, and this was an on-campus recruitment opportunity. Sharing my complete interview experience in the hope that it helps future aspirants.Round 1: Online Assessment (August 26, 2026)Duration: 3 hours
+Total Questions:
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Technical Interview (technical-interview) [COMPANY]
+  - interview experience (interview-experience) []
+  - Interview (interview) []
+  - Behavioral Interview (behavioral-interview) []
+  - Infosys on-site round (infosys-on-site-round) []
+  - interview-experience (interview-experience-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: r6ZTIytR
+Title: LeetCode 1961(POTD) - Check If String Is a Prefix of Array | 2 Approaches in Java
+Slug: leetcode-1961potd-check-if-string-is-a-p-j8ey
+Article Type: DISCUSSION
+Posted: 2026-12-19 11:16:08 IST
+Updated: 2026-12-19 11:16:08 IST
+URL: https://leetcode.com/discuss/post/8653186/leetcode-1961potd-check-if-string-is-a-p-j8ey/
+Author: 
+
+--- Summary ---
+We'll understand the intuition, walk through an example, implement approache in Java, and compare their time and space complexities.Approach 1: Using StringBuilder
+Approach 2: Direct Character ComparisonIf you're learning Data Structures and Algorith
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+  - DSA Java (dsa-java) []
+  - daily dsa session (daily-dsa-session) []
+  - DSA Resources (dsa-resources) []
+  - DSA Patterns (dsa-patterns) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: w2c9ZRVO
+Title: HOW TO GET IN IT INDUSTRY
+Slug: how-to-get-in-it-industry-by-7x9nugy4rv-5ww2
+Article Type: DISCUSSION
+Posted: 2026-12-19 11:08:35 IST
+Updated: 2026-12-19 11:08:35 IST
+URL: https://leetcode.com/discuss/post/8653174/how-to-get-in-it-industry-by-7x9nugy4rv-5ww2/
+Author: 7X9nuGy4rv
+
+--- Summary ---
+I'm a recent graduate in BTech in the stream of AIML. I have learnt DSA,python,SQL,powerbi and so on but i don't know how to get job in IT industry,applying every job in NAUKRI,LINKEDIN,INDEED but there is no response from companies
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3h54eA1K
+Title: Combination Sum: passing i instead of i+1 is what allows reuse without duplicates
+Slug: combination-sum-passing-i-instead-of-i1-qs0pg
+Article Type: DISCUSSION
+Posted: 2026-12-19 09:34:10 IST
+Updated: 2026-12-19 09:34:10 IST
+URL: https://leetcode.com/discuss/post/8653071/combination-sum-passing-i-instead-of-i1-qs0pg/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+One small detail in Combination Sum (39) finally made the backtracking pattern click for me: the recursive call passes i, not i + 1.The start index is doing two jobs at once. First, it stops us from going backwards in the candidates array, so the sam
+
+--- Tags ---
+  - Backtracking (backtracking) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kPMjBcIN
+Title: Teradata Interview Experience – Senior AI Platform Engineer
+Slug: teradata-interview-experience-senior-ai-p3sh3
+Article Type: DISCUSSION
+Posted: 2026-12-19 08:59:32 IST
+Updated: 2026-12-19 08:59:55 IST
+URL: https://leetcode.com/discuss/post/8653050/teradata-interview-experience-senior-ai-p3sh3/
+Author: 
+
+--- Summary ---
+I recently interviewed at Teradata for the Senior AI Platform Engineer role. While I'm still awaiting the final feedback, I wanted to share my interview experience to help others preparing for similar roles.Round 1 – Data Structures and Algorithms (6
+
+--- Tags ---
+  - Teradata (teradata) [COMPANY]
+  - System Design (system-design) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tDXj6gfN
+Title: Guidence to get into Cyber Security
+Slug: guidence-to-get-into-cyber-security-by-m-lrjp
+Article Type: DISCUSSION
+Posted: 2026-12-19 07:20:30 IST
+Updated: 2026-12-19 07:20:30 IST
+URL: https://leetcode.com/discuss/post/8652996/guidence-to-get-into-cyber-security-by-m-lrjp/
+Author: Mr_garg
+
+--- Summary ---
+I'm a student looking for guidance on how to get into cybersecurity with a solid practical understanding. In college, we mostly study computer networks theory and never get a chance to do hands-on work. If anyone knows good resources or platforms whe
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CfraChWk
+Title: Has Anyone Built a Profitable Product Using AI ⁉️
+Slug: has-anyone-built-a-profitable-product-us-rcfu
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:51:33 IST
+Updated: 2026-12-19 01:51:33 IST
+URL: https://leetcode.com/discuss/post/8652900/has-anyone-built-a-profitable-product-us-rcfu/
+Author: ShiYoBo
+
+--- Summary ---
+With tools like ChatGPT, Gemini, Claude, and Cursor, building and launching software independently has become much more accessible.But I'm curious how many developers have actually turned an AI-assisted project into something people are willing to pa
+
+--- Tags ---
+  - Career (career) []
+  - AI (ai-3) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: saRLMjc8
+Title: Should We Focus More on Software Engineering Than Writing Code ⁉️
+Slug: should-we-focus-more-on-software-enginee-fg2v
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:42:02 IST
+Updated: 2026-12-19 01:42:02 IST
+URL: https://leetcode.com/discuss/post/8652893/should-we-focus-more-on-software-enginee-fg2v/
+Author: ShiYoBo
+
+--- Summary ---
+AI can now generate functions, APIs, tests, and even entire applications in minutes. But writing code is only one part of building reliable software.Handling edge cases, designing scalable architectures, managing concurrency, securing systems, debugg
+
+--- Tags ---
+  - Career (career) []
+  - AI (ai-3) []
+
+--- Reactions ---
+  UPVOTE: 2
+  THUMBS_DOWN: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uKHyl91W
+Title: Will Companies Eventually Allow AI During Coding Interviews ⁉️
+Slug: will-companies-eventually-allow-ai-durin-dk24
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:40:53 IST
+Updated: 2026-12-19 01:40:53 IST
+URL: https://leetcode.com/discuss/post/8652892/will-companies-eventually-allow-ai-durin-dk24/
+Author: ShiYoBo
+
+--- Summary ---
+Developers increasingly use AI assistants for debugging, writing tests, understanding unfamiliar code, and implementing features.Yet many technical interviews still require candidates to solve algorithmic problems without external assistance.I'm curi
+
+--- Tags ---
+  - Career (career) []
+  - AI (ai-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TfLrJFnN
+Title: Is LeetCode Premium Actually Worth Paying For in 2027 ⁉️
+Slug: is-leetcode-premium-actually-worth-payin-o5mv
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:40:27 IST
+Updated: 2026-12-19 01:40:27 IST
+URL: https://leetcode.com/discuss/post/8652891/is-leetcode-premium-actually-worth-payin-o5mv/
+Author: ShiYoBo
+
+--- Summary ---
+LeetCode Premium offers access to additional problems and interview preparation features, including company-tagged questions.But with free DSA sheets, Codeforces, GitHub repositories, and other preparation resources available, I'm curious whether Pre
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: AYttZ5eA
+Title: Can AI Solve LeetCode Hard Problems Better Than Experienced Programmers ⁉️
+Slug: can-ai-solve-leetcode-hard-problems-bett-l6ay
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:39:58 IST
+Updated: 2026-12-19 01:39:58 IST
+URL: https://leetcode.com/discuss/post/8652890/can-ai-solve-leetcode-hard-problems-bett-l6ay/
+Author: ShiYoBo
+
+--- Summary ---
+AI coding models have improved significantly, and many can now generate solutions to complex algorithmic problems within seconds.But there's an important distinction between solving a problem that might already exist in training data and solving a ge
+
+--- Tags ---
+  - Career (career) []
+  - AI (ai-3) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Hj1dg9NR
+Title: Which DSA Concepts Do Software Engineers Actually Use at Work ⁉️
+Slug: which-dsa-concepts-do-software-engineers-6i8a
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:39:36 IST
+Updated: 2026-12-19 01:39:36 IST
+URL: https://leetcode.com/discuss/post/8652889/which-dsa-concepts-do-software-engineers-6i8a/
+Author: ShiYoBo
+
+--- Summary ---
+We spend months learning graphs, dynamic programming, trees, heaps, and advanced algorithms to prepare for technical interviews.But I'm curious how frequently these concepts appear in actual software engineering work, especially in backend developmen
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NnkhNwyq
+Title: Warner Music Group (WMG) | Software Engineer – .NET Core Backend | Bengaluru 
+Slug: warner-music-group-wmg-software-engineer-1lyu
+Article Type: DISCUSSION
+Posted: 2026-12-19 01:09:03 IST
+Updated: 2026-12-19 01:09:03 IST
+URL: https://leetcode.com/discuss/post/8652876/warner-music-group-wmg-software-engineer-1lyu/
+Author: jyotinayan99
+
+--- Summary ---
+Sharing my recent interview experience with Warner Music Group (WMG), hoping it helps others preparing for similar roles.BackgroundExperience: 5+ years
+Primary focus: Backend development
+Technologies: C#/.NET, Java/Spring Boot
+Domain experience: ETL
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+  - warnermusicgroup (warnermusicgroup) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uLuz8VyA
+Title: LeetCode just got a little cooler !! ❄️❄️❄️
+Slug: leetcode-just-got-a-little-cooler-by-moi-n68z
+Article Type: DISCUSSION
+Posted: 2026-12-19 00:41:20 IST
+Updated: 2026-12-19 00:41:55 IST
+URL: https://leetcode.com/discuss/post/8652859/leetcode-just-got-a-little-cooler-by-moi-n68z/
+Author: Moinak100
+
+--- Summary ---
+Okay LeetCode, this snowfall feature is actually a vibe! 😭☃️Absolutely loving this little festive surprise. Didn't expect to experience a whole winter wonderland while solving coding problems. Who knew debugging could come with such immaculate vibes?
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gDeXRc0j
+Title: Nielsen Media Software Developer Intern Interview Experience !!
+Slug: nielsen-media-software-developer-intern-m95v8
+Article Type: DISCUSSION
+Posted: 2026-12-19 00:22:32 IST
+Updated: 2026-12-19 00:25:04 IST
+URL: https://leetcode.com/discuss/post/8652848/nielsen-media-software-developer-intern-m95v8/
+Author: yuv2sin
+
+--- Summary ---
+Nielsen Media Came to Our college for On Campus Drive For Software Developer Intern Role for 3rd Year Students.40k Intern 18 Months
+20LPA CTCOA Was Scheduled on 26th Nov consisted of 3 DSA and 10 core mcqs
+Q1 Check if number is between 20 and 80 and
+
+--- Tags ---
+  - Nielsen (nielsen) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: bWkTM70x
+Title: why is it so hard to clear interview after spending years  working for  legacy product.....
+Slug: why-is-it-so-hard-to-clear-interview-aft-ye0v
+Article Type: DISCUSSION
+Posted: 2026-12-19 00:10:28 IST
+Updated: 2026-12-19 00:10:28 IST
+URL: https://leetcode.com/discuss/post/8652843/why-is-it-so-hard-to-clear-interview-aft-ye0v/
+Author: 
+
+--- Summary ---
+Has anyone also felt this... most of the time what they ask in interview and actual work is very different. After spending years learning legacy frameworks, coding style and when you are really frustrated with work and what to change, looking at job
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: J7QRHGvL
+Title: Interview Guidance | Kotak Mahindra Bank
+Slug: interview-guidance-kotak-mahindra-bank-b-ch16
+Article Type: DISCUSSION
+Posted: 2026-12-18 23:59:12 IST
+Updated: 2026-12-18 23:59:12 IST
+URL: https://leetcode.com/discuss/post/8652835/interview-guidance-kotak-mahindra-bank-b-ch16/
+Author: 
+
+--- Summary ---
+Hi everyone,I applied for an SDE-2 role at Kotak Mahindra Bank through their portal. After completing an initial online assessment, HR scheduled my next interview: L2 Discussion - SDE 2 - Coding (which she mentioned will be a DSA round).I've read tha
+
+--- Tags ---
+  - Interview (interview) []
+  - Kotak Mahindra Bank (kotak-mahindra-bank) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vtCRnyVh
+Title: Wise | Senior Software Engineer |  Interview Experience [Hyderabad]
+Slug: wise-senior-software-engineer-interview-z2xw9
+Article Type: DISCUSSION
+Posted: 2026-12-18 23:54:51 IST
+Updated: 2026-12-18 23:54:51 IST
+URL: https://leetcode.com/discuss/post/8652830/wise-senior-software-engineer-interview-z2xw9/
+Author: 
+
+--- Summary ---
+Education: B.E (2020 Graduate) - Tier 1
+Years of Experience: 6.4 years
+Prior Experience: SDE 3 - Backend at Product-Based Company
+Company: WiseInterview Highlights:
+Total 6 Rounds:-Round 1 :
+Online Coding Assessment on Hackerrank(45 min) -
+Exact prob
+
+--- Tags ---
+  - Wise (wise) [COMPANY]
+  - Interview (interview) []
+  - senior software engineer (senior-software-engineer-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: bQRUpjZe
+Title: Rating dropped from 1687 → 1662 
+Slug: rating-dropped-from-1687-1662-by-loki742-j7cl
+Article Type: DISCUSSION
+Posted: 2026-12-18 23:50:12 IST
+Updated: 2026-12-18 23:50:12 IST
+URL: https://leetcode.com/discuss/post/8652825/rating-dropped-from-1687-1662-by-loki742-j7cl/
+Author: Loki742
+
+--- Summary ---
+Not every day brings progress. Some days teach you lessons instead.
+One bad contest doesn't define my problem-solving journey. I'll keep learning, improving my logic, and solving problems consistently.
+Fall, learn, debug, repeat.
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qs4Vl7Ps
+Title: Tesco Interview || System Design Round || SDE 3 Backend
+Slug: tesco-interview-system-design-round-sde-md1md
+Article Type: DISCUSSION
+Posted: 2026-12-18 23:15:22 IST
+Updated: 2026-12-18 23:15:48 IST
+URL: https://leetcode.com/discuss/post/8652787/tesco-interview-system-design-round-sde-md1md/
+Author: gargsuraj12
+
+--- Summary ---
+Coupon Management System: System Design Interview
+Similar to https://leetcode.com/discuss/post/6017121/coupon-management-system-system-design-i-ld1y/
+
+--- Tags ---
+  - Tesco (tesco) [COMPANY]
+  - System Design (system-design) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: R1usOSpm
+Title: Amazon SDE OA (2026 format): what to expect in Work Simulation and the AI-assisted code repository 
+Slug: amazon-sde-oa-2026-format-what-to-expect-53tp
+Article Type: DISCUSSION
+Posted: 2026-12-18 23:08:37 IST
+Updated: 2026-12-18 23:08:37 IST
+URL: https://leetcode.com/discuss/post/8652780/amazon-sde-oa-2026-format-what-to-expect-53tp/
+Author: 
+
+--- Summary ---
+Hi everyone,I received the Amazon SDE online assessment (India, new grad). The new format has:
+Coding challenge (100 min): one traditional DSA question + one code repository question with an AI coding assistant
+Work Simulation (~45 min)
+Work Style Su
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IJA8xvra
+Title: System Design | CAP Theorem |  Consistency, Availability, and Partition Tolerance
+Slug: system-design-cap-theorem-consistency-av-mpkm
+Article Type: DISCUSSION
+Posted: 2026-12-18 21:59:19 IST
+Updated: 2026-12-18 21:59:19 IST
+URL: https://leetcode.com/discuss/post/8652713/system-design-cap-theorem-consistency-av-mpkm/
+Author: Aryan_sharmaa
+
+--- Summary ---
+When designing distributed systems, one of the biggest challenges is ensuring that data remains reliable and accessible across multiple servers, potentially spread across different geographical regions.Consider a ticket-booking platform operating acr
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DUA2KHgP
+Title: Airtel SDE-1 Interview ??
+Slug: airtel-sde-1-interview-by-anonymous_user-qpka
+Article Type: DISCUSSION
+Posted: 2026-12-18 19:33:39 IST
+Updated: 2026-12-18 19:33:39 IST
+URL: https://leetcode.com/discuss/post/8652577/airtel-sde-1-interview-by-anonymous_user-qpka/
+Author: 
+
+--- Summary ---
+I am in the process of interview with Airtel. What would be the ideal compensation they can offer(1.5 Years experience) and currently at 7LPA. They said max 40% hike is possible.
+College- Tier 1.5 NIT
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EOo9dVFx
+Title: Next Gen To-Do List ? 
+Slug: next-gen-to-do-list-by-atif_ney-fcjc
+Article Type: DISCUSSION
+Posted: 2026-12-18 19:10:10 IST
+Updated: 2026-12-18 19:10:10 IST
+URL: https://leetcode.com/discuss/post/8652557/next-gen-to-do-list-by-atif_ney-fcjc/
+Author: atif_ney
+
+--- Summary ---
+A basic CRUD to-do list is basically a solved ArrayList problem—so if we’re designing a 2026 to-do list from scratch, what algorithms would actually earn it an upgrade? 🧠✨I’m trying to ditch plain due_date sorting and build a scheduler that handles r
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iF1lnjPB
+Title: Practising system design with free cloud tiers: a small checklist
+Slug: practising-system-design-with-free-cloud-99bs
+Article Type: DISCUSSION
+Posted: 2026-12-18 18:15:58 IST
+Updated: 2026-12-18 18:15:58 IST
+URL: https://leetcode.com/discuss/post/8652512/practising-system-design-with-free-cloud-99bs/
+Author: daymethod
+
+--- Summary ---
+Whiteboard system design sticks better when you build a tiny version. Free cloud tiers are enough for a hands-on checklist:
+Deploy one stateless API on a free hosting tier; note cold-start/sleep behaviour.
+Add a free managed database; measure connect
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cLcKB3Ov
+Title: Upcoming AI coding for Senior Frontend Engineer P50 at Atlassian
+Slug: upcoming-ai-coding-for-senior-frontend-e-t0wu
+Article Type: DISCUSSION
+Posted: 2026-12-18 18:13:43 IST
+Updated: 2026-12-18 18:14:00 IST
+URL: https://leetcode.com/discuss/post/8652509/upcoming-ai-coding-for-senior-frontend-e-t0wu/
+Author: 
+
+--- Summary ---
+Hi Everyone,I have an upcoming AI coding round for Senior Frontend Engineer P50 at Atlassian.
+My technical screening round was done last week.Below is the round details -Round - AI Enabled (Acumen) Coding - FrontendCan someone tell me what I can expe
+
+--- Tags ---
+  - Atlassian (atlassian) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: P077MIgr
+Title: 3 Problems Accepted During Contest, But Rating Shows Only 2/4 — TLE in Submissions
+Slug: 3-problems-accepted-during-contest-but-r-kx24
+Article Type: DISCUSSION
+Posted: 2026-12-18 18:09:52 IST
+Updated: 2026-12-18 18:09:52 IST
+URL: https://leetcode.com/discuss/post/8652507/3-problems-accepted-during-contest-but-r-kx24/
+Author: 
+
+--- Summary ---
+hey during contest mine 3 ques got accepted but on rating update showing 2/4 and on submission tab showing tle on 3rd one
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tX8Zhqrm
+Title: AI Agents/RAG vs System Design: what should a fresher learn first?
+Slug: ai-agentsrag-vs-system-design-what-shoul-3lve
+Article Type: DISCUSSION
+Posted: 2026-12-18 18:05:43 IST
+Updated: 2026-12-18 18:05:43 IST
+URL: https://leetcode.com/discuss/post/8652500/ai-agentsrag-vs-system-design-what-shoul-3lve/
+Author: sonubuilds
+
+--- Summary ---
+Hi everyone,I'm a final-year CS student, and I'm trying to decide what to learn next. I'd like your advice.My background
+738 problems solved this year on LeetCode (276 Easy | 350 Medium | 112 Hard), mostly in Java
+Comfortable with Java, Python and Sp
+
+--- Tags ---
+  - Career (career) []
+  - System Design (system-design) []
+  - Agentic AI (agentic-ai) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Rx1dBTBn
+Title: Types of Binary Trees & Properties
+Slug: types-of-binary-trees-properties-by-pava-gm2i
+Article Type: DISCUSSION
+Posted: 2026-12-18 17:59:34 IST
+Updated: 2026-12-18 18:00:46 IST
+URL: https://leetcode.com/discuss/post/8652493/types-of-binary-trees-properties-by-pava-gm2i/
+Author: pavanpadavala2005
+
+--- Summary ---
+Types of Binary Treeshierarchical data structure in which each node can have at most two children
+Full Binary Tree
+Complete Binary Tree
+Perfect Binary Tree
+Degenerate Binary Tree
+1. Full Binary Tree :A Binary Tree in which every node has either 0 or
+
+--- Tags ---
+  - Tree (tree) [TOPIC]
+  - Binary Tree (binary-tree) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1LOEEkDG
+Title: Finally Guardian. Retiring from leetcode temporarily 
+Slug: finally-guardian-retiring-from-leetcode-xq3mo
+Article Type: DISCUSSION
+Posted: 2026-12-18 17:27:13 IST
+Updated: 2026-12-18 17:27:13 IST
+URL: https://leetcode.com/discuss/post/8652466/finally-guardian-retiring-from-leetcode-xq3mo/
+Author: aryansudan2point0
+
+--- Summary ---
+Finally hit guardian after 30 contests. Goodbye Leetcode (for now). Hello Codeforces. Will come back once I'm a Candidate master on CF
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BJwZC7gx
+Title: Using free tiers to practise backend projects: a beginner checklist
+Slug: using-free-tiers-to-practise-backend-pro-d6oj
+Article Type: DISCUSSION
+Posted: 2026-12-18 17:12:44 IST
+Updated: 2026-12-18 17:12:44 IST
+URL: https://leetcode.com/discuss/post/8652449/using-free-tiers-to-practise-backend-pro-d6oj/
+Author: daymethod
+
+--- Summary ---
+DSA practice is only half the picture — building one small backend project end to end teaches things problems do not. A beginner checklist using free tiers:
+Host a tiny API on a free hosting tier; check sleep/cold-start behaviour and monthly hours.
+A
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UcN0b6Ij
+Title: .NET Developer or Java Developer
+Slug: net-developer-or-java-developer-by-athar-8nhl
+Article Type: DISCUSSION
+Posted: 2026-12-18 16:49:56 IST
+Updated: 2026-12-18 16:49:56 IST
+URL: https://leetcode.com/discuss/post/8652436/net-developer-or-java-developer-by-athar-8nhl/
+Author: atharva_dhas
+
+--- Summary ---
+I am a software Engineer working with .NET Tech Stack and also solving dsa simultaneously , I want to switch to a good product base company so should i learn java development or be good in .NET only.
+And apart from that what should i do extraif learn
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: M1JWwFGm
+Title: weekly contest ratting equiry weekly contest 532
+Slug: weekly-contest-ratting-equiry-weekly-con-t79m
+Article Type: DISCUSSION
+Posted: 2026-12-18 16:15:21 IST
+Updated: 2026-12-18 16:15:21 IST
+URL: https://leetcode.com/discuss/post/8652412/weekly-contest-ratting-equiry-weekly-con-t79m/
+Author: gewb45k3ah
+
+--- Summary ---
+are weekly contest rattings are updated this week , for me till now the rattings did not get updated
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Vv8NSMkk
+Title: Looking for Mock Interview Partners – SDE-2 Preparation
+Slug: looking-for-mock-interview-partners-sde-fvpwk
+Article Type: DISCUSSION
+Posted: 2026-12-18 15:48:38 IST
+Updated: 2026-12-18 15:48:38 IST
+URL: https://leetcode.com/discuss/post/8652391/looking-for-mock-interview-partners-sde-fvpwk/
+Author: 
+
+--- Summary ---
+Looking for Study Partners & Mock Interview Partners – SDE-2 PreparationHi everyone!I'm preparing for SDE-2 / Backend Software Engineer interviews and looking to connect with like-minded people who are interested in learning and preparing together.I'
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 91AurynM
+Title: Binary Tree Traversal Techniques
+Slug: binary-tree-traversal-techniques-by-pava-rt9y
+Article Type: DISCUSSION
+Posted: 2026-12-18 15:47:07 IST
+Updated: 2026-12-18 17:41:13 IST
+URL: https://leetcode.com/discuss/post/8652388/binary-tree-traversal-techniques-by-pava-rt9y/
+Author: pavanpadavala2005
+
+--- Summary ---
+Binary Tree Traversal TechniquesIt is the process of visiting every node in a binary tree in a specific order.1. Depth First Search (DFS)DFS explores a tree deeply before backtracking.
+it uses Queue (or) Recursion + backtrackingIt has three types:
+In
+
+--- Tags ---
+  - Tree (tree) [TOPIC]
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Breadth-First Search (breadth-first-search) [TOPIC]
+  - Binary Tree (binary-tree) [TOPIC]
+  - dfs (dfs-2) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 64HG4r9k
+Title: Need advise on realistic AI/ML Role roadmap
+Slug: need-advise-on-realistic-aiml-role-roadm-58c6
+Article Type: DISCUSSION
+Posted: 2026-12-18 15:23:01 IST
+Updated: 2026-12-18 15:23:01 IST
+URL: https://leetcode.com/discuss/post/8652369/need-advise-on-realistic-aiml-role-roadm-58c6/
+Author: 
+
+--- Summary ---
+For traditional backend/full-stack roles, I have a fairly clear understanding of what to prepare: * DSA * LLD * HLD * Behavioral rounds * Project deep dives But when it comes to AI/ML engineering roles, I’m honestly confused about where to start, wha
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SYNEhDxR
+Title: Anyone Know Where I can get more Shell Questions
+Slug: anyone-know-where-i-can-get-more-shell-q-fhw9
+Article Type: DISCUSSION
+Posted: 2026-12-18 14:47:56 IST
+Updated: 2026-12-18 14:47:56 IST
+URL: https://leetcode.com/discuss/post/8652335/anyone-know-where-i-can-get-more-shell-q-fhw9/
+Author: mominjan
+
+--- Summary ---
+In Leetcode, Only 4 Shell Problems exists. So I am wondering if any particular website eists where I can practice my bash skills more efficiently
+
+--- Tags ---
+  - Shell (shell) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #39
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: k2RDTmPj
+Title: Binary search was never hard for me — keeping track of what lo and hi *mean* was
+Slug: binary-search-was-never-hard-for-me-keep-xurv
+Article Type: DISCUSSION
+Posted: 2026-12-18 14:44:34 IST
+Updated: 2026-12-18 14:44:34 IST
+URL: https://leetcode.com/discuss/post/8652330/binary-search-was-never-hard-for-me-keep-xurv/
+Author: sakibemon
+
+--- Summary ---
+For a long time I thought I was bad at binary search. I'd write the loop, get an off-by-one, tweak <= to <, change mid + 1 to mid, run it again... basically guessing until the tests turned green. Then next week I'd forget which version worked and sta
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #40
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: PAieRZow
+Title: Practising system design and SQL with free resources: a simple weekly checklist
+Slug: practising-system-design-and-sql-with-fr-oe39
+Article Type: DISCUSSION
+Posted: 2026-12-18 14:29:33 IST
+Updated: 2026-12-18 14:29:33 IST
+URL: https://leetcode.com/discuss/post/8652314/practising-system-design-and-sql-with-fr-oe39/
+Author: daymethod
+
+--- Summary ---
+You do not need a paid course to make steady progress on system design and SQL. A free-resource routine that works for me:System design (2 sessions/week)
+Pick one familiar product feature and sketch requirements, API, data model, and bottlenecks on p
+
+--- Tags ---
+  - System Design (system-design) []
+  - SQL (sql) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #41
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0LRJP6Yp
+Title: Off Campus guide as a fresher
+Slug: off-campus-guide-as-a-fresher-by-divyans-8mdu
+Article Type: DISCUSSION
+Posted: 2026-12-18 13:28:36 IST
+Updated: 2026-12-18 13:28:36 IST
+URL: https://leetcode.com/discuss/post/8652270/off-campus-guide-as-a-fresher-by-divyans-8mdu/
+Author: divyanshupratapsingh
+
+--- Summary ---
+Hello everyone , just wanted to know how to hunt for jobs off campus like I am a 2027 grad , I have one 7lpa FTE(no internship) from campus but I want to get 6 month internship off campus , As a fresher what are key areas to focus on like system desi
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
