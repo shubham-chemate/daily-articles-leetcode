@@ -1,0 +1,451 @@
+LeetCode Discuss - Latest 20 Articles
+Fetched on: 2026-12-20 14:09:59 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hEDyB2vv
+Title: Preparing for SDE Interviews? How Do You Manage Everything?
+Slug: preparing-for-sde-interviews-how-do-you-9kwrz
+Article Type: DISCUSSION
+Posted: 2026-12-20 11:24:55 IST
+Updated: 2026-12-20 11:24:55 IST
+URL: https://leetcode.com/discuss/post/8654571/preparing-for-sde-interviews-how-do-you-9kwrz/
+Author: 
+
+--- Summary ---
+I've noticed that preparing for software engineering interviews involves much more than just solving DSA problems.You spend time on LeetCode, then move to system design, learn LLD concepts, practice machine coding, and now there's AI engineering to k
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+  - system-design (system-design-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kIPk5oGU
+Title: Combination Sum II: the i > start check is what stops duplicate combinations, not i+1
+Slug: combination-sum-ii-the-i-start-check-is-41ad7
+Article Type: DISCUSSION
+Posted: 2026-12-20 09:39:23 IST
+Updated: 2026-12-20 09:39:23 IST
+URL: https://leetcode.com/discuss/post/8654464/combination-sum-ii-the-i-start-check-is-41ad7/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+Yesterday in Combination Sum (39) I wrote about passing i instead of i + 1 so an element can be reused. Doing Combination Sum II (40) right after made me realize those are two separate mechanisms, and I had been conflating them.Passing i + 1 only say
+
+--- Tags ---
+  - Backtracking (backtracking) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kfybTXp1
+Title: LeetCode Weekly Contest 533!
+Slug: leetcode-weekly-contest-533-by-loki742-fjop
+Article Type: DISCUSSION
+Posted: 2026-12-20 09:32:29 IST
+Updated: 2026-12-20 09:32:29 IST
+URL: https://leetcode.com/discuss/post/8654430/leetcode-weekly-contest-533-by-loki742-fjop/
+Author: Loki742
+
+--- Summary ---
+Rank: 5,748 / 24,582 | Score: 12
+Solved 3 out of 4 problems. Not my best performance, but every contest teaches something new. Learning, improving, and staying consistent!
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: jjjE4bEb
+Title: 🏆 Weekly Contest 533
+Slug: weekly-contest-533-by-leetcode-hi78
+Article Type: DISCUSSION
+Posted: 2026-12-20 09:30:10 IST
+Updated: 2026-12-20 09:30:10 IST
+URL: https://leetcode.com/discuss/post/8654420/weekly-contest-533-by-leetcode-hi78/
+Author: LeetCode
+
+--- Summary ---
+Welcome to Weekly Contest 533! Feel free to share and post your contest experience here! You can also view the rankings for the contest. Links to the individual
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7Gztt3M8
+Title: 🏆 Another Achievement Unlocked! 💚 DATA BADGE EARNED! 🚀
+Slug: another-achievement-unlocked-data-badge-7pye8
+Article Type: DISCUSSION
+Posted: 2026-12-20 09:29:02 IST
+Updated: 2026-12-20 09:29:02 IST
+URL: https://leetcode.com/discuss/post/8654417/another-achievement-unlocked-data-badge-7pye8/
+Author: Neeraj_Baghel
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YEdTRrlH
+Title: Worried about AI & hectic workload — What roles should we target and how do you stay switch-ready?
+Slug: worried-about-ai-hectic-workload-what-ro-t6nd
+Article Type: DISCUSSION
+Posted: 2026-12-20 01:32:33 IST
+Updated: 2026-12-20 02:16:53 IST
+URL: https://leetcode.com/discuss/post/8654226/worried-about-ai-hectic-workload-what-ro-t6nd/
+Author: 
+
+--- Summary ---
+Hey everyone,I’ve been feeling a bit overwhelmed lately and wanted to get some honest advice from the community.Right now, two things are really bothering me:
+AI & Job Security: With how fast AI tools are advancing, I’m genuinely worried about the fu
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SPjBQOWs
+Title: Amazon SDE-2 Interview Experience | Compensation | 4 YOE | Backend | NIT 
+Slug: amazon-sde-2-interview-experience-compen-dnou
+Article Type: DISCUSSION
+Posted: 2026-12-20 00:21:31 IST
+Updated: 2026-12-20 00:21:31 IST
+URL: https://leetcode.com/discuss/post/8654171/amazon-sde-2-interview-experience-compen-dnou/
+Author: 
+
+--- Summary ---
+Amazon SDE-2 Interview Experience | Compensation | 4 YOE | Backend | NITBackground
+Company: Amazon
+Role: SDE-2
+Experience: 4 YOE
+Status: Selected
+College: NIT
+Online Assessment (OA)The OA consisted of two sections:
+DSA: 2 coding questions.
+Behavioral
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 12
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DxTRNVib
+Title: A Guide to Grinding Leetcode
+Slug: a-guide-to-grinding-leetcode-by-biharico-ygah
+Article Type: DISCUSSION
+Posted: 2026-12-19 22:48:00 IST
+Updated: 2026-12-19 22:48:00 IST
+URL: https://leetcode.com/discuss/post/8654060/a-guide-to-grinding-leetcode-by-biharico-ygah/
+Author: biharicoder
+
+--- Summary ---
+Leetcode is famous for being a perfect platform for practicing coding problems and to master coding interviews, unlike others, it is not for competitive programming, this guide will help you to get started with Leetcode without losing hope too early.
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 5H5zBZek
+Title: Waiting for Amazon SDE2 OA result
+Slug: waiting-for-amazon-sde2-oa-result-by-sup-y28r
+Article Type: DISCUSSION
+Posted: 2026-12-19 22:36:43 IST
+Updated: 2026-12-19 22:37:33 IST
+URL: https://leetcode.com/discuss/post/8654049/waiting-for-amazon-sde2-oa-result-by-sup-y28r/
+Author: 
+
+--- Summary ---
+Hi Everyone,I gave Amazon SDE2 OA on 29th Nov, still I haven't gotten any update and the status is showing Assessment under review. should I keep a hope on this?
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vGP70ULR
+Title: 🏆 Biweekly Contest 198
+Slug: biweekly-contest-198-by-leetcode-662u
+Article Type: DISCUSSION
+Posted: 2026-12-19 21:30:12 IST
+Updated: 2026-12-19 21:30:12 IST
+URL: https://leetcode.com/discuss/post/8653908/biweekly-contest-198-by-leetcode-662u/
+Author: LeetCode
+
+--- Summary ---
+Welcome to Biweekly Contest 198! Feel free to share and post your contest experience here! You can also view the rankings for the contest. Links to the individu
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wiax0MDy
+Title: AMAZON SDE-1 OA and INTERVIEW EXPERIENCE- DEC 2026
+Slug: amazon-sde-1-oa-and-interview-experience-8nvb
+Article Type: DISCUSSION
+Posted: 2026-12-19 19:59:20 IST
+Updated: 2026-12-19 20:02:50 IST
+URL: https://leetcode.com/discuss/post/8653798/amazon-sde-1-oa-and-interview-experience-8nvb/
+Author: 
+
+--- Summary ---
+I Completed my OA on 11th december 2026
+It consists of three sections
+Section-I
+a. It consists of 1 Coding Question
+b. 1 AI work environment section
+this timed section takes 100 minutes, work through two coding problems. One will be a traditional cod
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FXsmwzL5
+Title: I need some explanation for this failed testcase | Correction of this Power problem !!
+Slug: i-need-some-explanation-for-this-failed-axmv6
+Article Type: DISCUSSION
+Posted: 2026-12-19 19:41:29 IST
+Updated: 2026-12-19 19:41:29 IST
+URL: https://leetcode.com/discuss/post/8653749/i-need-some-explanation-for-this-failed-axmv6/
+Author: nithindenkada01
+
+--- Summary ---
+I was really got frustrated for this problem.
+Even i traced the given testcases, i don't even know why this testcase is failing.
+I got the solution, but i didn't understood that...
+If anyone there ? Please give me some explanation about this...
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8mbrwcac
+Title: Delhivery Interview Experience | Developer Intern | 2026 | Technical + Project Deep Dive
+Slug: delhivery-interview-experience-developer-lgvh
+Article Type: DISCUSSION
+Posted: 2026-12-19 19:11:32 IST
+Updated: 2026-12-19 19:11:32 IST
+URL: https://leetcode.com/discuss/post/8653697/delhivery-interview-experience-developer-lgvh/
+Author: shubham040711
+
+--- Summary ---
+Delhivery Interview Experience | Developer Intern (2026)I recently appeared for the Developer Intern interview process at Delhivery and wanted to share my experience to help future candidates prepare.Overall, it was an interesting and technically eng
+
+--- Tags ---
+  - Delhivery (delhivery) [COMPANY]
+  - interview experience (interview-experience) []
+  - System Design (system-design) []
+  - Backend (backend) []
+  - Interview (interview) []
+  - Generative AI (generative-ai-2) []
+
+--- Reactions ---
+  UPVOTE: 11
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v3P3F1Ix
+Title: python
+Slug: python-by-sakshi-kumari-b-dwz4
+Article Type: DISCUSSION
+Posted: 2026-12-19 17:41:19 IST
+Updated: 2026-12-19 17:41:19 IST
+URL: https://leetcode.com/discuss/post/8653610/python-by-sakshi-kumari-b-dwz4/
+Author: sakshi-kumari-b
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1QFjc4jk
+Title: Google Interview Feedback – Positive or Negative?
+Slug: google-interview-feedback-positive-or-ne-wbuz
+Article Type: DISCUSSION
+Posted: 2026-12-19 17:04:48 IST
+Updated: 2026-12-19 17:04:48 IST
+URL: https://leetcode.com/discuss/post/8653568/google-interview-feedback-positive-or-ne-wbuz/
+Author: 
+
+--- Summary ---
+Hi everyone,I recently completed Google's screening interviews (Googleyness and Technical) last week.The recruiter initially called me, but unfortunately, it wasn't a convenient time to talk. After that, I received the following message:"We have your
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Phone Screening (phone-screening) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DERC3fGD
+Title: do you check the set before inserting or after? 0 broke mine
+Slug: do-you-check-the-set-before-inserting-or-uqr0
+Article Type: DISCUSSION
+Posted: 2026-12-19 16:58:57 IST
+Updated: 2026-12-19 16:58:57 IST
+URL: https://leetcode.com/discuss/post/8653564/do-you-check-the-set-before-inserting-or-uqr0/
+Author: sakibemon
+
+--- Summary ---
+redid 1346 (Check If N and Its Double Exist) this morning and my first version dumped everything into a set, then looped checking if 2*x was in there. passed the samples fine.then [0] returns true. because 0*2 is 0, so it just finds itself. one lonel
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v5smI7zR
+Title: Hi everyone! I'm preparing for software engineering interviews as a fresher. For those who recently attended interviews,
+Slug: hi-everyone-im-preparing-for-software-en-ode0
+Article Type: DISCUSSION
+Posted: 2026-12-19 16:45:28 IST
+Updated: 2026-12-19 16:45:28 IST
+URL: https://leetcode.com/discuss/post/8653549/hi-everyone-im-preparing-for-software-en-ode0/
+Author: abdul-ghafar
+
+--- Summary ---
+#intermediate view
+
+--- Tags ---
+  - intermediate (intermediate) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: HLe332RX
+Title: 1000+ Problems Solved 🔥 | 451-Day Streak | My LeetCode Journey as a Final-Year Student
+Slug: 1000-problems-solved-451-day-streak-my-l-2v1n
+Article Type: DISCUSSION
+Posted: 2026-12-19 15:43:08 IST
+Updated: 2026-12-19 15:43:08 IST
+URL: https://leetcode.com/discuss/post/8653497/1000-problems-solved-451-day-streak-my-l-2v1n/
+Author: Ishaan_code
+
+--- Summary ---
+Hey LeetCoders! 👋I'm Ishaan Mittal, a final-year Electronics and Communication Engineering student at PEC Chandigarh.Today, I wanted to share a milestone in my coding journey that I'm genuinely proud of.🏆 1000+ Problems Solved
+🔥 451-Day Streak
+💻 Prim
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: droGwf0Z
+Title: Final-year student: which system design topics should I learn for fresher placements?
+Slug: final-year-student-which-system-design-t-u1o9
+Article Type: DISCUSSION
+Posted: 2026-12-19 15:02:08 IST
+Updated: 2026-12-19 15:02:08 IST
+URL: https://leetcode.com/discuss/post/8653443/final-year-student-which-system-design-t-u1o9/
+Author: sonubuilds
+
+--- Summary ---
+Hi everyone,I'm a final-year CS student preparing for placements, and I'd like advice on which system design topics are worth my time as a fresher.My situation
+Final year B.Tech CSE, graduating 2027
+738 problems solved on LeetCode this year (276 Easy
+
+--- Tags ---
+  - Career (career) []
+  - System Design (system-design) []
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1E1p8pOz
+Title: HashedIn by Deloitte On-Campus Placement | Interview Rounds, Preparation & CTC
+Slug: hashedin-by-deloitte-on-campus-placement-0ezd
+Article Type: DISCUSSION
+Posted: 2026-12-19 13:44:59 IST
+Updated: 2026-12-19 13:44:59 IST
+URL: https://leetcode.com/discuss/post/8653334/hashedin-by-deloitte-on-campus-placement-0ezd/
+Author: 
+
+--- Summary ---
+HashedIn by Deloitte Interview Experience | On-CampusThe interview process at HashedIn by Deloitte consisted of four rounds, including an online assessment, two technical interviews, and a fitment round.Round 1: Online AssessmentDuration: 1.5 hoursTh
+
+--- Tags ---
+  - Deloitte (deloitte) [COMPANY]
+  - HashedIn (hashedin) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 7
+
