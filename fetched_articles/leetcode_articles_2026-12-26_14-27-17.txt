@@ -1,0 +1,777 @@
+LeetCode Discuss - Latest 33 Articles
+Fetched on: 2026-12-26 14:27:17 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: h0qntwRm
+Title: How to Prepare for Senior-Level System Design Interviews at FAANG? 
+Slug: how-to-prepare-for-senior-level-system-d-qbnf
+Article Type: DISCUSSION
+Posted: 2026-12-26 11:11:03 IST
+Updated: 2026-12-26 11:11:03 IST
+URL: https://leetcode.com/discuss/post/8661839/how-to-prepare-for-senior-level-system-d-qbnf/
+Author: 
+
+--- Summary ---
+Hi everyone!I've recently started studying System Design and already have some initial experience with the concepts. However, I want to build a much deeper understanding and prepare specifically for Senior Software Engineer interviews.I'd love to hea
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Meta (facebook) [COMPANY]
+  - Amazon (amazon) [COMPANY]
+  - System Design (system-design) []
+  - interview-prep (interview-prep-2) []
+  - InterviewPreparation (interviewpreparation-2) []
+  - System Design Interview Preparation (system-design-interview-preparation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fWb68xZr
+Title: Tired of Searching Hundreds of LeetCode Discuss Posts for Interview Experiences?
+Slug: tired-of-searching-hundreds-of-leetcode-vxywt
+Article Type: DISCUSSION
+Posted: 2026-12-26 10:54:33 IST
+Updated: 2026-12-26 10:54:33 IST
+URL: https://leetcode.com/discuss/post/8661820/tired-of-searching-hundreds-of-leetcode-vxywt/
+Author: Nikhil-Sachan
+
+--- Summary ---
+I built a tool to find LeetCode interview experiences and compensation details in one placeWhenever I'm preparing for interviews, I find myself searching through multiple LeetCode Discuss posts to find:
+Company-specific interview experiences
+Question
+
+--- Tags ---
+  - Career (career) []
+  - Compensation (compensation) []
+  - Interview (interview) []
+  - InterviewPreparation (interviewpreparation-2) []
+
+--- Reactions ---
+  UPVOTE: 8
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tqXWvvWU
+Title: SWE Anthropic [Dublin]
+Slug: swe-anthropic-dublin-by-rishmeh19-vwql
+Article Type: DISCUSSION
+Posted: 2026-12-26 10:30:20 IST
+Updated: 2026-12-26 10:30:42 IST
+URL: https://leetcode.com/discuss/post/8661788/swe-anthropic-dublin-by-rishmeh19-vwql/
+Author: 
+
+--- Summary ---
+Got in touch with recruiter twice:
+Attempt 1 — Screening Round: It was a machine coding round centred around web scraper. Afterward, I was told they wouldn't be moving forward, with no feedback provided.
+Attempt 2 — Online Assessment: Completed and p
+
+--- Tags ---
+  - Interview (interview) []
+  - Anthropic (anthropic) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DKARtaqk
+Title: SWE HubSpot [Dublin]
+Slug: swe-hubspot-dublin-by-anonymous_user-36v1
+Article Type: DISCUSSION
+Posted: 2026-12-26 10:20:34 IST
+Updated: 2026-12-26 10:27:08 IST
+URL: https://leetcode.com/discuss/post/8661776/swe-hubspot-dublin-by-anonymous_user-36v1/
+Author: 
+
+--- Summary ---
+Role: SWE | Location: DublinProcess: Online Assessment followed by 2 System Design rounds and 1 Coding round.
+Coding Round: Analytical problem with a straightforward brute-force approach, but a slightly tricky optimal solution.
+System Design 1: Focus
+
+--- Tags ---
+  - Hubspot (hubspot) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: M2V1lpO1
+Title: SWE Bloomberg [Dublin]
+Slug: swe-bloomberg-dublin-by-rishmeh19-t7la
+Article Type: DISCUSSION
+Posted: 2026-12-26 10:12:54 IST
+Updated: 2026-12-26 10:13:09 IST
+URL: https://leetcode.com/discuss/post/8661769/swe-bloomberg-dublin-by-rishmeh19-t7la/
+Author: 
+
+--- Summary ---
+Screening Round (1 hr): Started with a discussion about my past work, followed by a heap-based coding question.
+Experience: Although I was told I could use any language for the first round, the interviewer insisted on a Java solution. It was surpris
+
+--- Tags ---
+  - Bloomberg (bloomberg) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: U7aKpfbn
+Title: Senior SWE MongoDb  [Dublin]
+Slug: mongodb-senior-swe-dublin-by-rishmeh19-e8ar
+Article Type: DISCUSSION
+Posted: 2026-12-26 10:07:46 IST
+Updated: 2026-12-26 10:21:09 IST
+URL: https://leetcode.com/discuss/post/8661762/mongodb-senior-swe-dublin-by-rishmeh19-e8ar/
+Author: 
+
+--- Summary ---
+Role: Senior SWE | Location: DublinInterviews vary depending on the team—I interviewed with two different teams:Team 1
+Screening Round: Machine coding format.
+Loop 1 — DSA: Classic problem on heaps.
+Loop 2 — System Design: Observability solutions.
+Lo
+
+--- Tags ---
+  - MongoDB (mongodb) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7TVFEhBX
+Title: Looking for DSA or LLD study partner
+Slug: looking-for-dsa-or-lld-study-partner-by-eoh34
+Article Type: DISCUSSION
+Posted: 2026-12-26 09:47:26 IST
+Updated: 2026-12-26 09:47:26 IST
+URL: https://leetcode.com/discuss/post/8661740/looking-for-dsa-or-lld-study-partner-by-eoh34/
+Author: jaiswal_vikrant010
+
+--- Summary ---
+Looking for DSA study partner.
+Need to first make my continutiy. So any level of partner who can sit together on teams/zoom will be fine.
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 49UqrS9O
+Title: Senior SWE  Google [Dublin]
+Slug: google-senior-swe-dublin-by-anonymous_us-u7qe
+Article Type: DISCUSSION
+Posted: 2026-12-26 09:43:47 IST
+Updated: 2026-12-26 10:21:41 IST
+URL: https://leetcode.com/discuss/post/8661737/google-senior-swe-dublin-by-anonymous_us-u7qe/
+Author: 
+
+--- Summary ---
+Role: Senior SWE  | Location: Dublin |
+Screening (1+ hr — toughest round): Grid-based BFS/DFS traversal, extended into Union-Find. Ran unusually long for a phone screen.
+Loop 1 — Coding (45 min): Parking lot design with progressive twists (diff types
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 2xpauDST
+Title: Permutation Sequence: k-- turns 1-indexed rank into factorial number system
+Slug: permutation-sequence-k-turns-1-indexed-r-optb
+Article Type: DISCUSSION
+Posted: 2026-12-26 09:33:53 IST
+Updated: 2026-12-26 09:33:53 IST
+URL: https://leetcode.com/discuss/post/8661725/permutation-sequence-k-turns-1-indexed-r-optb/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+Redoing 60 today, the step that makes everything click for me is subtracting 1 from k before doing anything else.The problem gives k as a 1-indexed rank: the first permutation is k = 1. But division and modulo work much more naturally with 0-indexed
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Math (math) [TOPIC]
+  - String (string) [TOPIC]
+  - Backtracking (backtracking) [TOPIC]
+  - Recursion (recursion) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hIuqSByv
+Title: Amazon SDE II (Mid) Interview Experience | Passed OA + phone screen, reached the final loop(ghosted)
+Slug: amazon-sde-ii-mid-interview-experience-p-oslk
+Article Type: DISCUSSION
+Posted: 2026-12-26 07:58:39 IST
+Updated: 2026-12-26 07:58:39 IST
+URL: https://leetcode.com/discuss/post/8661659/amazon-sde-ii-mid-interview-experience-p-oslk/
+Author: Mark2004
+
+--- Summary ---
+Background
+3 YOE, full-stack (JavaScript / TypeScript, Node.js, Angular, React)
+Applied for a mid-level software engineer role at Amazon
+Process
+Online Assessment: passed
+Technical phone screen: passed
+Final loop: reached it
+Result: no response after
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gtq4PDir
+Title: Looking for a System Design Study Partner
+Slug: looking-for-a-system-design-study-partne-6bn7
+Article Type: DISCUSSION
+Posted: 2026-12-26 07:58:17 IST
+Updated: 2026-12-26 07:58:17 IST
+URL: https://leetcode.com/discuss/post/8661658/looking-for-a-system-design-study-partne-6bn7/
+Author: 
+
+--- Summary ---
+Hi everyone, I'm looking for a study partner to learn and practice system design for interviews. I have 4 years of experience and work at a product-based multinational tech company.We can discuss concepts, work through design problems together, and g
+
+--- Tags ---
+  - Career (career) []
+  - System Design (system-design) []
+  - System Design Interview Preparation (system-design-interview-preparation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FM4yKePS
+Title: Looking for a DSA Study Partner – Revising from Scratch! 
+Slug: looking-for-a-dsa-study-partner-revising-9336
+Article Type: DISCUSSION
+Posted: 2026-12-26 00:49:03 IST
+Updated: 2026-12-26 00:49:03 IST
+URL: https://leetcode.com/discuss/post/8661502/looking-for-a-dsa-study-partner-revising-9336/
+Author: KRISHNA_GARG18
+
+--- Summary ---
+Hey everyone!I am planning to revise Data Structures and Algorithms (DSA) from scratch and looking for a study partner who is also interested in doing the same.The idea is to:
+Revise DSA topics step by step.
+Solve LeetCode problems together.
+Discuss
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 04ttOynv
+Title: Unpopular Opinion: Solving 500 LeetCode Problems Doesn't Mean You're Interview-Ready.
+Slug: unpopular-opinion-solving-500-leetcode-p-w3x5
+Article Type: DISCUSSION
+Posted: 2026-12-26 00:43:26 IST
+Updated: 2026-12-26 00:43:26 IST
+URL: https://leetcode.com/discuss/post/8661498/unpopular-opinion-solving-500-leetcode-p-w3x5/
+Author: jATx9nuznj
+
+--- Summary ---
+I've seen people solve 500–1000 LeetCode problems and still struggle in actual interviews.And I've seen people solve fewer than 200 problems but explain their approach incredibly well and perform better.Here's what I think most people get wrong:Solvi
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mPALqQzV
+Title: System Design | Factory Design Pattern | Low Level System Design
+Slug: system-design-factory-design-pattern-low-fixj
+Article Type: DISCUSSION
+Posted: 2026-12-25 23:10:55 IST
+Updated: 2026-12-25 23:11:19 IST
+URL: https://leetcode.com/discuss/post/8661399/system-design-factory-design-pattern-low-fixj/
+Author: Aryan_sharmaa
+
+--- Summary ---
+Object creation is one of the most common operations in software development. However, as an application grows, managing object creation can become complicated, especially when the application needs to create multiple types of objects based on differ
+
+--- Tags ---
+  - System Design (system-design) []
+  - Object-Oriented Design (object-oriented-design) []
+  - Design Patterns (design-patterns) []
+  - Low-Level System Design (low-level-system-design-2) []
+  - Design Pattern Java (design-pattern-java) []
+  - System Design Interview Preparation (system-design-interview-preparation) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tIbuXwn2
+Title: Looking for a LeetCode Study Partner – Let's Prepare for Top MNCs Together! 
+Slug: looking-for-a-leetcode-study-partner-let-m3mx
+Article Type: DISCUSSION
+Posted: 2026-12-25 22:54:30 IST
+Updated: 2026-12-25 22:54:30 IST
+URL: https://leetcode.com/discuss/post/8661379/looking-for-a-leetcode-study-partner-let-m3mx/
+Author: Ravee1811
+
+--- Summary ---
+Hey everyone!I'm looking for a dedicated study partner who is interested in preparing for placements at top MNCs and product-based companies.A little about me:I'm currently focusing on DSA using Java.I have a good understanding of Arrays and Strings.
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Q5tHz1PR
+Title: If you've been struggling with leetcode lately, here's a wholesome problem for you
+Slug: if-youve-been-struggling-with-leetcode-l-4bkr
+Article Type: DISCUSSION
+Posted: 2026-12-25 22:45:42 IST
+Updated: 2026-12-25 22:45:42 IST
+URL: https://leetcode.com/discuss/post/8661370/if-youve-been-struggling-with-leetcode-l-4bkr/
+Author: rey_1e
+
+--- Summary ---
+Here!
+Best of Luck :)
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: jMb2myBx
+Title: 🚀 Looking for a Tech Learning Partner / Co-Learner!
+
+Hey everyone!
+Slug: looking-for-a-tech-learning-partner-co-l-od0a
+Article Type: DISCUSSION
+Posted: 2026-12-25 22:42:27 IST
+Updated: 2026-12-25 22:42:27 IST
+URL: https://leetcode.com/discuss/post/8661368/looking-for-a-tech-learning-partner-co-l-od0a/
+Author: Sanjeevmoongilpalayam
+
+--- Summary ---
+I'm looking for a motivated person who is interested in learning, exploring, and growing together in the technology field. I'm a first-year B.Tech Artificial Intelligence & Data Science student, passionate about programming, AI, development, and inno
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vSG2wxIR
+Title: Amazon University OA Experience (DSA + AI Coding/Debugging + Work Simulation)
+Slug: amazon-university-oa-experience-dsa-ai-c-t4d3
+Article Type: DISCUSSION
+Posted: 2026-12-25 22:27:05 IST
+Updated: 2026-12-25 22:27:05 IST
+URL: https://leetcode.com/discuss/post/8661347/amazon-university-oa-experience-dsa-ai-c-t4d3/
+Author: sanesh7644
+
+--- Summary ---
+Sharing my experience from taking the Amazon University Online Assessment today in case it helps anyone preparing. Overall, it went well—the biggest takeaway for me was not relying too heavily on the provided AI assistant during the debugging section
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: R8YV6SYf
+Title: Looking for a Study/Coding Partner
+Slug: looking-for-a-studycoding-partner-by-par-j03u
+Article Type: DISCUSSION
+Posted: 2026-12-25 22:25:45 IST
+Updated: 2026-12-25 22:25:45 IST
+URL: https://leetcode.com/discuss/post/8661343/looking-for-a-studycoding-partner-by-par-j03u/
+Author: parvvahuja
+
+--- Summary ---
+Hey everyone! I'm looking for a partner to start DSA from scratch. I know DSA and System Design but I have to start it again for revision, but lately I've never been consistent and somehow always ended up getting distracted.I'm looking for someone wh
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zqXGWAaR
+Title: Need Advice-->(DSA IN C++)->MERN Stack vs Python Full-Stack Development. 
+Slug: mern-stack-and-python-full-stack-develop-120l
+Article Type: DISCUSSION
+Posted: 2026-12-25 21:57:16 IST
+Updated: 2026-12-25 22:07:04 IST
+URL: https://leetcode.com/discuss/post/8661327/mern-stack-and-python-full-stack-develop-120l/
+Author: Narayan_ji
+
+--- Summary ---
+I'm confused between MERN Stack and Python Full-Stack Development. Which one would you recommend considering current industry demand, internship and fresher opportunities, salary potential, long-term career growth, and future trends
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8ZQ6nLbE
+Title: hey I am BTech student of 1st year i was just wandering that on what basis I should select my language for dsa
+Slug: hey-i-am-btech-student-of-1st-year-i-was-vsla
+Article Type: DISCUSSION
+Posted: 2026-12-25 21:44:54 IST
+Updated: 2026-12-25 21:44:54 IST
+URL: https://leetcode.com/discuss/post/8661312/hey-i-am-btech-student-of-1st-year-i-was-vsla/
+Author: gauravi_sinha
+
+--- Summary ---
+my very need is that I want internship by 3rd semester also I have learnt python in 1 st sem.
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ejmZWqP6
+Title: DSA & LLD Practice – Let's Learn and Improve Together
+Slug: dsa-lld-practice-lets-learn-and-improve-jxz4g
+Article Type: DISCUSSION
+Posted: 2026-12-25 21:04:10 IST
+Updated: 2026-12-25 21:04:10 IST
+URL: https://leetcode.com/discuss/post/8661269/dsa-lld-practice-lets-learn-and-improve-jxz4g/
+Author: prashant_bhushan
+
+--- Summary ---
+Hi everyone!I've revised core DSA topics and am now focusing on interview-style DSA and Low-Level Design (LLD) practice.Practice routine:
+3–4 days/week
+45–60 minutes/session
+LeetCode interview-level problems
+LLD design discussions
+Explaining approach
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Y9f63fiC
+Title: ab + c and a + bc are the same string, apparently
+Slug: ab-c-and-a-bc-are-the-same-string-appare-cduu
+Article Type: DISCUSSION
+Posted: 2026-12-25 20:06:22 IST
+Updated: 2026-12-25 20:06:22 IST
+URL: https://leetcode.com/discuss/post/8661208/ab-c-and-a-bc-are-the-same-string-appare-cduu/
+Author: sakibemon
+
+--- Summary ---
+was doing 1662 and my first thought was just join both arrays and compare. simple.then i stared at ["ab", "c"] vs ["a", "bc"] for a bit. both join to "abc". so joining throws away where one word ended and the next started, which is... kind of the who
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vtXL07VC
+Title: You should check this!! Awesome
+Slug: you-should-check-this-awesome-by-brianwi-3t8u
+Article Type: DISCUSSION
+Posted: 2026-12-25 19:52:29 IST
+Updated: 2026-12-25 19:52:29 IST
+URL: https://leetcode.com/discuss/post/8661198/you-should-check-this-awesome-by-brianwi-3t8u/
+Author: BrianWillTrickYou
+
+--- Summary ---
+https://leetcode.com/discuss/post/8660308/grade-8-student-solved-the-leetcode-dail-fzqz/
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lDaZzBzY
+Title: SP DSE Role DSA interview
+Slug: sp-dse-role-dsa-interview-by-ganeshborka-o6ak
+Article Type: DISCUSSION
+Posted: 2026-12-25 19:51:24 IST
+Updated: 2026-12-25 19:51:24 IST
+URL: https://leetcode.com/discuss/post/8661195/sp-dse-role-dsa-interview-by-ganeshborka-o6ak/
+Author: ganeshborkar31
+
+--- Summary ---
+I got Mail from infosys for offline assessment for SP and DSE role what should I practice where should I Focus, any one have experience please reply...
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7bBHAeTX
+Title: Need suggestions: Sumo Logic vs Series A Fintech Startup – Which offer should I choose?
+Slug: need-suggestions-sumo-logic-vs-series-a-9fi80
+Article Type: DISCUSSION
+Posted: 2026-12-25 18:44:14 IST
+Updated: 2026-12-25 19:50:27 IST
+URL: https://leetcode.com/discuss/post/8661127/need-suggestions-sumo-logic-vs-series-a-9fi80/
+Author: 
+
+--- Summary ---
+Hi everyone,I'm looking for some advice on choosing between two offers. My primary goal is long-term career growth, learning, and working on technically challenging systems.My Profile
+Education: B.Tech from IIIT
+Experience: 3+ years
+Previous Experien
+
+--- Tags ---
+  - Sumo Logic (sumologic) [COMPANY]
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: v2qDUBiT
+Title: Amazon SDE-2 Interview Experience
+Slug: amazon-sde-2-interview-experience-by-kha-cyg8
+Article Type: DISCUSSION
+Posted: 2026-12-25 18:43:51 IST
+Updated: 2026-12-25 18:43:51 IST
+URL: https://leetcode.com/discuss/post/8661126/amazon-sde-2-interview-experience-by-kha-cyg8/
+Author: khan_arshala_
+
+--- Summary ---
+Over the last few months, I’ve given almost a dozen interviews. As a way of giving back to the community, I’ll be sharing my interview experiences. I hope they’ll be helpful to others who are preparing for interviews or navigating the job search.
+All
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 8
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uEAOdB8q
+Title: No Shortlisting - 1.5 YOE - Resume review
+Slug: no-shortlisting-15-yoe-resume-review-by-6lmmd
+Article Type: DISCUSSION
+Posted: 2026-12-25 17:58:22 IST
+Updated: 2026-12-25 17:59:50 IST
+URL: https://leetcode.com/discuss/post/8661070/no-shortlisting-15-yoe-resume-review-by-6lmmd/
+Author: 
+
+--- Summary ---
+Hi Community,I am planning to do my first switch as the current compensation is not sufficient for me. I would like you guys to check my resume and tell me if I am missing something in this as whenever I apply to any job posting, I only see a rejecti
+
+--- Tags ---
+  - Career (career) []
+  - Resume, Interview, India, SDE2 (resume-interview-india-sde2) []
+  - 1-2 YOE (1-2-yoe) []
+  - Software Development (software-development-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: MThcXsCx
+Title: OneSpan Interview Experience | On-Campus | 2027 Batch
+Slug: onespan-interview-experience-on-campus-2-qt15
+Article Type: DISCUSSION
+Posted: 2026-12-25 17:41:47 IST
+Updated: 2026-12-25 17:42:12 IST
+URL: https://leetcode.com/discuss/post/8661058/onespan-interview-experience-on-campus-2-qt15/
+Author: NITHANE
+
+--- Summary ---
+Compensation: ₹50K/month internship, followed by ₹20 LPA base CTC + ₹4 lakh in bonuses spread across two years.There was no OA. Candidates were shortlisted directly based on their resumes. Around 20 students were shortlisted, including me.Round 1 — D
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+  - onespan (onespan-2) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YJmQPvSY
+Title: Graviton OA Experience | On-Campus | SDE Intern 2027
+Slug: graviton-oa-experience-on-campus-sde-int-u9vb
+Article Type: DISCUSSION
+Posted: 2026-12-25 17:28:45 IST
+Updated: 2026-12-25 17:29:01 IST
+URL: https://leetcode.com/discuss/post/8661049/graviton-oa-experience-on-campus-sde-int-u9vb/
+Author: NITHANE
+
+--- Summary ---
+Appeared for Graviton's on-campus OA on HackerEarth. It consisted of 5 questions — 2 DSA, 2 SQL and 1 Linux/DevOps challenge.Q1 — Graph + Energy Boosters (Hard)Given an undirected graph with certain energy booster nodes, find the minimum initial ener
+
+--- Tags ---
+  - Graviton (graviton) [COMPANY]
+  - Career (career) []
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: vaQVP0mv
+Title: Weekly Contest 534! Any tips?
+Slug: weekly-contest-534-any-tips-by-adarsh_ma-ldi9
+Article Type: DISCUSSION
+Posted: 2026-12-25 17:10:27 IST
+Updated: 2026-12-25 17:10:27 IST
+URL: https://leetcode.com/discuss/post/8661029/weekly-contest-534-any-tips-by-adarsh_ma-ldi9/
+Author: Adarsh_main_0
+
+--- Summary ---
+Hey everyone weekly contest 534 will be my first LeetCode contest-> what I prepared for contest
+-> what type of question comes in the contest.
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: OfwvHlao
+Title: Selected for Infosys SE (Campus Placement) – When to expect the Offer Letter & Joining?
+Slug: selected-for-infosys-se-campus-placement-k8j8
+Article Type: DISCUSSION
+Posted: 2026-12-25 16:49:12 IST
+Updated: 2026-12-25 16:49:12 IST
+URL: https://leetcode.com/discuss/post/8661005/selected-for-infosys-se-campus-placement-k8j8/
+Author: srinivas-batthula
+
+--- Summary ---
+Hi everyone,I recently got selected for the Infosys System Engineer (SE) role through campus placement and wanted to check with folks who have been through the same process recently:
+
+How long after selection/interview completion did you receive the
+
+--- Tags ---
+  - Infosys (infosys) [COMPANY]
+  - Career (career) []
+  - On campus (on-campus) []
+  - campus-placement (campus-placement-2) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BIQW26WN
+Title: Online Assessment for Amazon SDE ADC 2027
+Slug: online-assessment-for-amazon-sde-adc-202-vfdy
+Article Type: DISCUSSION
+Posted: 2026-12-25 13:36:31 IST
+Updated: 2026-12-25 13:36:31 IST
+URL: https://leetcode.com/discuss/post/8660839/online-assessment-for-amazon-sde-adc-202-vfdy/
+Author: knraji
+
+--- Summary ---
+Did anyone take Online Assessment for Amazon SDE ADC 2027 FTE recently?. If so please share your experience.
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 4
+
