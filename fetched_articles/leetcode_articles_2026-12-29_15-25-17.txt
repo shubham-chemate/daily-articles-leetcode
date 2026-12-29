@@ -1,0 +1,634 @@
+LeetCode Discuss - Latest 28 Articles
+Fetched on: 2026-12-29 15:25:17 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lknSVEUA
+Title: Meta Production Engineer (PE) Interview Prep — Python, Linux & Networking
+Slug: meta-production-engineer-pe-interview-pr-dl5q
+Article Type: DISCUSSION
+Posted: 2026-12-29 14:58:20 IST
+Updated: 2026-12-29 14:58:20 IST
+URL: https://leetcode.com/discuss/post/8666633/meta-production-engineer-pe-interview-pr-dl5q/
+Author: harryg110
+
+--- Summary ---
+You’re on call. Users in one region say search is slow. The dashboard shows 18% CPU and almost no HTTP errors. A teammate wants to restart both servers.What would you check before saying yes?If you’re preparing for a Meta Production Engineer intervie
+
+--- Tags ---
+  - Meta (facebook) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YCvBIaLC
+Title: Daily streak with focus on pattern?
+Slug: daily-streak-with-focus-on-pattern-by-vb-wj8y
+Article Type: DISCUSSION
+Posted: 2026-12-29 14:43:21 IST
+Updated: 2026-12-29 14:43:21 IST
+URL: https://leetcode.com/discuss/post/8666600/daily-streak-with-focus-on-pattern-by-vb-wj8y/
+Author: vbansod
+
+--- Summary ---
+I feel like if there is anything like if someone want to maintain daily streak and at the same time be strong in graph or dp, would there be any preference for daily questions to do that?
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JiCRzK8h
+Title: Why Do Some People Solve 500+ LeetCode Problems and Still Struggle With Mediums?
+Slug: why-do-some-people-solve-500-leetcode-pr-e5gw
+Article Type: DISCUSSION
+Posted: 2026-12-29 14:31:47 IST
+Updated: 2026-12-29 14:31:47 IST
+URL: https://leetcode.com/discuss/post/8666577/why-do-some-people-solve-500-leetcode-pr-e5gw/
+Author: 
+
+--- Summary ---
+I've always found this interesting.Some people solve hundreds of problems but still struggle when they encounter an unfamiliar question, while others become comfortable with mediums after solving fewer than 200 problems.Is the difference consistency,
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: COCKFY38
+Title: Google & Amazon Are Testing Something Beyond DSA. Are You Ready?
+Slug: google-amazon-are-testing-something-beyo-guq8
+Article Type: DISCUSSION
+Posted: 2026-12-29 14:22:24 IST
+Updated: 2026-12-29 14:22:24 IST
+URL: https://leetcode.com/discuss/post/8666564/google-amazon-are-testing-something-beyo-guq8/
+Author: Nikhil-Sachan
+
+--- Summary ---
+Google 𝗶𝘀 𝘁𝗲𝘀𝘁𝗶𝗻𝗴 𝗮 𝗰𝗼𝗱𝗲 𝗰𝗼𝗺𝗽𝗿𝗲𝗵𝗲𝗻𝘀𝗶𝗼𝗻 𝗿𝗼𝘂𝗻𝗱. Amazon'𝘀 𝗢𝗔 𝗮𝗹𝗿𝗲𝗮𝗱𝘆 𝗵𝗮𝘀 𝗮 𝘃𝗲𝗿𝘀𝗶𝗼𝗻 𝗼𝗳 𝗶𝘁.And yes, you get an AI assistant while you solve it.The question has changed. It's no longer only "can you write this from scratch?" It's "can you fix code you've n
+
+--- Tags ---
+  - Career (career) []
+  - Compensation (compensation) []
+  - Object-Oriented Design (object-oriented-design) []
+  - Interview (interview) []
+  - InterviewPreparation (interviewpreparation-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9BOunbqc
+Title: Earned Data Navigator Badge, Database Quest completed
+Slug: earned-data-navigator-badge-database-que-6ryr
+Article Type: DISCUSSION
+Posted: 2026-12-29 12:53:28 IST
+Updated: 2026-12-29 12:53:28 IST
+URL: https://leetcode.com/discuss/post/8666473/earned-data-navigator-badge-database-que-6ryr/
+Author: risatdev
+
+--- Summary ---
+Completed the Database Quest 5/5 levels and earned the Data Navigator Badge.Practiced SQL filtering, aggregation, grouping, window functions and ranking.Consistent practice daily.
+
+--- Tags ---
+  - Database (database) [TOPIC]
+  - SQL (sql) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: sYwtQoXH
+Title: Graph Traversal Techniques ( DFS )
+Slug: graph-traversal-techniques-dfs-by-pavanp-2sm5
+Article Type: DISCUSSION
+Posted: 2026-12-29 12:51:54 IST
+Updated: 2026-12-29 12:51:54 IST
+URL: https://leetcode.com/discuss/post/8666471/graph-traversal-techniques-dfs-by-pavanp-2sm5/
+Author: pavanpadavala2005
+
+--- Summary ---
+Depth-First-Search CodeIterative ApproachRecursive ApproachYou Can Read My Other Discussions Here ⬇️TopicLinkTopicLinkIntroudction to GraphsLinkGraph TerminologyLinkGraph Traversal (BFS)Link--
+
+--- Tags ---
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Graph Theory (graph) [TOPIC]
+  - Graph Algorithms (graph-algorithms) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: iZmrCqmK
+Title: how i solve problem on leetcode how can i approch a problem
+Slug: how-i-solve-problem-on-leetcode-how-can-dgu1n
+Article Type: DISCUSSION
+Posted: 2026-12-29 12:35:22 IST
+Updated: 2026-12-29 12:35:22 IST
+URL: https://leetcode.com/discuss/post/8666455/how-i-solve-problem-on-leetcode-how-can-dgu1n/
+Author: sSujeetVishwakarma
+
+--- Summary ---
+how i solve leetcode how i approach problem
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JkpIORlf
+Title: How Do You Approach a LeetCode Problem You Can't Solve?
+Slug: how-do-you-approach-a-leetcode-problem-y-t20j
+Article Type: DISCUSSION
+Posted: 2026-12-29 11:38:01 IST
+Updated: 2026-12-29 11:38:01 IST
+URL: https://leetcode.com/discuss/post/8666365/how-do-you-approach-a-leetcode-problem-y-t20j/
+Author: Shivam_Kashyap007
+
+--- Summary ---
+Hey LeetCoders!I've been practicing DSA in C++ and noticed something interesting.Sometimes understanding a problem is easy, but finding the optimal solution is challenging.I'm curious:1.How long do you attempt a problem before checking hints?
+2.Do yo
+
+--- Tags ---
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Jot2ru1X
+Title: Text Justification: count the minimum spaces before distributing the extra ones
+Slug: text-justification-count-the-minimum-spa-z77u
+Article Type: DISCUSSION
+Posted: 2026-12-29 09:33:14 IST
+Updated: 2026-12-29 09:33:14 IST
+URL: https://leetcode.com/discuss/post/8666233/text-justification-count-the-minimum-spa-z77u/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+The part of 68 that finally made it feel simple was separating two decisions that I kept mixing together.First, decide which words fit on the line. While packing greedily, I count each word plus the minimum single space it would need:len + words[j].l
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - LeetCode (leetcode) [COMPANY]
+  - Simulation (simulation) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mrSKNacR
+Title: AWS interview: Phone interview for L5 system development engineer
+Slug: aws-interview-phone-interview-for-l5-sys-5led
+Article Type: DISCUSSION
+Posted: 2026-12-29 06:55:51 IST
+Updated: 2026-12-29 06:55:51 IST
+URL: https://leetcode.com/discuss/post/8666136/aws-interview-phone-interview-for-l5-sys-5led/
+Author: hemesh1993
+
+--- Summary ---
+Hi All,I have received interview call from amazon for L5 system development engineer, does any one have idea what thinks do i need to focus more for phone interview coding and in loop interviews (one round is DSA).
+does these roles focus on arrays an
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oF3JVP92
+Title: Dsa guide 
+Slug: dsa-guide-by-saloniyee-acdd
+Article Type: DISCUSSION
+Posted: 2026-12-29 02:31:02 IST
+Updated: 2026-12-29 02:31:02 IST
+URL: https://leetcode.com/discuss/post/8666040/dsa-guide-by-saloniyee-acdd/
+Author: saloniyee
+
+--- Summary ---
+i am starting dsa , i did learn about it but i have forgotten some parts of it and havent done questions . how do i proceed ? i need to learn within 6 months so i can move to diff subjects .
+
+--- Tags ---
+  - beginner-dsa-preparation (beginner-dsa-preparation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1vLojZDU
+Title: Need Advice on Improving Problem-Solving Skills in LeetCode Contests
+Slug: need-advice-on-improving-problem-solving-wzta
+Article Type: DISCUSSION
+Posted: 2026-12-29 01:40:16 IST
+Updated: 2026-12-29 01:40:16 IST
+URL: https://leetcode.com/discuss/post/8666017/need-advice-on-improving-problem-solving-wzta/
+Author: KRISHNA_GARG18
+
+--- Summary ---
+Hi everyone!I'm regularly practicing LeetCode problems, but I still face difficulties while solving problems during contests.Sometimes, I can understand the problem statement but struggle to identify the correct approach or come up with an optimized
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JXvmorkS
+Title: Day 15 of My DSA Journey ....
+Slug: day-15-of-my-dsa-journey-by-pratappatra0-pze6
+Article Type: DISCUSSION
+Posted: 2026-12-29 00:07:13 IST
+Updated: 2026-12-29 00:07:13 IST
+URL: https://leetcode.com/discuss/post/8665922/day-15-of-my-dsa-journey-by-pratappatra0-pze6/
+Author: pratappatra078
+
+--- Summary ---
+Problem OverviewToday, I solved two problems on LeetCode:
+Minimum Lights to Illuminate a Road (3964)
+Top K Frequent Elements (347)
+The first problem took three approaches: brute force, interval merging, and then a linear solution with a Difference Ar
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Hash Table (hash-table) [TOPIC]
+  - Heap (Priority Queue) (heap-priority-queue) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+  - Prefix Sum (prefix-sum) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9vPrXaMp
+Title: Chained list slicing evaluates 
+Slug: chained-list-slicing-evaluates-by-loki74-0h5f
+Article Type: DISCUSSION
+Posted: 2026-12-28 23:23:09 IST
+Updated: 2026-12-28 23:23:09 IST
+URL: https://leetcode.com/discuss/post/8665870/chained-list-slicing-evaluates-by-loki74-0h5f/
+Author: Loki742
+
+--- Summary ---
+Chained list slicing evaluates strictly from left to right. Here is how the list transforms at each step ??
+l = [0, 1, 2, 3, 4, 5]
+print(l[::-1][2:5][::-1][1:3][::-1][1:2])
+Tell me what is o/p??
+
+--- Tags ---
+  - Python (python) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yFSfFsuc
+Title: DSE/ SP Infosys Preparation offcampus
+Slug: dse-sp-infosys-preparation-offcampus-by-0fkj3
+Article Type: DISCUSSION
+Posted: 2026-12-28 23:13:27 IST
+Updated: 2026-12-28 23:20:01 IST
+URL: https://leetcode.com/discuss/post/8665857/dse-sp-infosys-preparation-offcampus-by-0fkj3/
+Author: H_kiran
+
+--- Summary ---
+Hey All, 2026 batch here:
+I would like to ask for some suggestions for first coding round Infosys(to be conducted on 10th Jan).
+Like I understand first Q would be from fundamentals chapters.
+Yet any suggestions are welcome.
+Any share if there is good
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GrggkqbD
+Title: Compensation | Software Engineer III ML | Google 
+Slug: compensation-software-engineer-iii-ml-go-5qlg
+Article Type: DISCUSSION
+Posted: 2026-12-28 22:35:27 IST
+Updated: 2026-12-28 22:39:56 IST
+URL: https://leetcode.com/discuss/post/8665790/compensation-software-engineer-iii-ml-go-5qlg/
+Author: 
+
+--- Summary ---
+🎓 Candidate Profile
+Education: B.E. from Tier 1 college
+Years of Experience: 5 YOE
+Prior Experience: Data Scientist
+Prior Compensation: ~₹35 LPA total (₹29.7L fixed)
+📅 Offer Details
+Date of Offer: October 2026
+Company: Google
+Title: Software Engineer
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Data Science (data-science) [COMPANY]
+  - Machine Learning Engineer (machine-learning-engineer) []
+  - Compensation (compensation) []
+  - Interview (interview) []
+  - SDE-3 (sde-3-3) []
+  - computer science (computer-science-2) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 19UWrLS8
+Title: Looking for a Study Partner (5+ YOE Java Backend) – Deep-Dive Java, JVM, Multithreading, HLD & LLD
+Slug: looking-for-a-study-partner-5-yoe-java-b-3yvq
+Article Type: DISCUSSION
+Posted: 2026-12-28 22:13:10 IST
+Updated: 2026-12-28 22:13:10 IST
+URL: https://leetcode.com/discuss/post/8665747/looking-for-a-study-partner-5-yoe-java-b-3yvq/
+Author: deepak061998
+
+--- Summary ---
+Hi everyone,
+I’m a Java backend engineer with ~7 years of experience preparing for my next switch, and I’m looking for 1–2 serious study partners (ideally 5+ YOE in Java) who are on a similar timeline.My Study Roadmap:
+• Phase 1 (Core & Advanced Java
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cskNdOia
+Title: Google | Hiring Manager Round | Internal Tooling | SWE III ML | Bengaluru
+Slug: google-hiring-manager-round-internal-too-ein3
+Article Type: DISCUSSION
+Posted: 2026-12-28 22:11:24 IST
+Updated: 2026-12-28 22:36:50 IST
+URL: https://leetcode.com/discuss/post/8665745/google-hiring-manager-round-internal-too-ein3/
+Author: 
+
+--- Summary ---
+System Design (ML): Scale a Monolithic Financial Agent POC to Production Multi-Agent — P95 < 4sSharing a system design question I was asked in a team-matching round for an SWE-3 ML role.Problem StatementYou're reviewing a Proof of Concept implementat
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Data Science (data-science) [COMPANY]
+  - System Design (system-design) []
+  - Machine Learning Engineer (machine-learning-engineer) []
+  - Bengaluru (bengaluru) []
+  - Interview (interview) []
+  - system-design (system-design-2) []
+  - SDE-3 (sde-3-3) []
+  - applied scientist (applied-scientist-2) []
+  - computer science (computer-science-2) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cqQeHX2B
+Title: LeetCompanion(A MVP different than what leetcodemobile app does)
+Slug: leetcompaniona-mvp-different-than-what-l-bwb6
+Article Type: DISCUSSION
+Posted: 2026-12-28 20:58:03 IST
+Updated: 2026-12-28 20:58:03 IST
+URL: https://leetcode.com/discuss/post/8665652/leetcompaniona-mvp-different-than-what-l-bwb6/
+Author: srinathsk212007
+
+--- Summary ---
+🎉 New Year, New Goals, New Coding Journey! 🚀Hey everyone!As we step into 2027, many of us are setting new goals — solving more DSA problems, improving our problem-solving skills, participating in contests, and staying consistent.To make that journey
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Go3zEYl1
+Title: Understanding the Two Pointer Approach | Container With Most Water (Java)
+Slug: understanding-the-two-pointer-approach-c-mlgw
+Article Type: DISCUSSION
+Posted: 2026-12-28 20:56:15 IST
+Updated: 2026-12-28 20:56:15 IST
+URL: https://leetcode.com/discuss/post/8665646/understanding-the-two-pointer-approach-c-mlgw/
+Author: Ritesh_codex
+
+--- Summary ---
+Today I solved LeetCode 11 - Container With Most Water using the Two Pointer approach.Initially, I thought of using two nested loops to check every possible pair of lines. That would give me O(n²) time complexity.The interesting part was figuring out
+
+--- Tags ---
+  - Algorithm (algorithm) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4MSNi8Oe
+Title: 💡 Problem of the Day – 3964: Minimum Lights
+
+Solved today's problem using Python
+Slug: problem-of-the-day-3964-minimum-lights-s-94ng
+Article Type: DISCUSSION
+Posted: 2026-12-28 20:49:49 IST
+Updated: 2026-12-28 20:49:49 IST
+URL: https://leetcode.com/discuss/post/8665634/problem-of-the-day-3964-minimum-lights-s-94ng/
+Author: Tyagi_Uday
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: L3dCIyQ5
+Title: Confused about how Hash Map works in Two Sum: 
+Slug: confused-about-how-hash-map-works-in-two-xh0k
+Article Type: DISCUSSION
+Posted: 2026-12-28 20:32:54 IST
+Updated: 2026-12-28 20:32:54 IST
+URL: https://leetcode.com/discuss/post/8665604/confused-about-how-hash-map-works-in-two-xh0k/
+Author: AnkitaCodes7
+
+--- Summary ---
+I'm trying to understand the HashMap approach for the Two Sum problem in C++, and I'm getting a bit confused about how the map stores and checks values during the loop.Here is the code I'm studying:
+
+--- Tags ---
+  - C++ (cpp) []
+  - HasMap (hasmap-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 89v7mLz7
+Title: 3964 – Minimum Lights to Illuminate a Road.
+Slug: 3964-minimum-lights-to-illuminate-a-road-d3ev
+Article Type: DISCUSSION
+Posted: 2026-12-28 20:15:39 IST
+Updated: 2026-12-28 20:15:39 IST
+URL: https://leetcode.com/discuss/post/8665570/3964-minimum-lights-to-illuminate-a-road-d3ev/
+Author: Loki742
+
+--- Summary ---
+Applied a combination of Difference Array and Greedy Algorithm to achieve an optimal O(n) time complexity and O(n) space complexity.
+Another step forward in strengthening algorithmic thinking and problem-solving skills.
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: x3Joruy8
+Title: tuple(arr) just so lru_cache stops complaining
+Slug: tuplearr-just-so-lru_cache-stops-complai-q7rw
+Article Type: DISCUSSION
+Posted: 2026-12-28 19:20:13 IST
+Updated: 2026-12-28 19:20:13 IST
+URL: https://leetcode.com/discuss/post/8665499/tuplearr-just-so-lru_cache-stops-complai-q7rw/
+Author: sakibemon
+
+--- Summary ---
+was doing a recursion + memo thing today and slapped @lru_cache on it without thinking. function takes a list slice. TypeError: unhashable type: 'list'. of course.so now i'm converting to tuple at every call, tuple(arr[i:]) and it works but it feels
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3kW7AuYS
+Title: Passing Sample Test Cases Doesn't Mean Your Solution Is Correct
+Slug: passing-sample-test-cases-doesnt-mean-yo-p2qo
+Article Type: DISCUSSION
+Posted: 2026-12-28 17:28:40 IST
+Updated: 2026-12-28 17:28:40 IST
+URL: https://leetcode.com/discuss/post/8665376/passing-sample-test-cases-doesnt-mean-yo-p2qo/
+Author: UzairArain
+
+--- Summary ---
+One of the most important lessons in competitive programming is this:A solution that passes sample test cases can still fail on hidden test cases.When solving problems on LeetCode, I try to think beyond the examples provided in the problem statement.
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: eWeuzL7m
+Title: Hello Leetcoders
+Slug: hello-leetcoders-by-chaitanya_kadam-ooyk
+Article Type: DISCUSSION
+Posted: 2026-12-28 16:31:13 IST
+Updated: 2026-12-28 16:31:13 IST
+URL: https://leetcode.com/discuss/post/8665312/hello-leetcoders-by-chaitanya_kadam-ooyk/
+Author: chaitanya_kadam
+
+--- Summary ---
+hey new here want to learn dsa in depth started doing it pattern wise just wanted to know which patterns to approach first and which later if anybody could help that would be great
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner (beginner) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Wq8eq4yz
+Title: [Study Guide] Stop Grinding Randomly: How to Spot Any DSA Pattern
+Slug: study-guide-stop-grinding-randomly-how-t-d2nb
+Article Type: DISCUSSION
+Posted: 2026-12-28 15:45:54 IST
+Updated: 2026-12-28 15:45:54 IST
+URL: https://leetcode.com/discuss/post/8665258/study-guide-stop-grinding-randomly-how-t-d2nb/
+Author: jesica_leet
+
+--- Summary ---
+Category: Study Guide
+Tags: DSA, Interview Prep, Patterns, Algorithms, Beginner Friendly
+Many developers hit a wall after solving 200+ LeetCode problems because they memorize individual solutions instead of learning pattern recognition.
+When you read
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner (beginner) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: c1fXPH6B
+Title: Disappointed with Immunito ai interview !! after round-1
+Slug: disappointed-with-immunito-ai-interview-87c8y
+Article Type: DISCUSSION
+Posted: 2026-12-28 15:42:36 IST
+Updated: 2026-12-28 15:44:40 IST
+URL: https://leetcode.com/discuss/post/8665255/disappointed-with-immunito-ai-interview-87c8y/
+Author: Yashas007
+
+--- Summary ---
+Recently I was invited for an interview for the SDE intern role @immunito.ai and told i would have 2 rounds. round 1 would be technical and round 2 with the CEO/CFO.round 1- I was given a medium to Hard level Binary tree DSA Problem(TOPICS: binary tr
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
