@@ -1,0 +1,670 @@
+LeetCode Discuss - Latest 28 Articles
+Fetched on: 2026-12-30 15:15:48 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hmTg7kTv
+Title: Pulang | Interview Experience | 5+ YOE | Rejected
+Slug: pulang-interview-experience-5-yoe-reject-o4aw
+Article Type: DISCUSSION
+Posted: 2026-12-30 14:33:14 IST
+Updated: 2026-12-30 14:33:14 IST
+URL: https://leetcode.com/discuss/post/8667989/pulang-interview-experience-5-yoe-reject-o4aw/
+Author: sahilsohal
+
+--- Summary ---
+Experience: 5+ years
+Round: Technical – DSA
+Final Verdict: RejectedI recently interviewed at Pulang. The technical round primarily focused on data structures, algorithms, and problem-solving skills.Questions Asked1. Jump Game II – MediumGiven an inte
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YXkiq94R
+Title: # Minimum Window Substring: grow until valid, then shrink until it breaks
+Slug: minimum-window-substring-grow-until-vali-4g8r
+Article Type: DISCUSSION
+Posted: 2026-12-30 13:53:23 IST
+Updated: 2026-12-30 13:53:23 IST
+URL: https://leetcode.com/discuss/post/8667933/minimum-window-substring-grow-until-vali-4g8r/
+Author: sambuff
+
+--- Summary ---
+The part that made it click was splitting two decisions I kept mixing up: is my window valid, and can I make it smaller?So I only do two moves. Grow right until missing == 0. Then shrink left while it stays 0, and save the window if it is the shortes
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - question (question-3) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qU39pGXQ
+Title: LeadSquared Interview Experience | Lead / Senior Software Engineer | 5+ YOE | December 2026
+Slug: leadsquared-interview-experience-lead-se-k6cy
+Article Type: DISCUSSION
+Posted: 2026-12-30 13:00:27 IST
+Updated: 2026-12-30 13:00:27 IST
+URL: https://leetcode.com/discuss/post/8667866/leadsquared-interview-experience-lead-se-k6cy/
+Author: sahilsohal
+
+--- Summary ---
+Experience: 5+ years
+Location: Bengaluru, India
+Total Rounds: 3
+Interview Mode: Virtual
+Status: Awaiting final feedbackRound 1 – Live Coding and Technical DiscussionDuration: Approximately 45 minutesThe interviewer started with a discussion about my
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: m5g1WWX3
+Title: Day 133 of My DSA Journey | Number of Ways to Rearrange Sticks With K Sticks Visible
+Slug: day-133-of-my-dsa-journey-number-of-ways-mnug
+Article Type: DISCUSSION
+Posted: 2026-12-30 12:54:13 IST
+Updated: 2026-12-30 12:54:13 IST
+URL: https://leetcode.com/discuss/post/8667854/day-133-of-my-dsa-journey-number-of-ways-mnug/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on finding the number of ways to arrange n sticks of different heights so that exactly k sticks are visible when viewed from the left.The key idea is to use Dynamic Programming with Combinatorics. We build the arrangements by con
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Combinatorics (combinatorics) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kxnZUgMM
+Title: Finding a partner for my journey in c and dsa and leetcode
+Slug: finding-a-partner-for-my-journey-in-c-an-su1p
+Article Type: DISCUSSION
+Posted: 2026-12-30 11:36:21 IST
+Updated: 2026-12-30 11:36:21 IST
+URL: https://leetcode.com/discuss/post/8667720/finding-a-partner-for-my-journey-in-c-an-su1p/
+Author: 
+
+--- Summary ---
+Looking for C Programming / DSA Study Partners! Hey everyone! I'm a beginner programmer currently learning C and planning to move towards DSA and LeetCode. I'm looking for fellow beginners who are interested in: - Practising coding problems together.
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 10lm91aU
+Title: two pointer technique 
+Slug: two-pointer-technique-by-___gufran-pszb
+Article Type: DISCUSSION
+Posted: 2026-12-30 10:29:35 IST
+Updated: 2026-12-30 10:29:35 IST
+URL: https://leetcode.com/discuss/post/8667632/two-pointer-technique-by-___gufran-pszb/
+Author: ___gufran___
+
+--- Summary ---
+The Two-Pointers Technique is a simple yet powerful strategy where you use two indices (pointers) that traverse a data structure - such as an array, list, or string - either toward each other or in the same direction to solve problems more efficientl
+
+--- Tags ---
+  - Two Pointers (two-pointers) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: C35XVixT
+Title: Find the Second Largest Element
+Slug: find-the-second-largest-element-by-54pxb-43wl
+Article Type: DISCUSSION
+Posted: 2026-12-30 10:24:58 IST
+Updated: 2026-12-30 10:24:58 IST
+URL: https://leetcode.com/discuss/post/8667629/find-the-second-largest-element-by-54pxb-43wl/
+Author: 54PxbGgU9k
+
+--- Summary ---
+Problem StatementGiven an integer array nums, find the second-largest distinct element in the array.If a second-largest distinct element does not exist, return -1.Example 1
+Input: nums = [12, 35, 1, 10, 34, 1]
+Output: 34Explanation: The largest eleme
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: uZdnpQj4
+Title: Looking for a Study Partner
+Slug: looking-for-a-study-partner-by-arshadshi-rd5r
+Article Type: DISCUSSION
+Posted: 2026-12-30 10:07:38 IST
+Updated: 2026-12-30 10:08:40 IST
+URL: https://leetcode.com/discuss/post/8667611/looking-for-a-study-partner-by-arshadshi-rd5r/
+Author: arshadshirgave18
+
+--- Summary ---
+Looking for a Study Partner for Job Switch Preparation! 🚀 I'm currently preparing for a job switch and looking for someone who's on a similar journey and would like to study together. A little about my current progress: - Completed Striver's SDE 180 
+
+--- Tags ---
+  - Career (career) []
+  - Job Switch (job-switch-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: njfMUM64
+Title: Edit Distance: dp[i-1][j-1] is replace, but only pay for it when characters differ
+Slug: edit-distance-dpi-1j-1-is-replace-but-on-irqe
+Article Type: DISCUSSION
+Posted: 2026-12-30 09:31:50 IST
+Updated: 2026-12-30 09:31:50 IST
+URL: https://leetcode.com/discuss/post/8667572/edit-distance-dpi-1j-1-is-replace-but-on-irqe/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+The part of 72 that took me a moment was not the table itself, it was keeping the three neighbours straight.I define dp[i][j] as the minimum operations to convert the first i characters of word1 into the first j characters of word2. From there, each
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - LeetCode (leetcode) [COMPANY]
+  - Algorithm (algorithm) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TgvXwOEi
+Title: Airbnb OA Interview experience
+Slug: airbnb-oa-interview-experience-by-anonym-4x16
+Article Type: DISCUSSION
+Posted: 2026-12-30 09:00:51 IST
+Updated: 2026-12-30 09:00:51 IST
+URL: https://leetcode.com/discuss/post/8667551/airbnb-oa-interview-experience-by-anonym-4x16/
+Author: 
+
+--- Summary ---
+I received a CodeSignal email for the Industry Coding Assessment from Airbnb.
+There is no information on what sort of questions will be asked, LLD or DSA style.If anyone has attempted it, I would love to know what your experience was like and what ki
+
+--- Tags ---
+  - Airbnb (airbnb) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rJAuXyzr
+Title: Coding interview prep: company tags are for the last week, not the first
+Slug: coding-interview-prep-company-tags-are-f-2dpv
+Article Type: DISCUSSION
+Posted: 2026-12-30 05:29:50 IST
+Updated: 2026-12-30 05:29:50 IST
+URL: https://leetcode.com/discuss/post/8667423/coding-interview-prep-company-tags-are-f-2dpv/
+Author: Harold-Z
+
+--- Summary ---
+Background: senior software engineer, 150+ interviews run, and I mentor people preparing for theirs. I also built a site that tracks reported interview questions across 68 companies, so I'm not against question lists. I'm against how people use them.
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: zNjnnjVK
+Title: After 150+ interviews, the system design mistakes I keep seeing
+Slug: after-150-interviews-the-system-design-m-auwq
+Article Type: DISCUSSION
+Posted: 2026-12-30 05:29:12 IST
+Updated: 2026-12-30 05:29:12 IST
+URL: https://leetcode.com/discuss/post/8667422/after-150-interviews-the-system-design-m-auwq/
+Author: Harold-Z
+
+--- Summary ---
+Background: senior software engineer, 150+ interviews run, and I mentor people preparing for theirs. I also built a system design prep site, so I've read a lot of answers to the same questions.Most people who do badly know enough. They just can't def
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 8
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EerB1jGQ
+Title: Your solved count won't save you in a coding interview
+Slug: your-solved-count-wont-save-you-in-a-cod-2nq0
+Article Type: DISCUSSION
+Posted: 2026-12-30 05:28:35 IST
+Updated: 2026-12-30 05:28:35 IST
+URL: https://leetcode.com/discuss/post/8667421/your-solved-count-wont-save-you-in-a-cod-2nq0/
+Author: Harold-Z
+
+--- Summary ---
+Background: senior software engineer, 150+ interviews run, and I mentor people preparing for theirs. I also built an interview prep site with a coding patterns track.People tell me they've solved 300 problems and still freeze on a new one. I don't th
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: dlkX36qg
+Title: Amazon | SDE-1 | Software Development Engineer | India | 2026 | No Final Update
+Slug: amazon-sde-1-software-development-engine-s7i3
+Article Type: DISCUSSION
+Posted: 2026-12-30 03:07:04 IST
+Updated: 2026-12-30 03:07:04 IST
+URL: https://leetcode.com/discuss/post/8667384/amazon-sde-1-software-development-engine-s7i3/
+Author: 
+
+--- Summary ---
+🚀 Amazon SDE-1 Interview ExperienceExperience: ~1.5 Years
+Current Role: Software Developer, Product-Based Company, India
+Education: B.Tech, IT, Tier 3, India
+Current Compensation: ₹19 LPA FixedApplication ProcessI started by cold messaging 40+ Amazon
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+  - SDE-1 (sde-1-3) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CJW2Fqqj
+Title: Paytm | Senior Software Engineer (Backend) | India | 2026 | Process on Hold
+Slug: paytm-senior-software-engineer-backend-i-yun4
+Article Type: DISCUSSION
+Posted: 2026-12-30 03:04:25 IST
+Updated: 2026-12-30 03:04:25 IST
+URL: https://leetcode.com/discuss/post/8667382/paytm-senior-software-engineer-backend-i-yun4/
+Author: Kaptaan__
+
+--- Summary ---
+🚀 Paytm SSE (SDE-2) Interview ExperienceExperience: ~1.5 Years
+Current Role: Software Developer, Product-Based Company, India
+Education: B.Tech, IT, Tier 3, India
+Current Compensation: ₹19 LPA FixedApplication ProcessA recruiter from Paytm reached ou
+
+--- Tags ---
+  - Paytm (paytm) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GnxxIG6J
+Title: Swiggy | SDE 1 | Software Engineer | India | 2026 | Process on Hold
+Slug: swiggy-sde-1-software-engineer-india-202-l4sq
+Article Type: DISCUSSION
+Posted: 2026-12-30 03:01:48 IST
+Updated: 2026-12-30 03:03:29 IST
+URL: https://leetcode.com/discuss/post/8667379/swiggy-sde-1-software-engineer-india-202-l4sq/
+Author: 
+
+--- Summary ---
+🚀 Swiggy SDE 1 Interview ExperienceExperience: ~1.5 Years
+Current Role: Software Developer, Product-Based Company, India
+Education: B.Tech, IT, Tier 3, India
+Current Compensation: ₹19 LPA FixedApplication ProcessApplied for the SDE 1 role through Swi
+
+--- Tags ---
+  - Swiggy (swiggy) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+  - SDE-1 (sde-1-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EltxDg8M
+Title: : Pronto | Bengaluru |  EM | System Design | DEC 2026 | Rejected
+Slug: pronto-bengaluru-em-system-design-dec-20-j30y
+Article Type: DISCUSSION
+Posted: 2026-12-30 00:51:00 IST
+Updated: 2026-12-30 00:56:10 IST
+URL: https://leetcode.com/discuss/post/8667302/pronto-bengaluru-em-system-design-dec-20-j30y/
+Author: 
+
+--- Summary ---
+Question: Design a multi-tenant feature flag platform.Millions of evaluations per second
+Rules can target users based on attributes
+Changes need to propagate globally within secondsTopics worth preparing: local evaluation in the SDK, streaming update
+
+--- Tags ---
+  - System Design (system-design) []
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RaA8Zbc3
+Title: Need a 6-Month Roadmap to Crack Google SDE-1 / SDE Internship -Seeking Guidance from Experienced Eng
+Slug: need-a-6-month-roadmap-to-crack-google-s-b8cr
+Article Type: DISCUSSION
+Posted: 2026-12-30 00:14:21 IST
+Updated: 2026-12-30 00:15:40 IST
+URL: https://leetcode.com/discuss/post/8667266/need-a-6-month-roadmap-to-crack-google-s-b8cr/
+Author: Sairam_Lalgudi
+
+--- Summary ---
+Hi everyone!I'm a final-year B.Tech Computer Science student (8th semester), graduating in 2027. My long-term goal is to join Google as an SDE-1, ideally targeting the 2027 hiring cycle. If getting an SDE-1 role directly isn't realistic within the ne
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Career (career) []
+  - DSA (dsa) []
+  - Resume Screening (resume-screening) []
+  - Open Source Project (open-source-project) []
+  - projects (projects-2) []
+  - SDE-1 (sde-1-3) []
+  - roadmap (roadmap-2) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QzZ2uH4j
+Title: is it necessary to do cp for good product based companies?
+Slug: is-it-necessary-to-do-cp-for-good-produc-iqca
+Article Type: DISCUSSION
+Posted: 2026-12-29 23:08:00 IST
+Updated: 2026-12-29 23:08:00 IST
+URL: https://leetcode.com/discuss/post/8667176/is-it-necessary-to-do-cp-for-good-produc-iqca/
+Author: 
+
+--- Summary ---
+i mean dsa in leetcode is enough or do i need to do something more than that, like codeforces.I am currently specialist(1401) in cf but now i am not finding any interest and focus on it. I had solved around 400 ques from 800 to 1300 difficultyplease
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1lCNZRkW
+Title: CertifyOS - India | SDE3 | Backend | 5 YOE | What compensation should I expect?
+Slug: certifyos-sde3-backend-5-yoe-what-compen-upni
+Article Type: DISCUSSION
+Posted: 2026-12-29 20:04:33 IST
+Updated: 2026-12-29 20:12:28 IST
+URL: https://leetcode.com/discuss/post/8666935/certifyos-sde3-backend-5-yoe-what-compen-upni/
+Author: 
+
+--- Summary ---
+Hi all,I've cleared the SDE3 interview at CertifyOS-India and I'm expecting an offer. I'd like to know what to expect before the compensation discussion.Role: SDE3, Backend
+Experience: 5 years, backend
+Current situation: Laid off from a tier 1 startu
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: w5qwNRPQ
+Title: Day 132 of My DSA Journey | Pascal's Triangle
+Slug: day-132-of-my-dsa-journey-pascals-triang-qcxu
+Article Type: DISCUSSION
+Posted: 2026-12-29 19:44:16 IST
+Updated: 2026-12-29 19:44:16 IST
+URL: https://leetcode.com/discuss/post/8666916/day-132-of-my-dsa-journey-pascals-triang-qcxu/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on generating the first numRows of Pascal's Triangle, where each number is calculated using the two numbers directly above it.The key idea is to use ArrayList and Dynamic Programming. We start by creating the first row containing
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: xkrI8esv
+Title: Problem 3530 (Hard) !!
+Slug: problem-3530-hard-by-loki742-879j
+Article Type: DISCUSSION
+Posted: 2026-12-29 19:16:54 IST
+Updated: 2026-12-29 19:16:54 IST
+URL: https://leetcode.com/discuss/post/8666888/problem-3530-hard-by-loki742-879j/
+Author: Loki742
+
+--- Summary ---
+My first approach was sorting the scores, but it failed when DAG dependencies came into play.
+The breakthrough? Bitmask DP + Topological Sorting.
+Lesson learned: Don't just optimize the answer; respect the constraints!
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Topological Sort (topological-sort) [TOPIC]
+  - Bitmask (bitmask) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qyekyyD1
+Title: Aspiring Java Full Stack Developer | Looking to Learn, Connect & Collaborate!
+Slug: aspiring-java-full-stack-developer-looki-5lrc
+Article Type: DISCUSSION
+Posted: 2026-12-29 18:23:49 IST
+Updated: 2026-12-29 18:23:49 IST
+URL: https://leetcode.com/discuss/post/8666836/aspiring-java-full-stack-developer-looki-5lrc/
+Author: mirani09
+
+--- Summary ---
+Hey everyone!I'm aspiring to become a Java Full Stack Developer and would love to connect with people on a similar journey!Looking for tips, guidance, learning resources, and project ideas from those with experience in this field. Also open to collab
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KaqtbI2b
+Title: [Wells Fargo] Interview Experience – [Software Engineer - Java] – [2026]
+Slug: wells-fargo-interview-experience-softwar-ipm4
+Article Type: DISCUSSION
+Posted: 2026-12-29 18:09:05 IST
+Updated: 2026-12-29 18:09:05 IST
+URL: https://leetcode.com/discuss/post/8666818/wells-fargo-interview-experience-softwar-ipm4/
+Author: 
+
+--- Summary ---
+[Wells Fargo] Interview Experience – [Software Engineer - Java] – [2026]
+Experience: [2.1 Years]Job Role: [Software Engineer - Java]
+Interview Mode: [Virtual & Onsite]
+Number of Rounds: [3]Online Assessment
+HackerRank : 1 Coding Question + 4 MCQsInte
+
+--- Tags ---
+  - Wells Fargo (wells-fargo) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: kgt8OfXG
+Title: zip just stopped early and i blamed my loop for 20 minutes
+Slug: zip-just-stopped-early-and-i-blamed-my-l-8947
+Article Type: DISCUSSION
+Posted: 2026-12-29 17:09:05 IST
+Updated: 2026-12-29 17:09:05 IST
+URL: https://leetcode.com/discuss/post/8666769/zip-just-stopped-early-and-i-blamed-my-l-8947/
+Author: sakibemon
+
+--- Summary ---
+was pairing up two lists in a problem today, one from input and one i built myself. output kept missing the last pair.turns out my built list was one short because of an off by one somewhere else, and zip didn't care at all. it just stops at the shor
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nMwFPh04
+Title: Google | SWE II | Software Engineer | India | July - Aug 2026 | Rejected
+Slug: google-swe-ii-software-engineer-india-20-7rdo
+Article Type: DISCUSSION
+Posted: 2026-12-29 16:01:42 IST
+Updated: 2026-12-30 03:15:21 IST
+URL: https://leetcode.com/discuss/post/8666709/google-swe-ii-software-engineer-india-20-7rdo/
+Author: 
+
+--- Summary ---
+🚀 Google SWE II Interview ExperienceExperience: ~1.5 Years
+Current Role: Software Developer, Product-Based Company, India
+Education: B.Tech, IT, Tier 3, India
+Current Compensation: ₹19 LPA Fixed📝 Application
+One of my friends was contacted by a Googl
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+  - SWE-II  (swe-ii-2) []
+  - SDE-1 (sde-1-3) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cqlF4R7j
+Title: Rippling | SDE 1 | Software Engineer | India | April - July 2026 | Reject
+Slug: rippling-sde-1-software-engineer-india-a-aitz
+Article Type: DISCUSSION
+Posted: 2026-12-29 15:44:50 IST
+Updated: 2026-12-30 03:13:54 IST
+URL: https://leetcode.com/discuss/post/8666693/rippling-sde-1-software-engineer-india-a-aitz/
+Author: 
+
+--- Summary ---
+🚀 Rippling SDE 1 Interview ExperienceExperience: ~1.5 Years
+Current Role: Software Developer, Product-Based Company, India
+Education: B.Tech, IT, Tier 3, India
+Current Compensation: 19L Fixed📝 Application
+Applied for the SDE 1 role at Rippling on 6 A
+
+--- Tags ---
+  - Rippling (rippling) [COMPANY]
+  - India (india) []
+  - Interview (interview) []
+  - SDE-1 (sde-1-3) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lknSVEUA
+Title: Meta Production Engineer (PE) Interview Prep — Python, Linux & Networking
+Slug: meta-production-engineer-pe-interview-pr-dl5q
+Article Type: DISCUSSION
+Posted: 2026-12-29 14:58:20 IST
+Updated: 2026-12-29 17:15:27 IST
+URL: https://leetcode.com/discuss/post/8666633/meta-production-engineer-pe-interview-pr-dl5q/
+Author: harryg110
+
+--- Summary ---
+You’re on call. Users in one region say search is slow. The dashboard shows 18% CPU and almost no HTTP errors. A teammate wants to restart both servers.What would you check before saying yes?If you’re preparing for a Meta Production Engineer intervie
+
+--- Tags ---
+  - Meta (facebook) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
