@@ -1,0 +1,1011 @@
+LeetCode Discuss - Latest 46 Articles
+Fetched on: 2026-12-31 15:16:38 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fJ99Raga
+Title: Looking for Referral | 4 Years of Experience | Java Full Stack / AI Engineer
+Slug: looking-for-referral-4-years-of-experien-y4je
+Article Type: DISCUSSION
+Posted: 2026-12-31 15:00:18 IST
+Updated: 2026-12-31 15:00:18 IST
+URL: https://leetcode.com/discuss/post/8669576/looking-for-referral-4-years-of-experien-y4je/
+Author: Ashish__Jain
+
+--- Summary ---
+Hi Everyone!I'm currently exploring new opportunities and would really appreciate your help with referrals.I have 4 years of professional experience in software development and am looking for opportunities in:
+Java Full Stack Developer
+Backend Java D
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: b0lXbVxi
+Title: hi im new in leedcod but I have knowledge about so hi friend
+Slug: hi-im-new-in-leedcod-but-i-have-knowledg-d8x4
+Article Type: DISCUSSION
+Posted: 2026-12-31 14:53:50 IST
+Updated: 2026-12-31 14:53:50 IST
+URL: https://leetcode.com/discuss/post/8669564/hi-im-new-in-leedcod-but-i-have-knowledg-d8x4/
+Author: varad_x
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: NAHBS4ds
+Title: Amazon Science Intern (Jan 2027) Online Assessment Questions
+Slug: amazon-science-intern-jan-2027-online-as-mkt7
+Article Type: DISCUSSION
+Posted: 2026-12-31 14:50:14 IST
+Updated: 2026-12-31 14:50:14 IST
+URL: https://leetcode.com/discuss/post/8669557/amazon-science-intern-jan-2027-online-as-mkt7/
+Author: Siddd25
+
+--- Summary ---
+Question 1: Find Maximum Number of Subjects Passed
+Problem Statement
+A student is taking n subjects. You are given two integer arrays of length n:answered[i]: the number of questions the student has already answered correctly in subject i.needed[i]:
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+  - amazonintern (amazonintern-2) []
+  - Internship (internship-3) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 8HYQVhW9
+Title: trie node as dict or [None]*26, i keep picking dict and feeling lazy
+Slug: trie-node-as-dict-or-none26-i-keep-picki-wsum
+Article Type: DISCUSSION
+Posted: 2026-12-31 14:47:08 IST
+Updated: 2026-12-31 14:47:08 IST
+URL: https://leetcode.com/discuss/post/8669553/trie-node-as-dict-or-none26-i-keep-picki-wsum/
+Author: sakibemon
+
+--- Summary ---
+doing a trie again today and i always write children = {} without thinking. it's easy, works for any character, no ord(c) - 97 everywhere.but then i look at other solutions and half of them use a list of 26 and it feels like the "proper" way. for low
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: bkdTDiYL
+Title: HELP !!
+Slug: help-by-mithunsudo-i563
+Article Type: DISCUSSION
+Posted: 2026-12-31 13:30:07 IST
+Updated: 2026-12-31 13:30:07 IST
+URL: https://leetcode.com/discuss/post/8669446/help-by-mithunsudo-i563/
+Author: Mithunsudo
+
+--- Summary ---
+What is the correct order for learning ∗∗DSA∗∗
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner (beginner) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mQcc4uJE
+Title: Where to Begin
+Slug: where-to-begin-by-routeclause-e637
+Article Type: DISCUSSION
+Posted: 2026-12-31 13:28:17 IST
+Updated: 2026-12-31 13:28:17 IST
+URL: https://leetcode.com/discuss/post/8669440/where-to-begin-by-routeclause-e637/
+Author: RouteClause
+
+--- Summary ---
+I'm new to coding (literally never coded a single time in my life [besides ladder logic]). I work in industrial automation and controls. My friend suggested I should hop on here as a way to satisfy my desire for knowledge and to pass time. Where do I
+
+--- Tags ---
+  - beginner (beginner) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WtkPJdz4
+Title: How to efficiently check if n! is divisible by m?
+Slug: how-to-efficiently-check-if-n-is-divisib-7v7a
+Article Type: DISCUSSION
+Posted: 2026-12-31 12:30:43 IST
+Updated: 2026-12-31 12:30:43 IST
+URL: https://leetcode.com/discuss/post/8669369/how-to-efficiently-check-if-n-is-divisib-7v7a/
+Author: shreyank001
+
+--- Summary ---
+Given two positive integers n and m, how can we efficiently determine whether n! is divisible by m, without explicitly calculating the factorial?Constraints:1 ≤ n ≤ 10¹⁴Examples:n = 5, m = 12 → Truen = 5, m = 7 → FalseIs there an efficient mathematic
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Number Theory (number-theory) [TOPIC]
+  - Algorithm (algorithm) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 5VsF6CX3
+Title: Minimum Cost to Stabilize Array Segments
+Slug: minimum-cost-to-stabilize-array-segments-mkm8
+Article Type: DISCUSSION
+Posted: 2026-12-31 12:20:38 IST
+Updated: 2026-12-31 12:20:38 IST
+URL: https://leetcode.com/discuss/post/8669359/minimum-cost-to-stabilize-array-segments-mkm8/
+Author: kbhadauriya_
+
+--- Summary ---
+You are given an integer array nums and an integer k.An operation allows you to select any contiguous subarray of length exactly k and increase or decrease all its elements by 1.Your task is to find the minimum number of operations required to make e
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Sliding Window (sliding-window) [TOPIC]
+  - Prefix Sum (prefix-sum) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LVrL8XzW
+Title: Software Engineer | Pune | ~3.5 YOE | Java & Spring Boot
+Slug: software-engineer-pune-35-yoe-java-sprin-bwtz
+Article Type: DISCUSSION
+Posted: 2026-12-31 12:19:35 IST
+Updated: 2026-12-31 12:19:35 IST
+URL: https://leetcode.com/discuss/post/8669356/software-engineer-pune-35-yoe-java-sprin-bwtz/
+Author: arun_malviya
+
+--- Summary ---
+Education: B.Tech in Information Technology
+Years of Experience: ~3.5 years
+Prior Experience: Full-stack development, data engineering, and enterprise observability (Java, Spring Boot, React.js, Dynatrace, Kubernetes)
+Date of the Offer: 05 May 2023
+C
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: FxXIPcUN
+Title: Starting My C++ and DSA Journey in 2027 — Looking for Advice
+Slug: starting-my-c-and-dsa-journey-in-2027-lo-8ud1
+Article Type: DISCUSSION
+Posted: 2026-12-31 11:52:00 IST
+Updated: 2026-12-31 11:52:00 IST
+URL: https://leetcode.com/discuss/post/8669311/starting-my-c-and-dsa-journey-in-2027-lo-8ud1/
+Author: unk7v
+
+--- Summary ---
+I didn’t make much progress in 2026. During the last ten days of December, I started learning C++. Before that, I only knew a few basic concepts in C and C++.In 2027, I want to study consistently and improve my problem-solving skills. My goal for the
+
+--- Tags ---
+  - C++ (cpp) []
+  - DSA (dsa) []
+  - beginner (beginner) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mA8zWQIB
+Title: Nxt Gen Hand Gesture based navigation project. 
+Slug: nxt-gen-hand-gesture-based-navigation-pr-7wif
+Article Type: DISCUSSION
+Posted: 2026-12-31 10:56:26 IST
+Updated: 2026-12-31 10:56:26 IST
+URL: https://leetcode.com/discuss/post/8669239/nxt-gen-hand-gesture-based-navigation-pr-7wif/
+Author: atif_ney
+
+--- Summary ---
+GestureNav – Touchless Human–Computer Interaction SystemCheck out yourself -> GestureNav1. CoverGestureNav is an AI-powered, camera-based navigation system that enables users to interact with digital interfaces through natural hand gestures, reducing
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yiOTtPEa
+Title: My 2026 LeetCode Journey and Goals for 2027
+Slug: my-2026-leetcode-journey-and-goals-for-2-wlzr
+Article Type: DISCUSSION
+Posted: 2026-12-31 10:34:23 IST
+Updated: 2026-12-31 10:34:23 IST
+URL: https://leetcode.com/discuss/post/8669204/my-2026-leetcode-journey-and-goals-for-2-wlzr/
+Author: Dipak_1223
+
+--- Summary ---
+Hey everyone!As 2026 comes to an end, I wanted to share a little about my LeetCode journey.I'm a Full Stack Software & AI Engineer with around 2.5 years of industry experience. Alongside my full-time job, I've been consistently practicing DSA and imp
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Yv2HMAm4
+Title: Seeking a 4-Year Roadmap for BTech CSE: Skills, Internships & Placements from 1st Year (2nd Semester)
+Slug: seeking-a-4-year-roadmap-for-btech-cse-s-53xf
+Article Type: DISCUSSION
+Posted: 2026-12-31 10:23:34 IST
+Updated: 2026-12-31 10:23:34 IST
+URL: https://leetcode.com/discuss/post/8669183/seeking-a-4-year-roadmap-for-btech-cse-s-53xf/
+Author: mrawat23_
+
+--- Summary ---
+Hi everyone! I'm a BTech CSE (AI/ML) student, currently in my first year, second semester. I'm still figuring out how to plan my journey because I don't have a clear roadmap of what skills I should learn, when I should learn them, and what I should f
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZUYjQFYk
+Title: AWS interview for Solutions Architect role: Technical Screening
+Slug: aws-interview-for-solutions-architect-ro-xvq3
+Article Type: DISCUSSION
+Posted: 2026-12-31 10:21:05 IST
+Updated: 2026-12-31 10:21:05 IST
+URL: https://leetcode.com/discuss/post/8669178/aws-interview-for-solutions-architect-ro-xvq3/
+Author: 
+
+--- Summary ---
+I have a senior solutions architect technical screening coming up..In the email it says:Format: The interview will be competency-based, focused on Amazon's Leadership Principles.
+The interview is with a Principal Solutions Architect.how do I prep? an
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 13Bacyyd
+Title: Rubrik SWE OA - Double Cameras On(2027 Grad)
+Slug: rubrik-swe-oa-double-cameras-on2027-grad-7md5
+Article Type: DISCUSSION
+Posted: 2026-12-31 10:16:55 IST
+Updated: 2026-12-31 10:16:55 IST
+URL: https://leetcode.com/discuss/post/8669173/rubrik-swe-oa-double-cameras-on2027-grad-7md5/
+Author: 
+
+--- Summary ---
+Double Camera Proctoring was on - hence could not take the images.Initially - a sorted array is given to you - array ‘a’ is sorted if a[1]<=a[2]<=.........<=a[n] - Consider 1-based indexingIn 1 move select any (i,i+1) such that i+1<=n & a[i]<=a[i+1]
+
+--- Tags ---
+  - Rubrik (rubrik) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: JUTEwI1E
+Title: Sort Colors: why mid does not advance after swapping with hi
+Slug: sort-colors-why-mid-does-not-advance-aft-146i
+Article Type: DISCUSSION
+Posted: 2026-12-31 09:32:07 IST
+Updated: 2026-12-31 09:32:07 IST
+URL: https://leetcode.com/discuss/post/8669100/sort-colors-why-mid-does-not-advance-aft-146i/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+The part of Dutch National Flag that used to trip me up was the asymmetry: after swapping a 0, both lo and mid move, but after swapping a 2, only hi moves.It makes sense once I write the invariant down:
+[0, lo) are all 0s
+[lo, mid) are all 1s
+(hi, en
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Two Pointers (two-pointers) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+  - Algorithm (algorithm) []
+  - Data Structure (data-structure) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: N8OVKHC7
+Title: Do we have future? 
+Slug: do-we-have-future-by-nadabao-qbug
+Article Type: DISCUSSION
+Posted: 2026-12-31 08:23:05 IST
+Updated: 2026-12-31 08:23:05 IST
+URL: https://leetcode.com/discuss/post/8669052/do-we-have-future-by-nadabao-qbug/
+Author: nadabao
+
+--- Summary ---
+I've leetcoded for 10 years. 7 YOE in big tech with recent 3 years in GenAI infra field. I'm back to job market to seek for AI engineer opportunity. I'm seriously doubting if we'll still have job given the dramatic evolution speed of GenAI. AI will d
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: y3NAngm1
+Title: Final-year student: what to learn first, Excel, System Design or AI Agents/Automation?
+Slug: final-year-student-what-to-learn-first-e-xp0n
+Article Type: DISCUSSION
+Posted: 2026-12-31 07:06:41 IST
+Updated: 2026-12-31 07:06:41 IST
+URL: https://leetcode.com/discuss/post/8669011/final-year-student-what-to-learn-first-e-xp0n/
+Author: sonubuilds
+
+--- Summary ---
+Hi everyone,I'm a final-year CS student preparing for placements, and I can't decide what to learn first. I'd like your advice.My background
+750 problems solved on LeetCode this year, contest rating above 2100
+Languages: Java and Python
+Projects: a f
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lpK3ElLp
+Title: Final-year student: what to learn first, Excel, System Design or AI Agents/Automation?
+Slug: final-year-student-what-to-learn-first-e-7txp
+Article Type: DISCUSSION
+Posted: 2026-12-31 07:06:35 IST
+Updated: 2026-12-31 07:06:35 IST
+URL: https://leetcode.com/discuss/post/8669010/final-year-student-what-to-learn-first-e-7txp/
+Author: sonubuilds
+
+--- Summary ---
+Hi everyone,I'm a final-year CS student preparing for placements, and I can't decide what to learn first. I'd like your advice.My background
+750 problems solved on LeetCode this year, contest rating above 2100
+Languages: Java and Python
+Projects: a f
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9lpRi8oE
+Title: Small Python habits that clean up my LeetCode code
+Slug: small-python-habits-that-clean-up-my-lee-htpc
+Article Type: DISCUSSION
+Posted: 2026-12-31 06:41:12 IST
+Updated: 2026-12-31 06:41:12 IST
+URL: https://leetcode.com/discuss/post/8668999/small-python-habits-that-clean-up-my-lee-htpc/
+Author: Gabzk1
+
+--- Summary ---
+A few small Python habits like defaultdict, deque and heapq that make solutions easier to read under time pressure.
+
+--- Tags ---
+  - Python (python) [COMPANY]
+  - DSA (dsa) []
+  - tips (tips-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: VM5437gk
+Title: Two pointer patterns that are worth actually memorizing
+Slug: two-pointer-patterns-that-are-worth-actu-5n0l
+Article Type: DISCUSSION
+Posted: 2026-12-31 06:40:49 IST
+Updated: 2026-12-31 06:40:49 IST
+URL: https://leetcode.com/discuss/post/8668997/two-pointer-patterns-that-are-worth-actu-5n0l/
+Author: Gabzk1
+
+--- Summary ---
+Opposite ends for sorted arrays and pair sums, same direction for slow/fast pointer problems. The key is knowing what each pointer represents.
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Two Pointers (two-pointers) [TOPIC]
+  - DSA (dsa) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: VS7SpDzp
+Title: A DP routine that works for me: state, transition, base
+Slug: a-dp-routine-that-works-for-me-state-tra-gflm
+Article Type: DISCUSSION
+Posted: 2026-12-31 06:40:25 IST
+Updated: 2026-12-31 06:40:25 IST
+URL: https://leetcode.com/discuss/post/8668996/a-dp-routine-that-works-for-me-state-tra-gflm/
+Author: Gabzk1
+
+--- Summary ---
+Before writing any code I force myself to answer three questions: what does dp[i] mean, what is the last decision, and what is the base case.
+
+--- Tags ---
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - DSA (dsa) []
+  - tips (tips-2) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6GdoO1Yt
+Title: DFS or BFS on grid problems? How do you pick?
+Slug: dfs-or-bfs-on-grid-problems-how-do-you-p-g0vy
+Article Type: DISCUSSION
+Posted: 2026-12-31 06:40:01 IST
+Updated: 2026-12-31 06:40:01 IST
+URL: https://leetcode.com/discuss/post/8668995/dfs-or-bfs-on-grid-problems-how-do-you-p-g0vy/
+Author: Gabzk1
+
+--- Summary ---
+My rule of thumb is DFS for reachability and counting components, BFS for shortest path. Curious how other people decide before they start coding.
+
+--- Tags ---
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Breadth-First Search (breadth-first-search) [TOPIC]
+  - DSA (dsa) []
+  - graph (graph-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: flOuevdE
+Title: Sliding window finally clicked for me after this
+Slug: sliding-window-finally-clicked-for-me-af-u26o
+Article Type: DISCUSSION
+Posted: 2026-12-31 06:39:40 IST
+Updated: 2026-12-31 06:39:40 IST
+URL: https://leetcode.com/discuss/post/8668994/sliding-window-finally-clicked-for-me-af-u26o/
+Author: Gabzk1
+
+--- Summary ---
+I used to brute force every substring problem because I could not tell when the left pointer was allowed to move. Writing the window invariant down first made the template much easier to remember.
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+  - DSA (dsa) []
+  - tips (tips-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: yXPRl1yX
+Title: Looking for a LeetCode Partner
+Slug: looking-for-a-leetcode-partner-by-xornad-w1qz
+Article Type: DISCUSSION
+Posted: 2026-12-31 03:56:19 IST
+Updated: 2026-12-31 03:56:19 IST
+URL: https://leetcode.com/discuss/post/8668907/looking-for-a-leetcode-partner-by-xornad-w1qz/
+Author: XorNado
+
+--- Summary ---
+I'm looking for someone to solve LeetCode problems with and stay consistent together.I've been doing DSA and competitive programming for quite some time, but I feel discussing problems with someone and exploring different approaches can make the whol
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: pqFtCpHT
+Title: Leetcode Practice Got me Offer Letter
+Slug: leetcode-practice-got-me-offer-letter-by-vygq
+Article Type: DISCUSSION
+Posted: 2026-12-31 03:20:03 IST
+Updated: 2026-12-31 03:20:03 IST
+URL: https://leetcode.com/discuss/post/8668890/leetcode-practice-got-me-offer-letter-by-vygq/
+Author: aditya_1302
+
+--- Summary ---
+Hello Everyone, I got selected of the service based company. That is my first company I sit for campus placement. My CTC is not high but its boost my confidence. For that my DSA prep help me too much I always grid in leetcode that develop my logical
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KpMLFCDq
+Title: Came here to practice Java J2ee coding questions in preparation of Interviews
+Slug: came-here-to-practice-java-j2ee-coding-q-siuh
+Article Type: DISCUSSION
+Posted: 2026-12-31 02:06:48 IST
+Updated: 2026-12-31 02:48:26 IST
+URL: https://leetcode.com/discuss/post/8668843/came-here-to-practice-java-j2ee-coding-q-siuh/
+Author: Chandu1972
+
+--- Summary ---
+Came here to practice Java J2ee coding questions in preparation of Interviews. I used to code till 3 years ago and need to refresh Java j2ee frameworks Spring Boot, REST API - develop end points and test end to end and possibly with Python/Angular on
+
+--- Tags ---
+  - Interview (interview) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7hUUfLWR
+Title: Stop grinding 500 Leetcode Hards for Data Engineering Role(Cracked Global Investment Bank)
+Slug: stop-grinding-500-leetcode-hards-for-dat-e9z0
+Article Type: DISCUSSION
+Posted: 2026-12-31 00:54:36 IST
+Updated: 2026-12-31 00:54:36 IST
+URL: https://leetcode.com/discuss/post/8668791/stop-grinding-500-leetcode-hards-for-dat-e9z0/
+Author: FaizNexus
+
+--- Summary ---
+Cracked a Data Engineer offer at a Global Investment Bank (3 YOE). If you’re prepping for DE roles, skip the Hard DP/Graphs—here’s what actually helped me get hired:What actually mattersReal cloud & infra knowledge: Hands-on understanding of cloud se
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: YBwusOt8
+Title: Amazon SDE Intern 2027 | OA + 2 Rounds (LP, GenAI, Coding) | Offer
+Slug: amazon-sde-intern-2027-oa-2-rounds-lp-ge-dgxp
+Article Type: DISCUSSION
+Posted: 2026-12-31 00:11:40 IST
+Updated: 2026-12-31 00:11:40 IST
+URL: https://leetcode.com/discuss/post/8668731/amazon-sde-intern-2027-oa-2-rounds-lp-ge-dgxp/
+Author: prathamisi1111
+
+--- Summary ---
+Amazon SDE Intern (Summer 2027) | Interview Experience | Offer ✅Background: M.S. Data Science (1st year), part-time developer at my university's IT department (.NET, SQL), ~600 LC solved (mostly arrays/hashing, weak at trees and graphs).TimelineStepD
+
+--- Tags ---
+  - Amazon (amazon) [COMPANY]
+  - Online Assessment (online-assessment) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 8
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EYeTVsq5
+Title: How Do You Recognize When a Problem Requires Binary Search on the Answer ⁉️
+Slug: how-do-you-recognize-when-a-problem-requ-9tqn
+Article Type: DISCUSSION
+Posted: 2026-12-30 23:06:37 IST
+Updated: 2026-12-30 23:06:37 IST
+URL: https://leetcode.com/discuss/post/8668633/how-do-you-recognize-when-a-problem-requ-9tqn/
+Author: ShiYoBo
+
+--- Summary ---
+Binary search becomes relatively straightforward when dealing with sorted arrays. However, applying it to optimization problems where the search space isn't explicitly provided requires a different level of intuition.I'm curious about how experienced
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4bZij0In
+Title: What Happens When Your Application Goes From 100 to 1 Million Users ⁉️
+Slug: what-happens-when-your-application-goes-h7l7d
+Article Type: DISCUSSION
+Posted: 2026-12-30 22:47:32 IST
+Updated: 2026-12-30 22:47:32 IST
+URL: https://leetcode.com/discuss/post/8668613/what-happens-when-your-application-goes-h7l7d/
+Author: ShiYoBo
+
+--- Summary ---
+Building an application that works perfectly for 100 users is relatively straightforward. But scaling it to handle a million users introduces challenges involving databases, concurrency, latency, and infrastructure.I'm curious to hear from engineers
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: gzYjVjLE
+Title: 7 Essential Competitive Programming Techniques (Part 1)
+Slug: 7-essential-competitive-programming-tech-a2nz
+Article Type: DISCUSSION
+Posted: 2026-12-30 20:57:01 IST
+Updated: 2026-12-30 20:57:38 IST
+URL: https://leetcode.com/discuss/post/8668440/7-essential-competitive-programming-tech-a2nz/
+Author: Leetcode_Hard_Practice
+
+--- Summary ---
+Templates are easy to copy and hard to debug when you don't know why they work. For each technique below, this post gives the core invariant, the reason the complexity holds, a C++17 implementation, and small test cases you can check by hand. The las
+
+--- Tags ---
+  - C++ (cpp) []
+  - Algorithm (algorithm) []
+  - competitive-programming (competitive-programming-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 1XhykjrC
+Title: 7 Hash Map Patterns in JavaScript I Keep Reusing for Array Problems
+Slug: 7-hash-map-patterns-in-javascript-i-keep-12ne
+Article Type: DISCUSSION
+Posted: 2026-12-30 20:05:32 IST
+Updated: 2026-12-30 20:05:32 IST
+URL: https://leetcode.com/discuss/post/8668365/7-hash-map-patterns-in-javascript-i-keep-12ne/
+Author: risatdev
+
+--- Summary ---
+7 patterns, 1 idea: trade a little memory to stop scanning the same array again and again.I collected the hash map patterns I reach for most in JavaScript. Saving this list here so I can revise it before interviews, and I hope it helps other learners
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Hash Table (hash-table) [TOPIC]
+  - JavaScript (javascript) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: f5oJEPXt
+Title: Kth Distinct String in an Array !
+Slug: kth-distinct-string-in-an-array-by-loki7-okuq
+Article Type: DISCUSSION
+Posted: 2026-12-30 19:50:28 IST
+Updated: 2026-12-30 19:50:28 IST
+URL: https://leetcode.com/discuss/post/8668351/kth-distinct-string-in-an-array-by-loki7-okuq/
+Author: Loki742
+
+--- Summary ---
+Today's learning:
+🔹 Frequency counting using Python dictionaries.
+🔹 Identifying unique elements efficiently.
+🔹 Preserving the original array order.
+Every problem adds another piece to the problem-solving puzzle.
+One problem at a time. One step closer
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Hash Table (hash-table) [TOPIC]
+  - Python (python) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Q2UxBAYo
+Title: Find the Nth Palindromic Number Consisting Only of Digits 1 and 5 | Interview Question
+Slug: find-the-nth-palindromic-number-consisti-3uow
+Article Type: DISCUSSION
+Posted: 2026-12-30 19:40:58 IST
+Updated: 2026-12-30 19:40:58 IST
+URL: https://leetcode.com/discuss/post/8668341/find-the-nth-palindromic-number-consisti-3uow/
+Author: rushikeshkadepurkar
+
+--- Summary ---
+Find the Nth Palindromic Number Consisting Only of Digits 1 and 5I recently encountered this interesting problem during the second technical round of a 6-month internship interview. Sharing it here for discussion.Problem StatementYou are given a sequ
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: wd0dG7W3
+Title: Seeking Advice from the Data Science Community as a Beginner 🚀
+Slug: seeking-advice-from-the-data-science-com-oezs
+Article Type: DISCUSSION
+Posted: 2026-12-30 19:16:47 IST
+Updated: 2026-12-30 19:16:47 IST
+URL: https://leetcode.com/discuss/post/8668310/seeking-advice-from-the-data-science-com-oezs/
+Author: Durgesh_2613
+
+--- Summary ---
+Hi everyone! 👋I'm Durgesh, a BSc Data Science student. Currently, I'm learning Machine Learning, Python (Pandas), and SQL while practicing my programming and problem-solving skills.I'm still at the learning stage and would love to connect with people
+
+--- Tags ---
+  - Career (career) []
+  - DataScience (datascience-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: j9OFL9vW
+Title: LLM-powered code review: why structured output validation matters
+Slug: llm-powered-code-review-why-structured-o-xi73
+Article Type: DISCUSSION
+Posted: 2026-12-30 18:36:22 IST
+Updated: 2026-12-30 18:36:22 IST
+URL: https://leetcode.com/discuss/post/8668265/llm-powered-code-review-why-structured-o-xi73/
+Author: SboTkK0SSh
+
+--- Summary ---
+Lessons from building CodeGuard AII have been working on a prototype AI code review platform that combines static analysis ideas with LLM-based review. One of the most useful engineering challenges was handling model responses reliably rather than si
+
+--- Tags ---
+  - Artificial Intelligence (artificial-intelligence-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0s6FnCq2
+Title: Designing an automated technician dispatch system: matching, state and fallbacks
+Slug: designing-an-automated-technician-dispat-ktro
+Article Type: DISCUSSION
+Posted: 2026-12-30 18:34:13 IST
+Updated: 2026-12-30 18:34:13 IST
+URL: https://leetcode.com/discuss/post/8668261/designing-an-automated-technician-dispat-ktro/
+Author: SboTkK0SSh
+
+--- Summary ---
+From a project to a system design problemWhile working on ResQDispatch, an emergency home-services dispatch prototype, I explored how an application can connect a customer request with a suitable technician and track the assignment in real time.Archi
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #39
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tlCCyO1P
+Title: 7 solution patterns I'm keeping next to my daily quest
+Slug: 15-daily-pattern-posts-7-solution-ideas-bwegk
+Article Type: DISCUSSION
+Posted: 2026-12-30 16:59:39 IST
+Updated: 2026-12-30 17:02:28 IST
+URL: https://leetcode.com/discuss/post/8668178/15-daily-pattern-posts-7-solution-ideas-bwegk/
+Author: risatdev
+
+--- Summary ---
+I recently finished the Database Quest, and the daily quest is what keeps bringing me back to LeetCode. But I noticed something: collecting coins is easy, remembering patterns is not.So I changed my routine. Every day, alongside the quest, I write do
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Backtracking (backtracking) [TOPIC]
+  - LeetCode (leetcode) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #40
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Rl6MJMG0
+Title: [JavaScript] Intuitive Minimax Breakdown: Why Random Fails & Step-by-Step Bucket Trace
+Slug: javascript-intuitive-minimax-breakdown-w-htsq
+Article Type: DISCUSSION
+Posted: 2026-12-30 16:59:11 IST
+Updated: 2026-12-30 16:59:11 IST
+URL: https://leetcode.com/discuss/post/8668176/javascript-intuitive-minimax-breakdown-w-htsq/
+Author: 
+
+--- Summary ---
+IntuitionAt first glance, we can pick any word guess, call master.guess(guess), and eliminate all candidates that do not share that exact number of positional matches with guess.However, if we pick words randomly, we often run out of guesses. Why?
+Fo
+
+--- Tags ---
+  - Minimax (minimax-algorithm) [TOPIC]
+  - JavaScript (javascript) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #41
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4dKg8Yow
+Title: How do you stay consistent with LeetCode coin missions?
+Slug: how-do-you-stay-consistent-with-leetcode-clw0
+Article Type: DISCUSSION
+Posted: 2026-12-30 16:52:19 IST
+Updated: 2026-12-30 16:52:19 IST
+URL: https://leetcode.com/discuss/post/8668162/how-do-you-stay-consistent-with-leetcode-clw0/
+Author: risatdev
+
+--- Summary ---
+Hi everyone,I've been trying to build a more consistent practice routine, and LeetCode's coin missions are a nice extra motivation to keep showing up.I'm curious how others approach them:
+Which missions do you prioritize each day?
+Do you plan your pr
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #42
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: cUmJgShJ
+Title: Looking for LeetCode Study Partners – Python + DSA 🚀
+Slug: looking-for-leetcode-study-partners-pyth-gev6
+Article Type: DISCUSSION
+Posted: 2026-12-30 16:32:38 IST
+Updated: 2026-12-30 16:32:38 IST
+URL: https://leetcode.com/discuss/post/8668133/looking-for-leetcode-study-partners-pyth-gev6/
+Author: 
+
+--- Summary ---
+Hey everyone!I'm looking for a study partner to learn and practice DSA using Python on LeetCode.I'm currently a 2nd-year engineering student. I know Python basics and have started exploring DSA, but I'm looking for someone who can help me stay consis
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #43
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Gk0higcZ
+Title: counter.most_common(1) gives me a list and i keep treating it like a tuple
+Slug: countermost_common1-gives-me-a-list-and-pvn8d
+Article Type: DISCUSSION
+Posted: 2026-12-30 16:03:33 IST
+Updated: 2026-12-30 16:03:33 IST
+URL: https://leetcode.com/discuss/post/8668097/countermost_common1-gives-me-a-list-and-pvn8d/
+Author: sakibemon
+
+--- Summary ---
+was doing a top k frequent thing earlier and wrote this without thinking:error. because most_common(1) is [(val, cnt)], not (val, cnt). i know this. i have definitely known this before.added the [0] and moved on, but now i'm wondering if people just
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #44
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: nsyopZT3
+Title: Anyone have a system design interview coming up or failed one recently?
+Slug: anyone-have-a-system-design-interview-co-z4br
+Article Type: DISCUSSION
+Posted: 2026-12-30 15:44:17 IST
+Updated: 2026-12-30 15:44:17 IST
+URL: https://leetcode.com/discuss/post/8668082/anyone-have-a-system-design-interview-co-z4br/
+Author: ashr911
+
+--- Summary ---
+If you failed one, what was the question and where did it go wrong? If yours is coming up, when is it and for what level?I'll put all the questions and where people got stuck into one list in this post, so anyone with a round coming up can use it.
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #45
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: I2H4SQyu
+Title: 🤖 LeetCode Challenge | Robot Collisions — Sorting + Stack ⚔️
+Slug: leetcode-challenge-robot-collisions-sort-5m14
+Article Type: DISCUSSION
+Posted: 2026-12-30 15:16:59 IST
+Updated: 2026-12-30 15:16:59 IST
+URL: https://leetcode.com/discuss/post/8668049/leetcode-challenge-robot-collisions-sort-5m14/
+Author: vighneshtakke4
+
+--- Summary ---
+2751. Robot Collisions | 🔴 HardSome problems look like complex simulations, but once we identify the actual collision pattern, the solution becomes much simpler.This problem is a perfect example of combining Sorting + Stack + Simulation.🧠 IntuitionIn
+
+--- Tags ---
+  - Stack (stack) [TOPIC]
+  - Sorting (sorting) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #46
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hmTg7kTv
+Title: Pulang | Interview Experience | 5+ YOE | Rejected
+Slug: pulang-interview-experience-5-yoe-reject-o4aw
+Article Type: DISCUSSION
+Posted: 2026-12-30 14:33:14 IST
+Updated: 2026-12-30 14:33:14 IST
+URL: https://leetcode.com/discuss/post/8667989/pulang-interview-experience-5-yoe-reject-o4aw/
+Author: sahilsohal
+
+--- Summary ---
+Experience: 5+ years
+Round: Technical – DSA
+Final Verdict: RejectedI recently interviewed at Pulang. The technical round primarily focused on data structures, algorithms, and problem-solving skills.Questions Asked1. Jump Game II – MediumGiven an inte
+
+--- Tags ---
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 3
+
