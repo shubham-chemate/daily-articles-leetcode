@@ -1,0 +1,837 @@
+LeetCode Discuss - Latest 38 Articles
+Fetched on: 2027-01-01 15:35:58 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4HSPl2aC
+Title: sliding window clicked once i stopped using the same while loop
+Slug: sliding-window-clicked-once-i-stopped-us-cb3d
+Article Type: DISCUSSION
+Posted: 2027-01-01 14:52:55 IST
+Updated: 2027-01-01 14:57:19 IST
+URL: https://leetcode.com/discuss/post/8670809/sliding-window-clicked-once-i-stopped-us-cb3d/
+Author: 
+
+--- Summary ---
+the question i ask before writing a sliding-window loop: what has to happen before i move left?
+Maximum Average Subarray I — shrink when the window grows past k. check the average at exactly k elements.
+Longest Substring Without Repeating Characters
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ggGggV4G
+Title: New problem solver here!
+Slug: new-problem-solver-here-by-z4id_z4id-1i1h
+Article Type: DISCUSSION
+Posted: 2027-01-01 14:25:13 IST
+Updated: 2027-01-01 14:25:13 IST
+URL: https://leetcode.com/discuss/post/8670777/new-problem-solver-here-by-z4id_z4id-1i1h/
+Author: Z4id_Z4id
+
+--- Summary ---
+I have been on Codeforces and AtCoder before I came here and started solving yesterday before New year's Eve.
+I am Newbie ranked on Codeforces (1027, ex-pupil at 1245), and I solved more than 250 problems there already.coming here to know about inter
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CuFAvPs5
+Title: Beginner here
+Slug: beginner-here-by-hzlmu9zlna-4nq7
+Article Type: DISCUSSION
+Posted: 2027-01-01 14:21:15 IST
+Updated: 2027-01-01 14:21:15 IST
+URL: https://leetcode.com/discuss/post/8670774/beginner-here-by-hzlmu9zlna-4nq7/
+Author: HzLMU9zLnA
+
+--- Summary ---
+I am currently a beginner in Python, like I know The Fundamentals, Data Structures and File Handling and currently going to OOPs. But I find it hard to solve LeetCode Problems, like I can solve some and currently solved 20 but still those tagged easy
+
+--- Tags ---
+  - Python (python) [COMPANY]
+  - beginner (beginner) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 35YWM8t4
+Title: New Year Motivation :).  My leetcode profile in year 2023
+Slug: new-year-motivation-my-leetcode-profile-0qob7
+Article Type: DISCUSSION
+Posted: 2027-01-01 13:58:11 IST
+Updated: 2027-01-01 13:58:11 IST
+URL: https://leetcode.com/discuss/post/8670747/new-year-motivation-my-leetcode-profile-0qob7/
+Author: 2manas1
+
+--- Summary ---
+Hi everyone, just wanted to wish the community a very happy new year :)Just Found an imagine of my profile back when i started it in 2023. The difference between now and then is super cool for me. I had never thought i will reach a point where atleas
+
+--- Tags ---
+  - Motivation (motivation-2) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TOkgFINx
+Title: Hope for best 
+Slug: hope-for-best-by-krishna7306-2n9s
+Article Type: DISCUSSION
+Posted: 2027-01-01 13:22:32 IST
+Updated: 2027-01-01 13:22:32 IST
+URL: https://leetcode.com/discuss/post/8670700/hope-for-best-by-krishna7306-2n9s/
+Author: krishna7306
+
+--- Summary ---
+Did Tons of problems in leetcode , hoping i will use this to get a dream job (not big but 4-7 lpa jobs) , but didnt get one , Hopefully this year goes easy on me and i finally get a job this year starting itself 😭🤞Happy new year and Whoever seeing an
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: tiqgHy75
+Title: Your cache is cold: the follow-up that separates good system design answers
+Slug: your-cache-is-cold-the-follow-up-that-se-q2qv
+Article Type: DISCUSSION
+Posted: 2027-01-01 13:17:30 IST
+Updated: 2027-01-01 13:17:30 IST
+URL: https://leetcode.com/discuss/post/8670696/your-cache-is-cold-the-follow-up-that-se-q2qv/
+Author: interview_clozo
+
+--- Summary ---
+Most candidates say "we put a cache in front of the database" and move on. The interviewer's next question is always: "the cache is empty at 3 a.m. after a deploy - walk me through the first second."Here is the answer that lands.1. The first 1,000 re
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9RApaOaU
+Title: Data Engineering role - Fresher (Give me suggestions for an interview)
+Slug: data-engineering-role-fresher-give-me-su-e6j2
+Article Type: DISCUSSION
+Posted: 2027-01-01 12:49:33 IST
+Updated: 2027-01-01 12:49:33 IST
+URL: https://leetcode.com/discuss/post/8670653/data-engineering-role-fresher-give-me-su-e6j2/
+Author: mokshaa20
+
+--- Summary ---
+Hi Coders, I have an interview in two days for the Data Engineering role. Can anyone please suggest me what kind of questions that would be asked related to the role? Given an interview in this role is something new to me, and i honestly have NO clue
+
+--- Tags ---
+  - Interview (interview) []
+  - Data engineer (data-engineer-3) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 76gv8k0T
+Title: Infosys Specialist Programmer  / Digital Specialist Engineer 2027 - Coding Assesment Preparation
+Slug: infosys-specialist-programmer-digital-sp-fnns
+Article Type: DISCUSSION
+Posted: 2027-01-01 12:26:37 IST
+Updated: 2027-01-01 12:26:37 IST
+URL: https://leetcode.com/discuss/post/8670623/infosys-specialist-programmer-digital-sp-fnns/
+Author: N575NZeLpk
+
+--- Summary ---
+Hi everyone!I recently received an invitation from Infosys for the Specialist Programmer (Trainee) and Digital Specialist Engineer (Trainee) recruitment process. The coding assessment is scheduled for 10 January 2027.I would like to hear from people
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qaFk18cS
+Title: 🎯 365/365: One Resolution, Every LeetCode Daily of 2026
+Slug: 365365-one-resolution-every-leetcode-dai-qy0f
+Article Type: DISCUSSION
+Posted: 2027-01-01 11:54:12 IST
+Updated: 2027-01-01 12:01:26 IST
+URL: https://leetcode.com/discuss/post/8670570/365365-one-resolution-every-leetcode-dai-qy0f/
+Author: Ishaan_code
+
+--- Summary ---
+Hi everyone,On 1st January 2026, I made a resolution: be consistent and solve the LeetCode Daily Question every single day.It sounded simple. Keeping it for a whole year was the real challenge.Today, I'm happy to share that I completed every Daily Qu
+
+--- Tags ---
+  - Daily Coding Challenge (daily-coding-challenge) []
+
+--- Reactions ---
+  UPVOTE: 4
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hXKgcLjc
+Title: OA PREP
+Slug: oa-prep-by-sam_kage-wwp2
+Article Type: DISCUSSION
+Posted: 2027-01-01 11:42:54 IST
+Updated: 2027-01-01 11:42:54 IST
+URL: https://leetcode.com/discuss/post/8670553/oa-prep-by-sam_kage-wwp2/
+Author: SAM_KAGE
+
+--- Summary ---
+#Career Can anyone tell that from where to get Companies OA QUESTIONS? is cheating very common in OA should do or not?
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: i9jNTeb6
+Title: 278. First Bad Version | Greedy Bitwise Binary Search | Clever Approach | Beats 100%
+Slug: 278-first-bad-version-greedy-bitwise-bin-mjtz
+Article Type: DISCUSSION
+Posted: 2027-01-01 11:20:27 IST
+Updated: 2027-01-01 11:20:27 IST
+URL: https://leetcode.com/discuss/post/8670530/278-first-bad-version-greedy-bitwise-bin-mjtz/
+Author: lj_castle
+
+--- Summary ---
+Approach : Greedy Bitwise Binary SearchSince the versions form a monotonic sequence:
+We may use lower–bound binary search to find the first bad version.
+However, we can also think the other way around:
+Instead of finding the First bad version, we fin
+
+--- Tags ---
+  - Binary Search (binary-search) [TOPIC]
+  - Bit Manipulation (bit-manipulation) [TOPIC]
+  - Algorithm (algorithm) []
+
+--- Reactions ---
+  UPVOTE: 24
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: BeKKQurK
+Title: Google India Interview Experience | L4 | 4 YOE | Offer Accepted
+Slug: google-india-interview-experience-l4-4-y-s1s7
+Article Type: DISCUSSION
+Posted: 2027-01-01 11:03:58 IST
+Updated: 2027-01-01 11:03:58 IST
+URL: https://leetcode.com/discuss/post/8670508/google-india-interview-experience-l4-4-y-s1s7/
+Author: 
+
+--- Summary ---
+I interviewed approximately six months ago and wanted to share my experience as a way of giving back to the community. LeetCode discussions and interview experiences shared by others helped me throughout my preparation journey, and I hope this post h
+
+--- Tags ---
+  - Google (google) [COMPANY]
+  - Compensation (compensation) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 9
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: qvgS6SeR
+Title: Milestone - Full 2026 was green
+Slug: milestone-full-2026-was-green-by-ashish1-2h67
+Article Type: DISCUSSION
+Posted: 2027-01-01 09:39:25 IST
+Updated: 2027-01-01 09:39:25 IST
+URL: https://leetcode.com/discuss/post/8670415/milestone-full-2026-was-green-by-ashish1-2h67/
+Author: ashish1729
+
+--- Summary ---
+Got activity on Leetcode for each day of the year.Tried in 2025 as well but failed, but made it in 2026.
+
+--- Reactions ---
+  UPVOTE: 12
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: mtijlH73
+Title: Minimum Window Substring: count satisfied characters, not window size
+Slug: minimum-window-substring-count-satisfied-dgpo
+Article Type: DISCUSSION
+Posted: 2027-01-01 09:28:13 IST
+Updated: 2027-01-01 09:28:13 IST
+URL: https://leetcode.com/discuss/post/8670402/minimum-window-substring-count-satisfied-dgpo/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+The part of Minimum Window Substring that finally clicked for me: don't ask "is the window long enough?" Ask "how many distinct characters in t are currently satisfied?"I keep two count maps. need[c] is how many copies of c the target t wants, and wi
+
+--- Tags ---
+  - Hash Table (hash-table) [TOPIC]
+  - String (string) [TOPIC]
+  - Sliding Window (sliding-window) [TOPIC]
+  - Algorithm (algorithm) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: dcWiLttS
+Title: happy new year 2027 coder army
+Slug: happy-new-year-2027-coder-army-by-___guf-ln3d
+Article Type: DISCUSSION
+Posted: 2027-01-01 08:33:50 IST
+Updated: 2027-01-01 08:33:50 IST
+URL: https://leetcode.com/discuss/post/8670355/happy-new-year-2027-coder-army-by-___guf-ln3d/
+Author: ___gufran___
+
+--- Summary ---
+• I am confident that I will do well on LeetCode this year and make it a great one."
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: txPIrjgu
+Title: Say who orders the writes before you draw anything
+Slug: say-who-orders-the-writes-before-you-dra-b9yx
+Article Type: DISCUSSION
+Posted: 2027-01-01 08:10:12 IST
+Updated: 2027-01-01 08:10:12 IST
+URL: https://leetcode.com/discuss/post/8670341/say-who-orders-the-writes-before-you-dra-b9yx/
+Author: interview_clozo
+
+--- Summary ---
+Most system design interviews are decided in the first ten minutes, and not by the diagram. They are decided by whether you name one thing out loud, early: who is allowed to order the writes. Once that sentence is on the board, the cache, the queue,
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: B2IJwkC2
+Title: Happy New Year 2027!
+Slug: happy-new-year-2027-by-pprabhh-0h8x
+Article Type: DISCUSSION
+Posted: 2027-01-01 06:32:34 IST
+Updated: 2027-01-01 06:32:34 IST
+URL: https://leetcode.com/discuss/post/8670296/happy-new-year-2027-by-pprabhh-0h8x/
+Author: Pprabhh
+
+--- Summary ---
+Starting 2027 with solving leetcode questions
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TPyjE3bY
+Title: Starting 2027 by solving Leetcode question
+Slug: starting-2027-by-solving-leetcode-questi-1wh1
+Article Type: DISCUSSION
+Posted: 2027-01-01 00:13:09 IST
+Updated: 2027-01-01 00:13:09 IST
+URL: https://leetcode.com/discuss/post/8670149/starting-2027-by-solving-leetcode-questi-1wh1/
+Author: 
+
+--- Summary ---
+So yeah, its right now 12:12 and i just got AC of my first que this year. Last year also i solved over 1500 questions. Lets hope consistency and motivation stays with me and i can solve whole platform questions.
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: RLccWqMI
+Title: #help me plan
+Slug: help-me-plan-by-ezhakiyammal-ss7f
+Article Type: DISCUSSION
+Posted: 2026-12-31 23:44:03 IST
+Updated: 2026-12-31 23:44:03 IST
+URL: https://leetcode.com/discuss/post/8670125/help-me-plan-by-ezhakiyammal-ss7f/
+Author: Ezhakiyammal
+
+--- Summary ---
+this is the first time of me using this leetcode to develop my skills in the domain of DSA for Analytics role, and am currently pursing a masters degree, could someone please guide and help me pick the right skills and teach on how to make things wor
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: g3USNltC
+Title: can anyone help me in recursion
+Slug: can-anyone-help-me-in-recursion-by-anony-t1oh
+Article Type: DISCUSSION
+Posted: 2026-12-31 23:13:11 IST
+Updated: 2026-12-31 23:13:11 IST
+URL: https://leetcode.com/discuss/post/8670095/can-anyone-help-me-in-recursion-by-anony-t1oh/
+Author: 
+
+--- Summary ---
+bro i trieddd so many time to understand recursion but I am not able to understand should I quiet... I tried but I am not able to think how how the heck recursion is working if I can write for 1 to n bcoz i am understanding that it is going with +1 b
+
+--- Tags ---
+  - Recursion (recursion) [TOPIC]
+  - beginner (beginner) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rIigJKkO
+Title: Average vs amortized vs worst case: saying complexity precisely in a coding interview
+Slug: average-vs-amortized-vs-worst-case-sayin-oau2
+Article Type: DISCUSSION
+Posted: 2026-12-31 21:22:36 IST
+Updated: 2026-12-31 21:22:36 IST
+URL: https://leetcode.com/discuss/post/8669977/average-vs-amortized-vs-worst-case-sayin-oau2/
+Author: interview_clozo
+
+--- Summary ---
+A surprising number of candidates get marked down not for the solution but for how they state its cost. "It's O(n)" is not an answer until you say which O(n) you mean. A few distinctions worth stating out loud, with the examples that make them concre
+
+--- Tags ---
+  - Complexity Analysis (complexity-analysis-2) []
+  - Time complexity (Big O) (time-complexity-big-o) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SrQteEYI
+Title: 🚀 Starting AGAIN My DSA & LeetCode Preparation Journey!
+Slug: starting-again-my-dsa-leetcode-preparati-grx0
+Article Type: DISCUSSION
+Posted: 2026-12-31 21:13:15 IST
+Updated: 2026-12-31 21:13:15 IST
+URL: https://leetcode.com/discuss/post/8669968/starting-again-my-dsa-leetcode-preparati-grx0/
+Author: Raza77
+
+--- Summary ---
+I'm currently focusing on improving my problem-solving skills and strengthening my DSA fundamentals using Java.My goal is to become more consistent, understand concepts deeply, and prepare for upcoming software engineering interviews.Currently workin
+
+--- Tags ---
+  - Career (career) []
+  - DSA Partner (dsa-partner) []
+  - learner (learner) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: aZeYPE0p
+Title: Need proper guidance or roadmap in this Ai era
+Slug: need-proper-guidance-or-roadmap-in-this-vagyu
+Article Type: DISCUSSION
+Posted: 2026-12-31 20:41:31 IST
+Updated: 2026-12-31 20:41:31 IST
+URL: https://leetcode.com/discuss/post/8669946/need-proper-guidance-or-roadmap-in-this-vagyu/
+Author: z1N7nBNqZp
+
+--- Summary ---
+i am currently second sem of my college and starting dsa in cpp i need some guidance and a clear roadmap what to do after this and how to prepare for dsa.
+
+--- Tags ---
+  - DSA (dsa) []
+  - beginner (beginner) []
+  - Practice Material (practice-material) []
+  - Guidance (guidance-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7iMJXb8U
+Title: 5 Sliding Window Patterns in JavaScript That Fixed My Array Problems
+Slug: 5-sliding-window-patterns-in-javascript-r168o
+Article Type: DISCUSSION
+Posted: 2026-12-31 20:05:18 IST
+Updated: 2026-12-31 20:05:18 IST
+URL: https://leetcode.com/discuss/post/8669910/5-sliding-window-patterns-in-javascript-r168o/
+Author: risatdev
+
+--- Summary ---
+5 patterns changed how I solve array problems in JavaScript.I used to restart the scan for every subarray. That is slow and easy to get wrong. These are the window types I check first now:
+
+Fixed size window
+Use it when the length is given, like max
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Sliding Window (sliding-window) [TOPIC]
+  - JavaScript (javascript) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: EyP4pbHv
+Title: Closing 2026 with one more milestone!
+Slug: closing-2026-with-one-more-milestone-by-9hxzi
+Article Type: DISCUSSION
+Posted: 2026-12-31 20:00:36 IST
+Updated: 2026-12-31 20:00:36 IST
+URL: https://leetcode.com/discuss/post/8669903/closing-2026-with-one-more-milestone-by-9hxzi/
+Author: Loki742
+
+--- Summary ---
+Successfully completed the December Daily Coding Challenge and reached 237 days of problem-solving consistency on LeetCode.Every problem has taught me something new, strengthened my logic, and brought me one step closer to my dream.
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QbzDQ7GT
+Title: LLM inference & serving: 10 interview questions with short model answers (AI engineer prep)
+Slug: llm-inference-serving-10-interview-quest-ojdp
+Article Type: DISCUSSION
+Posted: 2026-12-31 19:50:30 IST
+Updated: 2026-12-31 19:50:30 IST
+URL: https://leetcode.com/discuss/post/8669889/llm-inference-serving-10-interview-quest-ojdp/
+Author: 
+
+--- Summary ---
+AI engineer loops increasingly include a round on what happens after the prompt is sent: latency, cost and throughput. Here are ten questions worth being ready for, each with a short answer you can expand on out loud.1. Why is the first token slow an
+
+--- Tags ---
+  - Interview (interview) []
+  - AI/ML interview (ai-ml-interview) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZIGR3xzf
+Title: Day 134 of My DSA Journey | Count Primes
+Slug: day-134-of-my-dsa-journey-count-primes-b-8mur
+Article Type: DISCUSSION
+Posted: 2026-12-31 19:47:06 IST
+Updated: 2026-12-31 19:47:06 IST
+URL: https://leetcode.com/discuss/post/8669885/day-134-of-my-dsa-journey-count-primes-b-8mur/
+Author: JayeshAmundkar
+
+--- Summary ---
+This problem focuses on counting the number of prime numbers strictly less than a given integer n.The key idea is to use the Sieve of Eratosthenes. Instead of checking every number individually to determine whether it is prime, we create a boolean ar
+
+--- Tags ---
+  - Math (math) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: lOUpvE6x
+Title: Senior Software Engineer (AI), 8+ YOE, just returned from US — what CTC to expect at a Gurgaon GCC?
+Slug: senior-software-engineer-ai-8-yoe-just-r-74n9
+Article Type: DISCUSSION
+Posted: 2026-12-31 19:33:41 IST
+Updated: 2026-12-31 19:33:41 IST
+URL: https://leetcode.com/discuss/post/8669874/senior-software-engineer-ai-8-yoe-just-r-74n9/
+Author: 
+
+--- Summary ---
+What should a Senior Software Engineer (AI) expect in Gurgaon at a GCC?Hi everyone, looking for some honest salary benchmarks before I quote my expected CTC.Profile:
+8+ years of software engineering experience
+Last few years focused on production AI/
+
+--- Tags ---
+  - Compensation (compensation) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: CwXrBLlZ
+Title: Wrapping Up the Year — One More Test Case Before 2027 !!! (¬‿¬)
+Slug: wrapping-up-the-year-one-more-test-case-5p3rw
+Article Type: DISCUSSION
+Posted: 2026-12-31 18:51:11 IST
+Updated: 2026-12-31 18:51:11 IST
+URL: https://leetcode.com/discuss/post/8669827/wrapping-up-the-year-one-more-test-case-5p3rw/
+Author: Moinak100
+
+--- Summary ---
+Hello, LeetCode community! 👋As we come to the end of another year, I just wanted to take a moment to appreciate everyone here.To everyone who spent hours debugging, celebrated an Accepted submission, fought with a stubborn test case, revisited the sa
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+  - Leetcode Community (leetcode-community-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZwqZIgiA
+Title: Accenture On-Campus Placement Experience 2026 | USICT, GGSIPU
+Slug: accenture-on-campus-placement-experience-7tck
+Article Type: DISCUSSION
+Posted: 2026-12-31 18:38:57 IST
+Updated: 2026-12-31 18:38:57 IST
+URL: https://leetcode.com/discuss/post/8669811/accenture-on-campus-placement-experience-7tck/
+Author: SoraStack-Uvicorn
+
+--- Summary ---
+Accenture On-Campus Placement Experience 2026 | USICT, GGSIPU | All Rounds + Interview Experience + Final ResultHello LeetCode Community!I want to share my complete experience of the Accenture on-campus recruitment drive at USICT, GGSIPU.This post co
+
+--- Tags ---
+  - Accenture (accenture) [COMPANY]
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: LM5gfzi1
+Title: What I say out loud during a sliding-window coding question, before typing anything
+Slug: what-i-say-out-loud-during-a-sliwhat-i-s-rllq
+Article Type: DISCUSSION
+Posted: 2026-12-31 18:30:49 IST
+Updated: 2026-12-31 18:35:47 IST
+URL: https://leetcode.com/discuss/post/8669805/what-i-say-out-loud-during-a-sliwhat-i-s-rllq/
+Author: interview_clozo
+
+--- Summary ---
+Most candidates lose a coding round in the first minute, not in the code. Here is what I say out loud, on a sliding-window question, before typing anything.1. Restate, with one example.
+"Given a string, return the length of the longest substring with
+
+--- Tags ---
+  - Sliding Window (sliding-window) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: rIPABfAr
+Title: TS 
+Slug: tcs-gp-by-anonymous_user-3tr1
+Article Type: DISCUSSION
+Posted: 2026-12-31 17:51:54 IST
+Updated: 2026-12-31 19:20:09 IST
+URL: https://leetcode.com/discuss/post/8669755/tcs-gp-by-anonymous_user-3tr1/
+Author: 
+
+--- Summary ---
+DSA:
+Design an Expiring Data Store
+1268 Search Suggestions System
+https://leetcode.com/problems/house-robber-iii/description/
+https://leetcode.com/problems/knight-probability-in-chessboard/description/
+design a datastructure that can do following ope
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GUkBIxDU
+Title: anyone else write the brute force first even when you see the pattern
+Slug: anyone-else-write-the-brute-force-first-fwajc
+Article Type: DISCUSSION
+Posted: 2026-12-31 17:10:24 IST
+Updated: 2026-12-31 17:10:24 IST
+URL: https://leetcode.com/discuss/post/8669722/anyone-else-write-the-brute-force-first-fwajc/
+Author: sakibemon
+
+--- Summary ---
+sometimes i open a problem, immediately see it's two pointers or whatever, and still type the O(n^2) version first just to have something that works on the examples. then i replace it.feels wasteful but twice this month the brute force caught a case
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 0qadHIIQ
+Title: months of grinding, still waiting for my moment :)
+Slug: months-of-grinding-still-waiting-for-my-6syke
+Article Type: DISCUSSION
+Posted: 2026-12-31 17:05:30 IST
+Updated: 2026-12-31 17:06:39 IST
+URL: https://leetcode.com/discuss/post/8669719/months-of-grinding-still-waiting-for-my-6syke/
+Author: NITHANE
+
+--- Summary ---
+As the year comes to an end, I just wanted to share a little about my journey over the past months.Waking up, doing DSA, solving problems, giving contests, upsolving, applying to companies(180 as of now apart from cold mailing and dms), getting rejec
+
+--- Tags ---
+  - Career (career) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 11
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: PATz6Nsv
+Title: Zluri vs Rrootshell Technologiiss Pvt. Ltd | 5 YOE | Data Engineer | Compensation
+Slug: zluri-vs-rrootshell-technologiiss-pvt-lt-353b
+Article Type: DISCUSSION
+Posted: 2026-12-31 16:45:58 IST
+Updated: 2026-12-31 16:46:43 IST
+URL: https://leetcode.com/discuss/post/8669695/zluri-vs-rrootshell-technologiiss-pvt-lt-353b/
+Author: OtXlUCVr61
+
+--- Summary ---
+Today, I have two offers:Offer 1: Rrootshell Technologiiss Pvt. Ltd.Role: Data EngineerExperience: 5 yearsFixed compensation: ₹32 LPAOffer 2: ZluriRole: Data EngineerBase salary: ₹25 LPAEmployer PF: ₹2.96 LPAPerformance bonus: ₹4 LPARelocation bonus:
+
+--- Tags ---
+  - Zluri (zluri) [COMPANY]
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #36
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: L2RHVVnt
+Title: Concurrency Problems in Java
+Slug: concurrency-problems-in-java-by-ajay_rag-tqe1
+Article Type: DISCUSSION
+Posted: 2026-12-31 15:52:15 IST
+Updated: 2026-12-31 15:52:15 IST
+URL: https://leetcode.com/discuss/post/8669632/concurrency-problems-in-java-by-ajay_rag-tqe1/
+Author: ajay_raghuwanshi
+
+--- Summary ---
+How to Approach Concurrency Problems in JavaConcurrency problems can be difficult to solve.The main challenge is not creating threads. It is managing shared data, execution order, and thread communication.Here are some practical tips to approach thes
+
+--- Tags ---
+  - Concurrency (concurrency) [TOPIC]
+  - Java (java) []
+  - Problem Solving (problem-solving-2) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #37
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 6tsmv079
+Title: What's your LeetCode goal for 2027?
+Slug: whats-your-leetcode-goal-for-2027-by-ale-xb9j
+Article Type: DISCUSSION
+Posted: 2026-12-31 15:44:19 IST
+Updated: 2026-12-31 15:44:19 IST
+URL: https://leetcode.com/discuss/post/8669621/whats-your-leetcode-goal-for-2027-by-ale-xb9j/
+Author: AleAle12
+
+--- Summary ---
+2026 is almost over! Let's share our LeetCode goals for 2027.
+Current problems solved:
+Target problems solved:
+Current contest rating:
+Target contest rating:
+Dream badge:
+Are you aiming for Knight, Guardian, or your first 100 solved problems?Drop you
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #38
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fJ99Raga
+Title: Looking for Referral | 4 Years of Experience | Java Full Stack / AI Engineer
+Slug: looking-for-referral-4-years-of-experien-y4je
+Article Type: DISCUSSION
+Posted: 2026-12-31 15:00:18 IST
+Updated: 2026-12-31 15:00:18 IST
+URL: https://leetcode.com/discuss/post/8669576/looking-for-referral-4-years-of-experien-y4je/
+Author: Ashish__Jain
+
+--- Summary ---
+Hi Everyone!I'm currently exploring new opportunities and would really appreciate your help with referrals.I have 4 years of professional experience in software development and am looking for opportunities in:
+Java Full Stack Developer
+Backend Java D
+
+--- Tags ---
+  - Career (career) []
+
