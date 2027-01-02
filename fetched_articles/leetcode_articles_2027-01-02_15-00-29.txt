@@ -1,0 +1,775 @@
+LeetCode Discuss - Latest 35 Articles
+Fetched on: 2027-01-02 15:00:29 IST
+================================================================================
+
+════════════════════════════════════════════════════════════════════════════════
+Article #1
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: TqfdinGM
+Title: Looking for a Study Partner | SDE-1 | 1.4 YOE
+Slug: looking-for-a-study-partner-sde-1-14-yoe-9och
+Article Type: DISCUSSION
+Posted: 2027-01-02 14:03:42 IST
+Updated: 2027-01-02 14:07:29 IST
+URL: https://leetcode.com/discuss/post/8672369/looking-for-a-study-partner-sde-1-14-yoe-9och/
+Author: shin_123
+
+--- Summary ---
+Hey everyone!I'm an SDE-1 with around 1.4 years of experience, currently working as a Software Engineer.My Tech Stack:
+Java, Python, Flask, Node.js, PostgreSQL, GCP, AWS.
+I'm looking for a study partner with a similar experience level and tech stack
+
+--- Tags ---
+  - Interview (interview) []
+  - interview-prep (interview-prep-2) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #2
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ZOXOTGTS
+Title: Beginner Looking for Advice on Learning DSA in C++
+Slug: beginner-looking-for-advice-on-learning-0x7wh
+Article Type: DISCUSSION
+Posted: 2027-01-02 11:55:21 IST
+Updated: 2027-01-02 11:55:21 IST
+URL: https://leetcode.com/discuss/post/8672115/beginner-looking-for-advice-on-learning-0x7wh/
+Author: unk7v
+
+--- Summary ---
+Hi everyone! I’ve recently started learning DSA in C++ and practicing on LeetCode. So far, I’ve attempted around 17 problems, mostly Easy.Some problems I solve on my first attempt, while others take several tries. Sometimes I understand the approach
+
+--- Tags ---
+  - Career (career) []
+  - DSA (dsa) []
+  - beginner (beginner) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #3
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WTmhDSVz
+Title: Unpopular opinion: Most of us don't love DSA. We just have Stockholm syndrome for a paycheck
+Slug: unpopular-opinion-most-of-us-dont-love-d-rmv1
+Article Type: DISCUSSION
+Posted: 2027-01-02 10:16:19 IST
+Updated: 2027-01-02 10:16:19 IST
+URL: https://leetcode.com/discuss/post/8671930/unpopular-opinion-most-of-us-dont-love-d-rmv1/
+Author: kousikuppalapati
+
+--- Summary ---
+Let’s be brutally honest for a second.If every tech company announced tomorrow that interviews would no longer include LeetCode—no more inverting binary trees, no more DP on strings, no more "optimize this from O(N2) to O(N)"—what percentage of us wo
+
+--- Tags ---
+  - Career (career) []
+  - general-discussion (general-discussion) []
+  - Interview (interview) []
+
+--- Reactions ---
+  UPVOTE: 8
+
+════════════════════════════════════════════════════════════════════════════════
+Article #4
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 7lfv8NFx
+Title: Word Search: marking the board in place is the visited set
+Slug: word-search-marking-the-board-in-place-i-7ab8
+Article Type: DISCUSSION
+Posted: 2027-01-02 09:32:12 IST
+Updated: 2027-01-02 09:32:12 IST
+URL: https://leetcode.com/discuss/post/8671872/word-search-marking-the-board-in-place-i-7ab8/
+Author: MuhmmadAbubakar
+
+--- Summary ---
+Revisiting 79. Word Search today, the part that finally feels clean to me is that I do not need a separate visited grid at all.Before exploring the four neighbours, I overwrite the current cell with a marker like '#'. That one write does two jobs: it
+
+--- Tags ---
+  - String (string) [TOPIC]
+  - Backtracking (backtracking) [TOPIC]
+  - Depth-First Search (depth-first-search) [TOPIC]
+  - Recursion (recursion) [TOPIC]
+  - LeetCode (leetcode) [COMPANY]
+  - Matrix (matrix) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #5
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 256eKBdG
+Title: A 4 GB upload that dies at 95%: designing resumable uploads in an interview
+Slug: a-4-gb-upload-that-dies-at-95-designing-0614m
+Article Type: DISCUSSION
+Posted: 2027-01-02 09:09:11 IST
+Updated: 2027-01-02 09:09:11 IST
+URL: https://leetcode.com/discuss/post/8671854/a-4-gb-upload-that-dies-at-95-designing-0614m/
+Author: interview_clozo
+
+--- Summary ---
+A 4 GB video upload that dies at 95% and starts again from zero is a product bug, not a network problem. "Design resumable uploads" is a favourite system design question because the naive answer (one big POST) breaks on the first flaky subway ride.Th
+
+--- Tags ---
+  - System Design (system-design) []
+
+--- Reactions ---
+  UPVOTE: 6
+
+════════════════════════════════════════════════════════════════════════════════
+Article #6
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DW5HFz1J
+Title: Name the invariant before you name the pattern
+Slug: name-the-invariant-before-you-name-the-p-hrdu
+Article Type: DISCUSSION
+Posted: 2027-01-02 03:57:49 IST
+Updated: 2027-01-02 03:57:49 IST
+URL: https://leetcode.com/discuss/post/8671695/name-the-invariant-before-you-name-the-p-hrdu/
+Author: MOTHERNATURE
+
+--- Summary ---
+A small habit that has changed how I approach unfamiliar problems: before I try to label a problem as sliding window, binary search, DP, or graph traversal, I write down one sentence about what must stay true while the algorithm runs.For a window, th
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #7
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: fHb7iaGR
+Title: Asking for advice
+Slug: asking-for-advice-by-seifkhh-7lwt
+Article Type: DISCUSSION
+Posted: 2027-01-02 02:19:32 IST
+Updated: 2027-01-02 02:19:32 IST
+URL: https://leetcode.com/discuss/post/8671667/asking-for-advice-by-seifkhh-7lwt/
+Author: seifkhh
+
+--- Summary ---
+okay so im a computer science (ai) student and am in my first year in university, id like advices from anyone in this field because i want to master this because i see too much potential in this plus ma like struggling in my studies and coding.
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #8
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: KXoaWlEA
+Title: Your AI Agent Doesn't Need a Better Prompt. It Needs a Harness.
+Slug: your-ai-agent-doesnt-need-a-better-promp-ubq5
+Article Type: DISCUSSION
+Posted: 2027-01-02 01:24:09 IST
+Updated: 2027-01-02 01:25:25 IST
+URL: https://leetcode.com/discuss/post/8671629/your-ai-agent-doesnt-need-a-better-promp-ubq5/
+Author: 
+
+--- Summary ---
+System Design: how to answer "Design a reliable AI coding agent"Most answers to this question stop at "call an LLM in a loop with tools". The interesting part is what happens when the model is wrong, runs out of context, or never stops.Key idea: agen
+
+--- Tags ---
+  - System Design (system-design) []
+  - Agentic AI (agentic-ai) []
+  - #software engineering (software-engineering-2) []
+  - LLM (llm-2) []
+  - Artificial Intelligence (artificial-intelligence-2) []
+
+--- Reactions ---
+  UPVOTE: 2
+
+════════════════════════════════════════════════════════════════════════════════
+Article #9
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3c4YIwFa
+Title: Day 16 of My DSA Journey .....
+Slug: day-16-of-my-dsa-journey-by-pratappatra0-67qn
+Article Type: DISCUSSION
+Posted: 2027-01-02 00:59:08 IST
+Updated: 2027-01-02 00:59:08 IST
+URL: https://leetcode.com/discuss/post/8671616/day-16-of-my-dsa-journey-by-pratappatra0-67qn/
+Author: pratappatra078
+
+--- Summary ---
+Problem OverviewToday, I solved five problems:1. Majority Element (169, LeetCode)
+2. Maximum Subarray, Kadane's Algorithm (53, LeetCode)
+3. Majority Element II
+4. Maximum Product Subarray (152, LeetCode)
+5. First Bad Version (278, LeetCode)Most of th
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Hash Table (hash-table) [TOPIC]
+  - Dynamic Programming (dynamic-programming) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - Counting (counting) [TOPIC]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #10
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: hddXVjt3
+Title: Book Allocation Problem | Binary Search on Answer | C++ | O(N log(sum - max)) 
+Slug: book-allocation-problem-binary-search-on-gu05
+Article Type: DISCUSSION
+Posted: 2027-01-02 00:19:40 IST
+Updated: 2027-01-02 00:27:13 IST
+URL: https://leetcode.com/discuss/post/8671576/book-allocation-problem-binary-search-on-gu05/
+Author: VZsrNJerCd
+
+--- Summary ---
+Problem StatementGiven N books where the i-th book has A[i] pages, allocate all books to M students such that:
+Every book is allocated to exactly one student.
+Every student gets at least one book.
+Allocation is in contiguous order.
+Minimize the maxim
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+  - Greedy (greedy) [TOPIC]
+  - C++ (cpp) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #11
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Mni3Wmj3
+Title: I'm looking for a study partner to practice DSA 
+Slug: im-looking-for-a-study-partner-to-practi-somn
+Article Type: DISCUSSION
+Posted: 2027-01-01 23:07:39 IST
+Updated: 2027-01-01 23:07:39 IST
+URL: https://leetcode.com/discuss/post/8671472/im-looking-for-a-study-partner-to-practi-somn/
+Author: 
+
+--- Summary ---
+Hey everyone! Happy New Year 2027! 🎉I'm looking for a study partner to practice DSA and stay consistent throughout this year.I have some knowledge of DSA and have been practicing on LeetCode, but I want to improve my problem-solving skills and mainta
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #12
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Xsb23lil
+Title: Happy New Year, LeetCoders! 🎉🚀
+Slug: happy-new-year-leetcoders-by-anonymous_u-pguz
+Article Type: DISCUSSION
+Posted: 2027-01-01 23:05:59 IST
+Updated: 2027-01-01 23:05:59 IST
+URL: https://leetcode.com/discuss/post/8671470/happy-new-year-leetcoders-by-anonymous_u-pguz/
+Author: 
+
+--- Summary ---
+Happy New Year, LeetCoders! 🎉🚀2026 is officially behind us, and 2027 brings another opportunity to learn, grow, and become better developers.Whether you solved 10 problems or 1,000 problems last year, what matters most is that you kept learning.My go
+
+--- Reactions ---
+  UPVOTE: 0
+
+════════════════════════════════════════════════════════════════════════════════
+Article #13
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 9uIPfqAX
+Title: Add a column with no downtime: designing a zero-downtime migration in an interview
+Slug: add-a-column-with-no-downtime-designing-jsyq8
+Article Type: DISCUSSION
+Posted: 2027-01-01 23:03:31 IST
+Updated: 2027-01-01 23:03:31 IST
+URL: https://leetcode.com/discuss/post/8671467/add-a-column-with-no-downtime-designing-jsyq8/
+Author: interview_clozo
+
+--- Summary ---
+"Design a system" questions get all the practice. Then an interviewer asks something smaller and easier to fake: your orders table has 400 million rows - add a column, backfill it, start reading from it, no downtime.The obvious answer breaks: one ALT
+
+--- Tags ---
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #14
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: QHgDeqvT
+Title: System Design | Load Balancing | Algorithms, Types, and System Design
+Slug: system-design-load-balancing-algorithms-bfv97
+Article Type: DISCUSSION
+Posted: 2027-01-01 22:43:45 IST
+Updated: 2027-01-01 22:45:53 IST
+URL: https://leetcode.com/discuss/post/8671430/system-design-load-balancing-algorithms-bfv97/
+Author: Aryan_sharmaa
+
+--- Summary ---
+As an application grows, the number of incoming requests increases. A single server might initially be capable of handling all the traffic, but as more users start accessing the application, it can become a performance bottleneck.This introduces an i
+
+--- Tags ---
+  - System Design (system-design) []
+  - interview-prep (interview-prep-2) []
+  - Distributed Systems (distributed-systems-2) []
+  - Load Balancing (load-balancing-2) []
+
+--- Reactions ---
+  UPVOTE: 7
+
+════════════════════════════════════════════════════════════════════════════════
+Article #15
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 3SjL0IwJ
+Title: Log out means log out: designing session management in an interview
+Slug: log-out-means-log-out-designing-session-7op1i
+Article Type: DISCUSSION
+Posted: 2027-01-01 22:04:03 IST
+Updated: 2027-01-01 22:04:03 IST
+URL: https://leetcode.com/discuss/post/8671371/log-out-means-log-out-designing-session-7op1i/
+Author: interview_clozo
+
+--- Summary ---
+"Design how users stay logged in" sounds like a warm-up. Then the interviewer adds one word - immediately - and every stateless-JWT answer starts to sweat.The requirement: "Log out everywhere must take effect within seconds."That splits the problem i
+
+--- Tags ---
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #16
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: F4AFtR6e
+Title: How many 500s did checkout return? Designing log aggregation in an interview
+Slug: how-many-500s-did-checkout-return-design-iwxk
+Article Type: DISCUSSION
+Posted: 2027-01-01 21:05:49 IST
+Updated: 2027-01-01 21:05:49 IST
+URL: https://leetcode.com/discuss/post/8671294/how-many-500s-did-checkout-return-design-iwxk/
+Author: interview_clozo
+
+--- Summary ---
+"Design a log aggregation system" is the system design question that looks easy and then one follow-up ends it: "How many 500s did checkout return in the last hour?"Say the numbers first: 2,000 servers x 100 lines/sec x 500 bytes = ~200k events/sec,
+
+--- Tags ---
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #17
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: oUhfiJ8c
+Title: What I Have Made in 2026, My Story
+Slug: what-i-have-made-in-2026-my-story-by-adh-h9po
+Article Type: DISCUSSION
+Posted: 2027-01-01 20:32:30 IST
+Updated: 2027-01-01 20:32:30 IST
+URL: https://leetcode.com/discuss/post/8671238/what-i-have-made-in-2026-my-story-by-adh-h9po/
+Author: Adham0X1Star
+
+--- Summary ---
+Back in 2025.. I was a first-year Computer Science student.I was one of the best students in coding at my university, probably because I had started learning programming when I was around 16 years old.I was doing really well.. and unfortunately, that
+
+--- Tags ---
+  - LeetCode (leetcode) [COMPANY]
+  - Career (career) []
+  - learning (learning-2) []
+
+--- Reactions ---
+  UPVOTE: 27
+
+════════════════════════════════════════════════════════════════════════════════
+Article #18
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ij21HKQR
+Title: The auction that has to fit in 50 milliseconds: designing ad serving in an interview
+Slug: the-auction-that-has-to-fit-in-50-millis-mlht
+Article Type: DISCUSSION
+Posted: 2027-01-01 20:13:36 IST
+Updated: 2027-01-01 20:13:36 IST
+URL: https://leetcode.com/discuss/post/8671212/the-auction-that-has-to-fit-in-50-millis-mlht/
+Author: interview_clozo
+
+--- Summary ---
+The ad serving question sounds like a targeting question. It is not. It is a latency-budget question, and the interviewer knows it the moment you say the word "auction"."Design the system that picks which ad to show a user when a page loads. Advertis
+
+--- Tags ---
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #19
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: IKBR0HOs
+Title: 6 Binary Search Patterns in JavaScript I Keep Mixing Up
+Slug: 6-binary-search-patterns-in-javascript-i-rl6p
+Article Type: DISCUSSION
+Posted: 2027-01-01 20:05:21 IST
+Updated: 2027-01-01 20:05:21 IST
+URL: https://leetcode.com/discuss/post/8671200/6-binary-search-patterns-in-javascript-i-rl6p/
+Author: risatdev
+
+--- Summary ---
+6 patterns, 1 template, and most of my binary search bugs came from the same 2 lines: what mid means, and when the loop should stop.I used to memorize separate code for every problem. It works better for me to first ask: what is false on the left, an
+
+--- Tags ---
+  - Array (array) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+  - JavaScript (javascript) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #20
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: ngR9PbBN
+Title: The wallet retry question: what really happens to the money
+Slug: the-wallet-retry-question-what-really-ha-0abe
+Article Type: DISCUSSION
+Posted: 2027-01-01 19:58:34 IST
+Updated: 2027-01-01 19:58:34 IST
+URL: https://leetcode.com/discuss/post/8671185/the-wallet-retry-question-what-really-ha-0abe/
+Author: interview_clozo
+
+--- Summary ---
+Everyone designs a wallet the same way, and then the interviewer asks the question that separates the answers:"The client's request timed out and the phone retried it. Trace what happened to the money."Three places it goes wrong, in the order an inte
+
+--- Tags ---
+  - System Design for Interviews and Beyond (system-design-for-interviews-and-beyond) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #21
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WfTu7Qmu
+Title: Ranking Update Weekly Contest 534
+Slug: ranking-update-weekly-contest-534-by-sho-64jg
+Article Type: DISCUSSION
+Posted: 2027-01-01 19:48:25 IST
+Updated: 2027-01-01 19:49:41 IST
+URL: https://leetcode.com/discuss/post/8671167/ranking-update-weekly-contest-534-by-sho-64jg/
+Author: shoaib-khan-24
+
+--- Summary ---
+Guys, I recently gave the weekly contest 534. I still don't see the ranks updated.It usually takes 4-5 days for leetcode to update rankings. Is there anyone who hasn't got their rank updated or is it just me?? 😵Or may be the leetcode staff is busy ce
+
+--- Tags ---
+  - Contest (contest) [COMPANY]
+  - Rank (rank) []
+  - weekly contest 534 (weekly-contest-534) []
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #22
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 5knHB01J
+Title: PWC | Senior Data Engineer | Gurgoan
+Slug: pwc-senior-data-engineer-gurgoan-by-anon-dc6n
+Article Type: DISCUSSION
+Posted: 2027-01-01 19:48:21 IST
+Updated: 2027-01-01 19:48:21 IST
+URL: https://leetcode.com/discuss/post/8671166/pwc-senior-data-engineer-gurgoan-by-anon-dc6n/
+Author: 
+
+--- Summary ---
+YOE: ~4.5 years
+Current: GenpactCurrent comp :
+Base - 13 LPA
+Bonus - 11%
+Approx yearly - 14.5 LPAPWC offer (Senior Associate- Azure Databricks) :
+Base - 20.26 LPA
+Performance bonus - 17%
+Total CTC - 23.70 LPA
+
+--- Tags ---
+  - Pwc (pwc) [COMPANY]
+  - Compensation (compensation) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #23
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: J41ctM4k
+Title: Looking for a study partner(DSA)
+Slug: looking-for-a-study-partnerdsa-by-parvez-u3gp
+Article Type: DISCUSSION
+Posted: 2027-01-01 19:24:39 IST
+Updated: 2027-01-01 19:24:39 IST
+URL: https://leetcode.com/discuss/post/8671134/looking-for-a-study-partnerdsa-by-parvez-u3gp/
+Author: ParvezAfraz
+
+--- Summary ---
+Hello there I ve just started doing DSA in c++, so I m looking for a study partner who is also starting DSA from scratch.Let's connect!
+
+--- Tags ---
+  - Career (career) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #24
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: c0CVu0ir
+Title: Let's Practice System Design Together (LLD + HLD) | Looking for Study Partner
+Slug: lets-practice-system-design-together-lld-ezx7
+Article Type: DISCUSSION
+Posted: 2027-01-01 18:41:40 IST
+Updated: 2027-01-01 18:53:15 IST
+URL: https://leetcode.com/discuss/post/8671084/lets-practice-system-design-together-lld-ezx7/
+Author: 
+
+--- Summary ---
+Hey everyone! 👋Happy New Year 2027! 🎉One of my goals this year is to become much stronger at System Design, and I thought it would be great to find a few like-minded people who want to learn and practice together to stay consistent and disciplined!A
+
+--- Tags ---
+  - Career (career) []
+
+--- Reactions ---
+  UPVOTE: 5
+
+════════════════════════════════════════════════════════════════════════════════
+Article #25
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: GCFr0HLY
+Title: Day 135 of My DSA Journey | Factorial Trailing Zeroes & First Bad Version
+Slug: day-135-of-my-dsa-journey-factorial-trai-3zbw
+Article Type: DISCUSSION
+Posted: 2027-01-01 18:37:58 IST
+Updated: 2027-01-01 18:37:58 IST
+URL: https://leetcode.com/discuss/post/8671078/day-135-of-my-dsa-journey-factorial-trai-3zbw/
+Author: JayeshAmundkar
+
+--- Summary ---
+1. Factorial Trailing ZeroesThis problem focuses on finding the number of trailing zeroes at the end of the factorial of a given integer n.The key idea is to use a Mathematical Approach with Prime Factorization. A trailing zero is formed by multiplyi
+
+--- Tags ---
+  - Math (math) [TOPIC]
+  - Binary Search (binary-search) [TOPIC]
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #26
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: SLmm1hDR
+Title: A TTL is not a lock: the distributed lock follow-up that catches most candidates
+Slug: a-ttl-is-not-a-lock-the-distributed-lock-54h5
+Article Type: DISCUSSION
+Posted: 2027-01-01 17:14:56 IST
+Updated: 2027-01-01 17:14:56 IST
+URL: https://leetcode.com/discuss/post/8670968/a-ttl-is-not-a-lock-the-distributed-lock-54h5/
+Author: interview_clozo
+
+--- Summary ---
+Almost every candidate designs this the same way: a row with a TTL, SETNX, done. Then the interviewer asks: "what happens when the worker holding the lock freezes for ten seconds?"The lock is fine. That is the problem. Here is the answer that lands.1
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #27
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: UhfCXSnZ
+Title: Idempotent form submission pattern for flaky mobile connections
+Slug: idempotent-form-submission-pattern-for-f-hmnx
+Article Type: DISCUSSION
+Posted: 2027-01-01 17:06:41 IST
+Updated: 2027-01-01 17:06:41 IST
+URL: https://leetcode.com/discuss/post/8670962/idempotent-form-submission-pattern-for-f-hmnx/
+Author: nowinnofee
+
+--- Summary ---
+Hi LeetCode community,Working on a lightweight frontend optimization problem for a simple multi-field web form on a Scottish consumer reference site (https://nowinnofeeclaims.scot/). On flaky mobile connections, users occasionally tap submit twice wh
+
+--- Tags ---
+  - general-discussion (general-discussion) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #28
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: e3LpPzbz
+Title: The redirect never waits: designing click analytics for a URL shortener
+Slug: the-redirect-never-waits-designing-click-tika
+Article Type: DISCUSSION
+Posted: 2027-01-01 16:27:23 IST
+Updated: 2027-01-01 16:27:23 IST
+URL: https://leetcode.com/discuss/post/8670927/the-redirect-never-waits-designing-click-tika/
+Author: interview_clozo
+
+--- Summary ---
+Most candidates start designing the analytics tables. The interviewer's first question is: "a person is waiting in a browser for the redirect - what does analytics cost them?"Here is the answer that lands.1. The redirect path does no analytics work.
+
+--- Tags ---
+  - System Design (system-design) []
+
+════════════════════════════════════════════════════════════════════════════════
+Article #29
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: DPQocZt9
+Title: Do you re-solve problems or just move to the next one?
+Slug: do-you-re-solve-problems-or-just-move-to-8nrr
+Article Type: DISCUSSION
+Posted: 2027-01-01 16:07:14 IST
+Updated: 2027-01-01 16:07:14 IST
+URL: https://leetcode.com/discuss/post/8670908/do-you-re-solve-problems-or-just-move-to-8nrr/
+Author: Gabzk1
+
+--- Summary ---
+Trying to find a balance between solving new problems and actually remembering old ones.
+
+--- Tags ---
+  - study (study) []
+  - General Discussion (general-discussion-2) [COMPANY]
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #30
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: Y7172A5M
+Title: Two pointers finally made sense after I stopped memorizing templates
+Slug: two-pointers-finally-made-sense-after-i-tstmg
+Article Type: DISCUSSION
+Posted: 2027-01-01 16:06:52 IST
+Updated: 2027-01-01 16:06:52 IST
+URL: https://leetcode.com/discuss/post/8670906/two-pointers-finally-made-sense-after-i-tstmg/
+Author: Gabzk1
+
+--- Summary ---
+The loop only clicked once I understood what each pointer was allowed to discard.
+
+--- Tags ---
+  - DSA (dsa) []
+  - Algorithm (algorithm) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #31
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: WhkrdHH4
+Title: Easy problems still trip me up when the constraints are weird
+Slug: easy-problems-still-trip-me-up-when-the-0b1qh
+Article Type: DISCUSSION
+Posted: 2027-01-01 16:06:30 IST
+Updated: 2027-01-01 16:06:30 IST
+URL: https://leetcode.com/discuss/post/8670905/easy-problems-still-trip-me-up-when-the-0b1qh/
+Author: Gabzk1
+
+--- Summary ---
+The logic is simple; the edge cases are where my wrong answers come from.
+
+--- Tags ---
+  - DSA (dsa) []
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #32
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: svXMxzqQ
+Title: What actually helped me stop forgetting easy problems
+Slug: what-actually-helped-me-stop-forgetting-heusl
+Article Type: DISCUSSION
+Posted: 2027-01-01 16:06:07 IST
+Updated: 2027-01-01 16:06:07 IST
+URL: https://leetcode.com/discuss/post/8670903/what-actually-helped-me-stop-forgetting-heusl/
+Author: Gabzk1
+
+--- Summary ---
+A few small habits that made easy problems stick instead of blurring together.
+
+--- Tags ---
+  - DSA (dsa) []
+  - study guide (study-guide) []
+
+--- Reactions ---
+  UPVOTE: 1
+
+════════════════════════════════════════════════════════════════════════════════
+Article #33
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: q8fFpfAM
+Title: 1791 only needs the first two edges and that feels like cheating
+Slug: 1791-only-needs-the-first-two-edges-and-vb5yk
+Article Type: DISCUSSION
+Posted: 2027-01-01 15:54:02 IST
+Updated: 2027-01-01 15:54:02 IST
+URL: https://leetcode.com/discuss/post/8670887/1791-only-needs-the-first-two-edges-and-vb5yk/
+Author: sakibemon
+
+--- Summary ---
+Did yesterday's daily (1791, star graph) in C++ and my first version counted degrees for every node like a normal person.Then I looked at the edges again. In a star, the center is in every edge, so it's sitting right there in edge 1 and edge 2. Which
+
+--- Tags ---
+  - General Discussion (general-discussion-2) [COMPANY]
+
+════════════════════════════════════════════════════════════════════════════════
+Article #34
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: T3LsLb5m
+Title: What's your longest LeetCode streak? Be honest 👀
+Slug: whats-your-longest-leetcode-streak-be-ho-nzyr
+Article Type: DISCUSSION
+Posted: 2027-01-01 15:49:44 IST
+Updated: 2027-01-01 15:49:44 IST
+URL: https://leetcode.com/discuss/post/8670880/whats-your-longest-leetcode-streak-be-ho-nzyr/
+Author: AleAle12
+
+--- Summary ---
+New year, new streaks! 🔥I managed to complete all 365 days of LeetCode in 2026, and my next personal goal is to reach a 1,000-day streak.Now I'm curious about everyone else.
+🔥 Current streak:
+🏆 Longest streak:
+💔 Longest streak you've accidentally los
+
+--- Reactions ---
+  UPVOTE: 3
+
+════════════════════════════════════════════════════════════════════════════════
+Article #35
+════════════════════════════════════════════════════════════════════════════════
+
+UUID: 4HSPl2aC
+Title: sliding window clicked once i stopped using the same while loop
+Slug: sliding-window-clicked-once-i-stopped-us-cb3d
+Article Type: DISCUSSION
+Posted: 2027-01-01 14:52:55 IST
+Updated: 2027-01-01 14:57:19 IST
+URL: https://leetcode.com/discuss/post/8670809/sliding-window-clicked-once-i-stopped-us-cb3d/
+Author: 
+
+--- Summary ---
+the question i ask before writing a sliding-window loop: what has to happen before i move left?
+Maximum Average Subarray I — shrink when the window grows past k. check the average at exactly k elements.
+Longest Substring Without Repeating Characters
+
+--- Tags ---
+  - DSA (dsa) []
+
+--- Reactions ---
+  UPVOTE: 1
+
